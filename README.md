@@ -13,7 +13,7 @@ Use Python 3.11 or 3.12, Java 17 or 21, and about 5 GB of free disk space for a 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-dev.txt   # requirements.txt alone is enough to run the dashboard
 
 # Rebuild from the official downloads, including both clustering models.
 python pipeline.py

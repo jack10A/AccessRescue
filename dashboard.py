@@ -18,6 +18,7 @@ import planner
 from evidence import findings, load
 from pipeline import AGE, INCOME, DISABILITY, GOLD, METRICS, add_rates, read, spark_session
 
+os.environ.setdefault('ACCESSRESCUE_SPARK_MEMORY', '768m')   # small hosts: every page was checked inside a 1 GB container
 llm.load_env()   # picks up ACCESSRESCUE_LLM_KEY from .env when present
 
 PAGES = (

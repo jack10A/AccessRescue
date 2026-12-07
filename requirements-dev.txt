@@ -1,0 +1,4 @@
+-r requirements.txt
+ipykernel==7.1.0
+notebook==7.5.1
+pytest==8.4.2

@@ -15,7 +15,7 @@ if not exist "%HADOOP_HOME%\bin\hadoop.dll" (
     exit /b 1
 )
 if not exist "%PYSPARK_PYTHON%" (
-    echo Project dependencies are missing. Create .venv and install requirements.txt.
+    echo Project dependencies are missing. Create .venv and install requirements-dev.txt.
     exit /b 1
 )
 
