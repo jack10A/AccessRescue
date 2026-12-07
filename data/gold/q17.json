@@ -1,0 +1,38 @@
+[
+  {
+    "year": 2022,
+    "disability_status": "No reported disability",
+    "respondents": 285047,
+    "cost_barrier_yes": 13200810.330084149,
+    "cost_barrier_weight": 170546082.5869925,
+    "cost_barrier_n": 284391,
+    "cost_barrier_pct": 7.7403
+  },
+  {
+    "year": 2022,
+    "disability_status": "Reported disability",
+    "respondents": 132827,
+    "cost_barrier_yes": 13708275.453269605,
+    "cost_barrier_weight": 72988589.17799407,
+    "cost_barrier_n": 132171,
+    "cost_barrier_pct": 18.7814
+  },
+  {
+    "year": 2023,
+    "disability_status": "No reported disability",
+    "respondents": 281113,
+    "cost_barrier_yes": 13544270.350581327,
+    "cost_barrier_weight": 166904062.07372802,
+    "cost_barrier_n": 280513,
+    "cost_barrier_pct": 8.115
+  },
+  {
+    "year": 2023,
+    "disability_status": "Reported disability",
+    "respondents": 131123,
+    "cost_barrier_yes": 13843456.537077885,
+    "cost_barrier_weight": 71684687.84005478,
+    "cost_barrier_n": 130427,
+    "cost_barrier_pct": 19.3116
+  }
+]

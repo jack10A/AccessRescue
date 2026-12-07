@@ -1,0 +1,122 @@
+[
+  {
+    "source": "CDC BRFSS",
+    "year": 2022,
+    "level": null,
+    "rows": 445132,
+    "columns": 21,
+    "original_columns": 326,
+    "partitions": 2,
+    "schema": "struct<_STATE:string,IDATE:string,SEQNO:string,DEAF:string,BLIND:string,DECIDE:string,DIFFWALK:string,DIFFDRES:string,DIFFALON:string,MEDCOST1:string,INCOME3:string,_AGEG5YR:string,_SEX:string,_LLCPWT:string,HTM4:string,WTKG3:string,_BMI5:string,_BMI5CAT:string,year:int,source_file:string,ingested_on:date>"
+  },
+  {
+    "source": "HHS emPOWER",
+    "year": 2022,
+    "level": "state",
+    "rows": 56,
+    "columns": 26,
+    "original_columns": 26,
+    "partitions": 1,
+    "schema": "struct<State_FIPS_Code:string,State:string,January_2022_Medicare_Benes:string,January_2022_Power_Dependent_Devices_DME:string,February_2022_Medicare_Benes:string,February_2022_Power_Dependent_Devices_DME:string,March_2022_Medicare_Benes:string,March_2022_Power_Dependent_Devices_DME:string,April_2022_Medicare_Benes:string,April_2022_Power_Dependent_Devices_DME:string,May_2022_Medicare_Benes:string,May_2022_Power_Dependent_Devices_DME:string,June_2022_Medicare_Benes:string,June_2022_Power_Dependent_Devices_DME:string,July_2022_Medicare_Benes:string,July_2022_Power_Dependent_Devices_DME:string,August_2022_Medicare_Benes:string,August_2022_Power_Dependent_Devices_DME:string,September_2022_Medicare_Benes:string,September_2022_Power_Dependent_Devices_DME:string,October_2022_Medicare_Benes:string,October_2022_Power_Dependent_Devices_DME:string,November_2022_Medicare_Benes:string,November_2022_Power_Dependent_Devices_DME:string,December_2022_Medicare_Benes:string,December_2022_Power_Dependent_Devices_DME:string>"
+  },
+  {
+    "source": "HHS emPOWER",
+    "year": 2022,
+    "level": "county",
+    "rows": 3228,
+    "columns": 29,
+    "original_columns": 29,
+    "partitions": 1,
+    "schema": "struct<FIPS_Code:string,County_FIPS_Code:string,County:string,State_FIPS_Code:string,State:string,January_2022_Medicare_Benes:string,January_2022_Power_Dependent_Devices_DME:string,February_2022_Medicare_Benes:string,February_2022_Power_Dependent_Devices_DME:string,March_2022_Medicare_Benes:string,March_2022_Power_Dependent_Devices_DME:string,April_2022_Medicare_Benes:string,April_2022_Power_Dependent_Devices_DME:string,May_2022_Medicare_Benes:string,May_2022_Power_Dependent_Devices_DME:string,June_2022_Medicare_Benes:string,June_2022_Power_Dependent_Devices_DME:string,July_2022_Medicare_Benes:string,July_2022_Power_Dependent_Devices_DME:string,August_2022_Medicare_Benes:string,August_2022_Power_Dependent_Devices_DME:string,September_2022_Medicare_Benes:string,September_2022_Power_Dependent_Devices_DME:string,October_2022_Medicare_Benes:string,October_2022_Power_Dependent_Devices_DME:string,November_2022_Medicare_Benes:string,November_2022_Power_Dependent_Devices_DME:string,December_2022_Medicare_Benes:string,December_2022_Power_Dependent_Devices_DME:string>"
+  },
+  {
+    "source": "HHS emPOWER",
+    "year": 2022,
+    "level": "zip",
+    "rows": 31919,
+    "columns": 30,
+    "original_columns": 30,
+    "partitions": 1,
+    "schema": "struct<Zip_Code:string,FIPS_Code:string,County_FIPS_Code:string,County:string,State_FIPS_Code:string,State:string,January_2022_Medicare_Benes:string,January_2022_Power_Dependent_Devices_DME:string,February_2022_Medicare_Benes:string,February_2022_Power_Dependent_Devices_DME:string,March_2022_Medicare_Benes:string,March_2022_Power_Dependent_Devices_DME:string,April_2022_Medicare_Benes:string,April_2022_Power_Dependent_Devices_DME:string,May_2022_Medicare_Benes:string,May_2022_Power_Dependent_Devices_DME:string,June_2022_Medicare_Benes:string,June_2022_Power_Dependent_Devices_DME:string,July_2022_Medicare_Benes:string,July_2022_Power_Dependent_Devices_DME:string,August_2022_Medicare_Benes:string,August_2022_Power_Dependent_Devices_DME:string,September_2022_Medicare_Benes:string,September_2022_Power_Dependent_Devices_DME:string,October_2022_Medicare_Benes:string,October_2022_Power_Dependent_Devices_DME:string,November_2022_Medicare_Benes:string,November_2022_Power_Dependent_Devices_DME:string,December_2022_Medicare_Benes:string,December_2022_Power_Dependent_Devices_DME:string>"
+  },
+  {
+    "source": "CDC BRFSS",
+    "year": 2023,
+    "level": null,
+    "rows": 433323,
+    "columns": 21,
+    "original_columns": 345,
+    "partitions": 2,
+    "schema": "struct<_STATE:string,IDATE:string,SEQNO:string,DEAF:string,BLIND:string,DECIDE:string,DIFFWALK:string,DIFFDRES:string,DIFFALON:string,MEDCOST1:string,INCOME3:string,_AGEG5YR:string,_SEX:string,_LLCPWT:string,HTM4:string,WTKG3:string,_BMI5:string,_BMI5CAT:string,year:int,source_file:string,ingested_on:date>"
+  },
+  {
+    "source": "HHS emPOWER",
+    "year": 2023,
+    "level": "state",
+    "rows": 56,
+    "columns": 26,
+    "original_columns": 26,
+    "partitions": 1,
+    "schema": "struct<State_FIPS_Code:string,State:string,January_2023_Medicare_Benes:string,January_2023_Power_Dependent_Devices_DME:string,February_2023_Medicare_Benes:string,February_2023_Power_Dependent_Devices_DME:string,March_2023_Medicare_Benes:string,March_2023_Power_Dependent_Devices_DME:string,April_2023_Medicare_Benes:string,April_2023_Power_Dependent_Devices_DME:string,May_2023_Medicare_Benes:string,May_2023_Power_Dependent_Devices_DME:string,June_2023_Medicare_Benes:string,June_2023_Power_Dependent_Devices_DME:string,July_2023_Medicare_Benes:string,July_2023_Power_Dependent_Devices_DME:string,August_2023_Medicare_Benes:string,August_2023_Power_Dependent_Devices_DME:string,September_2023_Medicare_Benes:string,September_2023_Power_Dependent_Devices_DME:string,October_2023_Medicare_Benes:string,October_2023_Power_Dependent_Devices_DME:string,November_2023_Medicare_Benes:string,November_2023_Power_Dependent_Devices_DME:string,December_2023_Medicare_Benes:string,December_2023_Power_Dependent_Devices_DME:string>"
+  },
+  {
+    "source": "HHS emPOWER",
+    "year": 2023,
+    "level": "county",
+    "rows": 3228,
+    "columns": 29,
+    "original_columns": 29,
+    "partitions": 1,
+    "schema": "struct<FIPS_Code:string,County_FIPS_Code:string,County:string,State_FIPS_Code:string,State:string,January_2023_Medicare_Benes:string,January_2023_Power_Dependent_Devices_DME:string,February_2023_Medicare_Benes:string,February_2023_Power_Dependent_Devices_DME:string,March_2023_Medicare_Benes:string,March_2023_Power_Dependent_Devices_DME:string,April_2023_Medicare_Benes:string,April_2023_Power_Dependent_Devices_DME:string,May_2023_Medicare_Benes:string,May_2023_Power_Dependent_Devices_DME:string,June_2023_Medicare_Benes:string,June_2023_Power_Dependent_Devices_DME:string,July_2023_Medicare_Benes:string,July_2023_Power_Dependent_Devices_DME:string,August_2023_Medicare_Benes:string,August_2023_Power_Dependent_Devices_DME:string,September_2023_Medicare_Benes:string,September_2023_Power_Dependent_Devices_DME:string,October_2023_Medicare_Benes:string,October_2023_Power_Dependent_Devices_DME:string,November_2023_Medicare_Benes:string,November_2023_Power_Dependent_Devices_DME:string,December_2023_Medicare_Benes:string,December_2023_Power_Dependent_Devices_DME:string>"
+  },
+  {
+    "source": "HHS emPOWER",
+    "year": 2023,
+    "level": "zip",
+    "rows": 31919,
+    "columns": 30,
+    "original_columns": 30,
+    "partitions": 1,
+    "schema": "struct<Zip_Code:string,FIPS_Code:string,County_FIPS_Code:string,County:string,State_FIPS_Code:string,State:string,January_2023_Medicare_Benes:string,January_2023_Power_Dependent_Devices_DME:string,February_2023_Medicare_Benes:string,February_2023_Power_Dependent_Devices_DME:string,March_2023_Medicare_Benes:string,March_2023_Power_Dependent_Devices_DME:string,April_2023_Medicare_Benes:string,April_2023_Power_Dependent_Devices_DME:string,May_2023_Medicare_Benes:string,May_2023_Power_Dependent_Devices_DME:string,June_2023_Medicare_Benes:string,June_2023_Power_Dependent_Devices_DME:string,July_2023_Medicare_Benes:string,July_2023_Power_Dependent_Devices_DME:string,August_2023_Medicare_Benes:string,August_2023_Power_Dependent_Devices_DME:string,September_2023_Medicare_Benes:string,September_2023_Power_Dependent_Devices_DME:string,October_2023_Medicare_Benes:string,October_2023_Power_Dependent_Devices_DME:string,November_2023_Medicare_Benes:string,November_2023_Power_Dependent_Devices_DME:string,December_2023_Medicare_Benes:string,December_2023_Power_Dependent_Devices_DME:string>"
+  },
+  {
+    "source": "CDC BRFSS Bronze unified",
+    "year": null,
+    "level": null,
+    "rows": 878455,
+    "columns": 37,
+    "original_columns": null,
+    "partitions": 4,
+    "schema": "struct<_STATE:string,IDATE:string,SEQNO:string,DEAF:string,BLIND:string,DECIDE:string,DIFFWALK:string,DIFFDRES:string,DIFFALON:string,MEDCOST1:string,INCOME3:string,_AGEG5YR:string,_SEX:string,_LLCPWT:string,HTM4:string,WTKG3:string,_BMI5:string,_BMI5CAT:string,year:int,source_file:string,ingested_on:date,interview_date:date,code_DEAF:int,code_BLIND:int,code_DECIDE:int,code_DIFFWALK:int,code_DIFFDRES:int,code_DIFFALON:int,code_MEDCOST1:int,code_INCOME3:int,code__AGEG5YR:int,code__SEX:int,code__BMI5CAT:int,height_m:double,weight_kg:double,bmi:double,survey_weight:double>"
+  },
+  {
+    "source": "HHS emPOWER Bronze monthly",
+    "year": null,
+    "level": null,
+    "rows": 844872,
+    "columns": 14,
+    "original_columns": null,
+    "partitions": 6,
+    "schema": "struct<level:string,year:int,state_fips:string,state:string,county_fips:string,county:string,zip:string,source_file:string,ingested_on:date,date:date,medicare_raw:string,dependent_raw:string,medicare:bigint,dependent:bigint>"
+  },
+  {
+    "source": "CDC BRFSS Silver",
+    "year": null,
+    "level": null,
+    "rows": 878455,
+    "columns": 29,
+    "original_columns": null,
+    "partitions": 2,
+    "schema": "struct<year:int,state_fips:string,state:string,SEQNO:string,source_file:string,interview_date:date,ingested_on:date,height_m:double,weight_kg:double,bmi:double,survey_weight:double,hearing:int,vision:int,cognitive:int,mobility:int,self_care:int,independent_living:int,cost_barrier:int,age_group:string,income_group:string,sex:string,bmi_category:string,answered_disabilities:int,known_disabilities:int,disability_count:int,any_disability:int,multiple:int,interview_month:int,interview_quarter:int>"
+  },
+  {
+    "source": "HHS emPOWER Silver monthly",
+    "year": null,
+    "level": null,
+    "rows": 844872,
+    "columns": 19,
+    "original_columns": null,
+    "partitions": 2,
+    "schema": "struct<level:string,year:int,state_fips:string,state:string,county_fips:string,county:string,zip:string,source_file:string,ingested_on:date,date:date,medicare_raw:string,dependent_raw:string,medicare:bigint,dependent:bigint,month:int,quarter:int,dependency_rate:double,medicare_unpublished:boolean,dependent_unpublished:boolean>"
+  }
+]

@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+.claude/
+requirements.zip
+Big_Data_Project_Brief.pdf
+data/*
+!data/gold/
+*.crc

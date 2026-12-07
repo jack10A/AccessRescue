@@ -1,0 +1,52 @@
+[
+  {
+    "k": 2,
+    "silhouette": 0.746788320813607,
+    "smallest": 1,
+    "largest": 51,
+    "nonempty": 2,
+    "sizes": {
+      "0": 51,
+      "1": 1
+    }
+  },
+  {
+    "k": 3,
+    "silhouette": 0.5875702396538197,
+    "smallest": 1,
+    "largest": 37,
+    "nonempty": 3,
+    "sizes": {
+      "0": 37,
+      "1": 14,
+      "2": 1
+    }
+  },
+  {
+    "k": 4,
+    "silhouette": 0.47498758572168576,
+    "smallest": 1,
+    "largest": 35,
+    "nonempty": 4,
+    "sizes": {
+      "2": 35,
+      "3": 10,
+      "0": 6,
+      "1": 1
+    }
+  },
+  {
+    "k": 5,
+    "silhouette": 0.363268836737661,
+    "smallest": 4,
+    "largest": 17,
+    "nonempty": 5,
+    "sizes": {
+      "0": 17,
+      "1": 10,
+      "4": 15,
+      "2": 4,
+      "3": 6
+    }
+  }
+]

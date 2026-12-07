@@ -1,0 +1,170 @@
+[
+  {
+    "date": "2022-01-01",
+    "dependent": 2781224,
+    "medicare": 63084427,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2022-02-01",
+    "dependent": 2787859,
+    "medicare": 63089802,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2022-03-01",
+    "dependent": 2803711,
+    "medicare": 63163251,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2022-04-01",
+    "dependent": 2829079,
+    "medicare": 63248501,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2022-05-01",
+    "dependent": 2850595,
+    "medicare": 63373146,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2022-06-01",
+    "dependent": 2867815,
+    "medicare": 63452122,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2022-07-01",
+    "dependent": 2886605,
+    "medicare": 63583583,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2022-08-01",
+    "dependent": 2903015,
+    "medicare": 63709643,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2022-09-01",
+    "dependent": 2903722,
+    "medicare": 63815562,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2022-10-01",
+    "dependent": 2918282,
+    "medicare": 63959258,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2022-11-01",
+    "dependent": 2939127,
+    "medicare": 64069840,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2022-12-01",
+    "dependent": 2948866,
+    "medicare": 64225746,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2023-01-01",
+    "dependent": 2945095,
+    "medicare": 64330446,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2023-02-01",
+    "dependent": 2947715,
+    "medicare": 64382001,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2023-03-01",
+    "dependent": 2963104,
+    "medicare": 64500705,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2023-04-01",
+    "dependent": 2978789,
+    "medicare": 64599583,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2023-05-01",
+    "dependent": 3003280,
+    "medicare": 64681512,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2023-06-01",
+    "dependent": 3023042,
+    "medicare": 64830863,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2023-07-01",
+    "dependent": 3024124,
+    "medicare": 64954165,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2023-08-01",
+    "dependent": 3034878,
+    "medicare": 65039384,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2023-09-01",
+    "dependent": 3040234,
+    "medicare": 65189666,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2023-10-01",
+    "dependent": 3045744,
+    "medicare": 65328408,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2023-11-01",
+    "dependent": 3064795,
+    "medicare": 65445708,
+    "states_reporting": 56,
+    "geographies": 56
+  },
+  {
+    "date": "2023-12-01",
+    "dependent": 3060818,
+    "medicare": 65587141,
+    "states_reporting": 56,
+    "geographies": 56
+  }
+]

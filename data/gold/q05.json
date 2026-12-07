@@ -1,0 +1,956 @@
+[
+  {
+    "year": 2022,
+    "state": "VI",
+    "respondents": 418,
+    "cost_barrier_yes": 8106.796294120003,
+    "cost_barrier_weight": 21071.415372970012,
+    "cost_barrier_n": 412,
+    "cost_barrier_pct": 38.473
+  },
+  {
+    "year": 2022,
+    "state": "TX",
+    "respondents": 4424,
+    "cost_barrier_yes": 1693972.8906890005,
+    "cost_barrier_weight": 5960074.5341302045,
+    "cost_barrier_n": 4398,
+    "cost_barrier_pct": 28.422
+  },
+  {
+    "year": 2022,
+    "state": "GA",
+    "respondents": 2869,
+    "cost_barrier_yes": 606617.1874150997,
+    "cost_barrier_weight": 2224730.728461299,
+    "cost_barrier_n": 2848,
+    "cost_barrier_pct": 27.267
+  },
+  {
+    "year": 2022,
+    "state": "GU",
+    "respondents": 698,
+    "cost_barrier_yes": 7611.241558549999,
+    "cost_barrier_weight": 32308.66235557,
+    "cost_barrier_n": 698,
+    "cost_barrier_pct": 23.5579
+  },
+  {
+    "year": 2022,
+    "state": "MS",
+    "respondents": 1544,
+    "cost_barrier_yes": 189963.8544944,
+    "cost_barrier_weight": 821496.4327160004,
+    "cost_barrier_n": 1537,
+    "cost_barrier_pct": 23.1241
+  },
+  {
+    "year": 2022,
+    "state": "AL",
+    "respondents": 1668,
+    "cost_barrier_yes": 309943.3215651999,
+    "cost_barrier_weight": 1349187.2986824997,
+    "cost_barrier_n": 1654,
+    "cost_barrier_pct": 22.9726
+  },
+  {
+    "year": 2022,
+    "state": "SC",
+    "respondents": 3111,
+    "cost_barrier_yes": 260237.16364209994,
+    "cost_barrier_weight": 1178334.6071832008,
+    "cost_barrier_n": 3097,
+    "cost_barrier_pct": 22.0852
+  },
+  {
+    "year": 2022,
+    "state": "WY",
+    "respondents": 1288,
+    "cost_barrier_yes": 28019.648493399996,
+    "cost_barrier_weight": 127629.745647,
+    "cost_barrier_n": 1285,
+    "cost_barrier_pct": 21.9539
+  },
+  {
+    "year": 2022,
+    "state": "NV",
+    "respondents": 1084,
+    "cost_barrier_yes": 170984.03581630002,
+    "cost_barrier_weight": 781285.0946301001,
+    "cost_barrier_n": 1078,
+    "cost_barrier_pct": 21.885
+  },
+  {
+    "year": 2022,
+    "state": "FL",
+    "respondents": 4430,
+    "cost_barrier_yes": 1076077.834827,
+    "cost_barrier_weight": 4957741.494092455,
+    "cost_barrier_n": 4408,
+    "cost_barrier_pct": 21.705
+  },
+  {
+    "year": 2022,
+    "state": "AR",
+    "respondents": 2063,
+    "cost_barrier_yes": 180015.0582338,
+    "cost_barrier_weight": 842628.5839918001,
+    "cost_barrier_n": 2052,
+    "cost_barrier_pct": 21.3635
+  },
+  {
+    "year": 2022,
+    "state": "UT",
+    "respondents": 2570,
+    "cost_barrier_yes": 129358.56443274002,
+    "cost_barrier_weight": 608001.3731669701,
+    "cost_barrier_n": 2553,
+    "cost_barrier_pct": 21.276
+  },
+  {
+    "year": 2022,
+    "state": "TN",
+    "respondents": 1868,
+    "cost_barrier_yes": 372737.4700811001,
+    "cost_barrier_weight": 1785829.945952601,
+    "cost_barrier_n": 1864,
+    "cost_barrier_pct": 20.8719
+  },
+  {
+    "year": 2022,
+    "state": "OK",
+    "respondents": 2319,
+    "cost_barrier_yes": 227580.668495,
+    "cost_barrier_weight": 1129406.7363148993,
+    "cost_barrier_n": 2312,
+    "cost_barrier_pct": 20.1505
+  },
+  {
+    "year": 2022,
+    "state": "LA",
+    "respondents": 2070,
+    "cost_barrier_yes": 245465.21352480003,
+    "cost_barrier_weight": 1251483.966937899,
+    "cost_barrier_n": 2061,
+    "cost_barrier_pct": 19.6139
+  },
+  {
+    "year": 2022,
+    "state": "KS",
+    "respondents": 3478,
+    "cost_barrier_yes": 123510.29227021993,
+    "cost_barrier_weight": 633578.7471182804,
+    "cost_barrier_n": 3457,
+    "cost_barrier_pct": 19.4941
+  },
+  {
+    "year": 2022,
+    "state": "CO",
+    "respondents": 2177,
+    "cost_barrier_yes": 205408.28798249998,
+    "cost_barrier_weight": 1057591.7680040998,
+    "cost_barrier_n": 2165,
+    "cost_barrier_pct": 19.4223
+  },
+  {
+    "year": 2022,
+    "state": "IL",
+    "respondents": 1002,
+    "cost_barrier_yes": 442050.3649050001,
+    "cost_barrier_weight": 2325275.9899170017,
+    "cost_barrier_n": 1000,
+    "cost_barrier_pct": 19.0107
+  },
+  {
+    "year": 2022,
+    "state": "NC",
+    "respondents": 1392,
+    "cost_barrier_yes": 506536.63881689985,
+    "cost_barrier_weight": 2679689.1637478005,
+    "cost_barrier_n": 1385,
+    "cost_barrier_pct": 18.9028
+  },
+  {
+    "year": 2022,
+    "state": "MO",
+    "respondents": 2648,
+    "cost_barrier_yes": 290063.7194697,
+    "cost_barrier_weight": 1540583.334325598,
+    "cost_barrier_n": 2637,
+    "cost_barrier_pct": 18.8282
+  },
+  {
+    "year": 2022,
+    "state": "AZ",
+    "respondents": 3494,
+    "cost_barrier_yes": 322243.1149347599,
+    "cost_barrier_weight": 1730752.929764411,
+    "cost_barrier_n": 3476,
+    "cost_barrier_pct": 18.6187
+  },
+  {
+    "year": 2022,
+    "state": "AK",
+    "respondents": 1728,
+    "cost_barrier_yes": 28519.889838920004,
+    "cost_barrier_weight": 155045.02392938006,
+    "cost_barrier_n": 1716,
+    "cost_barrier_pct": 18.3946
+  },
+  {
+    "year": 2022,
+    "state": "NJ",
+    "respondents": 1740,
+    "cost_barrier_yes": 290307.23692770005,
+    "cost_barrier_weight": 1581225.704153002,
+    "cost_barrier_n": 1732,
+    "cost_barrier_pct": 18.3596
+  },
+  {
+    "year": 2022,
+    "state": "NY",
+    "respondents": 4588,
+    "cost_barrier_yes": 701869.5875989996,
+    "cost_barrier_weight": 3952669.695624399,
+    "cost_barrier_n": 4549,
+    "cost_barrier_pct": 17.7568
+  },
+  {
+    "year": 2022,
+    "state": "ID",
+    "respondents": 2021,
+    "cost_barrier_yes": 79648.53139189999,
+    "cost_barrier_weight": 449900.00392879976,
+    "cost_barrier_n": 2009,
+    "cost_barrier_pct": 17.7036
+  },
+  {
+    "year": 2022,
+    "state": "NE",
+    "respondents": 2227,
+    "cost_barrier_yes": 63850.15148480999,
+    "cost_barrier_weight": 370320.16482963995,
+    "cost_barrier_n": 2223,
+    "cost_barrier_pct": 17.2419
+  },
+  {
+    "year": 2022,
+    "state": "MD",
+    "respondents": 4349,
+    "cost_barrier_yes": 188284.49340654997,
+    "cost_barrier_weight": 1098051.4549101898,
+    "cost_barrier_n": 4328,
+    "cost_barrier_pct": 17.1471
+  },
+  {
+    "year": 2022,
+    "state": "KY",
+    "respondents": 1575,
+    "cost_barrier_yes": 210905.03089000005,
+    "cost_barrier_weight": 1241694.2922619702,
+    "cost_barrier_n": 1565,
+    "cost_barrier_pct": 16.9853
+  },
+  {
+    "year": 2022,
+    "state": "OH",
+    "respondents": 5339,
+    "cost_barrier_yes": 468593.8671543002,
+    "cost_barrier_weight": 2775386.5345153986,
+    "cost_barrier_n": 5310,
+    "cost_barrier_pct": 16.8839
+  },
+  {
+    "year": 2022,
+    "state": "CA",
+    "respondents": 2849,
+    "cost_barrier_yes": 1286288.6040889993,
+    "cost_barrier_weight": 7620759.134750403,
+    "cost_barrier_n": 2831,
+    "cost_barrier_pct": 16.8787
+  },
+  {
+    "year": 2022,
+    "state": "WA",
+    "respondents": 7192,
+    "cost_barrier_yes": 264896.81113040005,
+    "cost_barrier_weight": 1578329.883919383,
+    "cost_barrier_n": 7157,
+    "cost_barrier_pct": 16.7834
+  },
+  {
+    "year": 2022,
+    "state": "WV",
+    "respondents": 2026,
+    "cost_barrier_yes": 88650.81377870002,
+    "cost_barrier_weight": 543335.0328613,
+    "cost_barrier_n": 2019,
+    "cost_barrier_pct": 16.316
+  },
+  {
+    "year": 2022,
+    "state": "IN",
+    "respondents": 3058,
+    "cost_barrier_yes": 228563.69640246,
+    "cost_barrier_weight": 1431211.1476275388,
+    "cost_barrier_n": 3042,
+    "cost_barrier_pct": 15.9699
+  },
+  {
+    "year": 2022,
+    "state": "VA",
+    "respondents": 3171,
+    "cost_barrier_yes": 298003.5359414,
+    "cost_barrier_weight": 1881448.8751252997,
+    "cost_barrier_n": 3153,
+    "cost_barrier_pct": 15.839
+  },
+  {
+    "year": 2022,
+    "state": "CT",
+    "respondents": 2324,
+    "cost_barrier_yes": 110634.0268784,
+    "cost_barrier_weight": 699858.202237089,
+    "cost_barrier_n": 2310,
+    "cost_barrier_pct": 15.8081
+  },
+  {
+    "year": 2022,
+    "state": "PA",
+    "respondents": 1324,
+    "cost_barrier_yes": 445198.34904299997,
+    "cost_barrier_weight": 2947637.3174050013,
+    "cost_barrier_n": 1323,
+    "cost_barrier_pct": 15.1036
+  },
+  {
+    "year": 2022,
+    "state": "MT",
+    "respondents": 2272,
+    "cost_barrier_yes": 38524.536654430005,
+    "cost_barrier_weight": 258363.09304460985,
+    "cost_barrier_n": 2261,
+    "cost_barrier_pct": 14.911
+  },
+  {
+    "year": 2022,
+    "state": "ND",
+    "respondents": 1200,
+    "cost_barrier_yes": 22916.957352800007,
+    "cost_barrier_weight": 153922.95606510004,
+    "cost_barrier_n": 1190,
+    "cost_barrier_pct": 14.8886
+  },
+  {
+    "year": 2022,
+    "state": "NM",
+    "respondents": 1649,
+    "cost_barrier_yes": 73215.86333177,
+    "cost_barrier_weight": 498147.0611187703,
+    "cost_barrier_n": 1645,
+    "cost_barrier_pct": 14.6976
+  },
+  {
+    "year": 2022,
+    "state": "SD",
+    "respondents": 2313,
+    "cost_barrier_yes": 25264.01428618999,
+    "cost_barrier_weight": 172447.83449616,
+    "cost_barrier_n": 2299,
+    "cost_barrier_pct": 14.6502
+  },
+  {
+    "year": 2022,
+    "state": "DC",
+    "respondents": 671,
+    "cost_barrier_yes": 14589.984544100003,
+    "cost_barrier_weight": 102619.71018662999,
+    "cost_barrier_n": 666,
+    "cost_barrier_pct": 14.2175
+  },
+  {
+    "year": 2022,
+    "state": "DE",
+    "respondents": 1101,
+    "cost_barrier_yes": 29146.2016845,
+    "cost_barrier_weight": 205381.1645540301,
+    "cost_barrier_n": 1101,
+    "cost_barrier_pct": 14.1913
+  },
+  {
+    "year": 2022,
+    "state": "MI",
+    "respondents": 2888,
+    "cost_barrier_yes": 308686.78723680007,
+    "cost_barrier_weight": 2180316.369385098,
+    "cost_barrier_n": 2876,
+    "cost_barrier_pct": 14.1579
+  },
+  {
+    "year": 2022,
+    "state": "NH",
+    "respondents": 2036,
+    "cost_barrier_yes": 41249.197221699986,
+    "cost_barrier_weight": 295915.5012339197,
+    "cost_barrier_n": 2021,
+    "cost_barrier_pct": 13.9395
+  },
+  {
+    "year": 2022,
+    "state": "MN",
+    "respondents": 4210,
+    "cost_barrier_yes": 151002.69996220001,
+    "cost_barrier_weight": 1090061.0653499998,
+    "cost_barrier_n": 4187,
+    "cost_barrier_pct": 13.8527
+  },
+  {
+    "year": 2022,
+    "state": "OR",
+    "respondents": 1679,
+    "cost_barrier_yes": 135601.47681300002,
+    "cost_barrier_weight": 979414.7090666,
+    "cost_barrier_n": 1673,
+    "cost_barrier_pct": 13.8452
+  },
+  {
+    "year": 2022,
+    "state": "IA",
+    "respondents": 2513,
+    "cost_barrier_yes": 87245.4019916,
+    "cost_barrier_weight": 646030.6624170293,
+    "cost_barrier_n": 2499,
+    "cost_barrier_pct": 13.5048
+  },
+  {
+    "year": 2022,
+    "state": "WI",
+    "respondents": 3374,
+    "cost_barrier_yes": 169919.21116,
+    "cost_barrier_weight": 1271609.8814935996,
+    "cost_barrier_n": 3362,
+    "cost_barrier_pct": 13.3625
+  },
+  {
+    "year": 2022,
+    "state": "PR",
+    "respondents": 2531,
+    "cost_barrier_yes": 171860.75413290007,
+    "cost_barrier_weight": 1296693.32534464,
+    "cost_barrier_n": 2528,
+    "cost_barrier_pct": 13.2538
+  },
+  {
+    "year": 2022,
+    "state": "RI",
+    "respondents": 1592,
+    "cost_barrier_yes": 30456.898732399994,
+    "cost_barrier_weight": 239742.16659273003,
+    "cost_barrier_n": 1585,
+    "cost_barrier_pct": 12.704
+  },
+  {
+    "year": 2022,
+    "state": "MA",
+    "respondents": 2920,
+    "cost_barrier_yes": 178442.76107960002,
+    "cost_barrier_weight": 1481222.84969475,
+    "cost_barrier_n": 2904,
+    "cost_barrier_pct": 12.047
+  },
+  {
+    "year": 2022,
+    "state": "ME",
+    "respondents": 3622,
+    "cost_barrier_yes": 41003.94994069998,
+    "cost_barrier_weight": 360623.43264972005,
+    "cost_barrier_n": 3608,
+    "cost_barrier_pct": 11.3703
+  },
+  {
+    "year": 2022,
+    "state": "VT",
+    "respondents": 2088,
+    "cost_barrier_yes": 13354.880091129999,
+    "cost_barrier_weight": 129563.95535112,
+    "cost_barrier_n": 2085,
+    "cost_barrier_pct": 10.3076
+  },
+  {
+    "year": 2022,
+    "state": "HI",
+    "respondents": 2042,
+    "cost_barrier_yes": 25075.88315557,
+    "cost_barrier_weight": 260958.41935856978,
+    "cost_barrier_n": 2037,
+    "cost_barrier_pct": 9.6091
+  },
+  {
+    "year": 2023,
+    "state": "TX",
+    "respondents": 3115,
+    "cost_barrier_yes": 2062351.4141253,
+    "cost_barrier_weight": 6680709.509179832,
+    "cost_barrier_n": 3094,
+    "cost_barrier_pct": 30.8702
+  },
+  {
+    "year": 2023,
+    "state": "GU",
+    "respondents": 496,
+    "cost_barrier_yes": 9682.42035079,
+    "cost_barrier_weight": 33837.978688920004,
+    "cost_barrier_n": 495,
+    "cost_barrier_pct": 28.6141
+  },
+  {
+    "year": 2023,
+    "state": "GA",
+    "respondents": 2536,
+    "cost_barrier_yes": 632711.7615160001,
+    "cost_barrier_weight": 2312499.033897102,
+    "cost_barrier_n": 2519,
+    "cost_barrier_pct": 27.3605
+  },
+  {
+    "year": 2023,
+    "state": "VI",
+    "respondents": 608,
+    "cost_barrier_yes": 5143.3253373299995,
+    "cost_barrier_weight": 19813.31336033999,
+    "cost_barrier_n": 604,
+    "cost_barrier_pct": 25.9589
+  },
+  {
+    "year": 2023,
+    "state": "NV",
+    "respondents": 893,
+    "cost_barrier_yes": 194082.0883918,
+    "cost_barrier_weight": 801496.0291610999,
+    "cost_barrier_n": 889,
+    "cost_barrier_pct": 24.215
+  },
+  {
+    "year": 2023,
+    "state": "TN",
+    "respondents": 2020,
+    "cost_barrier_yes": 455854.94848739996,
+    "cost_barrier_weight": 1894162.4463409008,
+    "cost_barrier_n": 2009,
+    "cost_barrier_pct": 24.0663
+  },
+  {
+    "year": 2023,
+    "state": "SC",
+    "respondents": 3204,
+    "cost_barrier_yes": 278364.9328745999,
+    "cost_barrier_weight": 1287141.4992041,
+    "cost_barrier_n": 3181,
+    "cost_barrier_pct": 21.6266
+  },
+  {
+    "year": 2023,
+    "state": "AR",
+    "respondents": 2150,
+    "cost_barrier_yes": 191293.3423506,
+    "cost_barrier_weight": 891969.0741228003,
+    "cost_barrier_n": 2138,
+    "cost_barrier_pct": 21.4462
+  },
+  {
+    "year": 2023,
+    "state": "MS",
+    "respondents": 1471,
+    "cost_barrier_yes": 175823.13995309992,
+    "cost_barrier_weight": 829365.1672225004,
+    "cost_barrier_n": 1464,
+    "cost_barrier_pct": 21.1997
+  },
+  {
+    "year": 2023,
+    "state": "DC",
+    "respondents": 718,
+    "cost_barrier_yes": 24744.2516148,
+    "cost_barrier_weight": 118801.09736475002,
+    "cost_barrier_n": 714,
+    "cost_barrier_pct": 20.8283
+  },
+  {
+    "year": 2023,
+    "state": "UT",
+    "respondents": 3236,
+    "cost_barrier_yes": 136943.54537829998,
+    "cost_barrier_weight": 661115.8321955404,
+    "cost_barrier_n": 3218,
+    "cost_barrier_pct": 20.714
+  },
+  {
+    "year": 2023,
+    "state": "WY",
+    "respondents": 1483,
+    "cost_barrier_yes": 27275.570308300008,
+    "cost_barrier_weight": 132837.23273460008,
+    "cost_barrier_n": 1471,
+    "cost_barrier_pct": 20.5331
+  },
+  {
+    "year": 2023,
+    "state": "AL",
+    "respondents": 1667,
+    "cost_barrier_yes": 291710.01393769996,
+    "cost_barrier_weight": 1426387.8065633015,
+    "cost_barrier_n": 1661,
+    "cost_barrier_pct": 20.451
+  },
+  {
+    "year": 2023,
+    "state": "FL",
+    "respondents": 4410,
+    "cost_barrier_yes": 1096803.7812740996,
+    "cost_barrier_weight": 5396765.624814071,
+    "cost_barrier_n": 4394,
+    "cost_barrier_pct": 20.3234
+  },
+  {
+    "year": 2023,
+    "state": "IL",
+    "respondents": 1362,
+    "cost_barrier_yes": 509866.85290199996,
+    "cost_barrier_weight": 2536877.1032532994,
+    "cost_barrier_n": 1356,
+    "cost_barrier_pct": 20.0982
+  },
+  {
+    "year": 2023,
+    "state": "OK",
+    "respondents": 2511,
+    "cost_barrier_yes": 226840.4275748,
+    "cost_barrier_weight": 1146781.9497114,
+    "cost_barrier_n": 2497,
+    "cost_barrier_pct": 19.7806
+  },
+  {
+    "year": 2023,
+    "state": "CO",
+    "respondents": 2308,
+    "cost_barrier_yes": 232706.28739130002,
+    "cost_barrier_weight": 1185613.2515362003,
+    "cost_barrier_n": 2294,
+    "cost_barrier_pct": 19.6275
+  },
+  {
+    "year": 2023,
+    "state": "MO",
+    "respondents": 2737,
+    "cost_barrier_yes": 322847.82375680015,
+    "cost_barrier_weight": 1666567.0145474994,
+    "cost_barrier_n": 2718,
+    "cost_barrier_pct": 19.372
+  },
+  {
+    "year": 2023,
+    "state": "WV",
+    "respondents": 1710,
+    "cost_barrier_yes": 103641.69904479999,
+    "cost_barrier_weight": 546478.7334136004,
+    "cost_barrier_n": 1702,
+    "cost_barrier_pct": 18.9654
+  },
+  {
+    "year": 2023,
+    "state": "ID",
+    "respondents": 2477,
+    "cost_barrier_yes": 93461.69984850001,
+    "cost_barrier_weight": 493770.08872049954,
+    "cost_barrier_n": 2465,
+    "cost_barrier_pct": 18.9282
+  },
+  {
+    "year": 2023,
+    "state": "KS",
+    "respondents": 3026,
+    "cost_barrier_yes": 122948.69901360007,
+    "cost_barrier_weight": 652809.8871134995,
+    "cost_barrier_n": 3012,
+    "cost_barrier_pct": 18.8338
+  },
+  {
+    "year": 2023,
+    "state": "MD",
+    "respondents": 4733,
+    "cost_barrier_yes": 206988.03314865998,
+    "cost_barrier_weight": 1130997.5745087094,
+    "cost_barrier_n": 4714,
+    "cost_barrier_pct": 18.3014
+  },
+  {
+    "year": 2023,
+    "state": "AZ",
+    "respondents": 4004,
+    "cost_barrier_yes": 309027.9662778401,
+    "cost_barrier_weight": 1699723.2204282912,
+    "cost_barrier_n": 3979,
+    "cost_barrier_pct": 18.1811
+  },
+  {
+    "year": 2023,
+    "state": "SD",
+    "respondents": 1874,
+    "cost_barrier_yes": 37557.05757454,
+    "cost_barrier_weight": 207150.15041785006,
+    "cost_barrier_n": 1860,
+    "cost_barrier_pct": 18.1304
+  },
+  {
+    "year": 2023,
+    "state": "NJ",
+    "respondents": 2194,
+    "cost_barrier_yes": 296689.24856900016,
+    "cost_barrier_weight": 1641604.2911248994,
+    "cost_barrier_n": 2178,
+    "cost_barrier_pct": 18.0731
+  },
+  {
+    "year": 2023,
+    "state": "NC",
+    "respondents": 1315,
+    "cost_barrier_yes": 469406.7803891799,
+    "cost_barrier_weight": 2625208.2205444193,
+    "cost_barrier_n": 1313,
+    "cost_barrier_pct": 17.8807
+  },
+  {
+    "year": 2023,
+    "state": "AK",
+    "respondents": 1609,
+    "cost_barrier_yes": 27656.293321109995,
+    "cost_barrier_weight": 158787.91870963006,
+    "cost_barrier_n": 1597,
+    "cost_barrier_pct": 17.4171
+  },
+  {
+    "year": 2023,
+    "state": "LA",
+    "respondents": 1990,
+    "cost_barrier_yes": 209076.3076444,
+    "cost_barrier_weight": 1218875.537547101,
+    "cost_barrier_n": 1977,
+    "cost_barrier_pct": 17.1532
+  },
+  {
+    "year": 2023,
+    "state": "NY",
+    "respondents": 4347,
+    "cost_barrier_yes": 666882.0713111,
+    "cost_barrier_weight": 3901628.2636332964,
+    "cost_barrier_n": 4317,
+    "cost_barrier_pct": 17.0924
+  },
+  {
+    "year": 2023,
+    "state": "CA",
+    "respondents": 3597,
+    "cost_barrier_yes": 1396739.4974718,
+    "cost_barrier_weight": 8197013.777795099,
+    "cost_barrier_n": 3571,
+    "cost_barrier_pct": 17.0396
+  },
+  {
+    "year": 2023,
+    "state": "IN",
+    "respondents": 3357,
+    "cost_barrier_yes": 258877.86840540002,
+    "cost_barrier_weight": 1528529.9241524008,
+    "cost_barrier_n": 3345,
+    "cost_barrier_pct": 16.9364
+  },
+  {
+    "year": 2023,
+    "state": "ND",
+    "respondents": 1584,
+    "cost_barrier_yes": 25920.196606499994,
+    "cost_barrier_weight": 153917.21327983006,
+    "cost_barrier_n": 1575,
+    "cost_barrier_pct": 16.8403
+  },
+  {
+    "year": 2023,
+    "state": "WA",
+    "respondents": 7348,
+    "cost_barrier_yes": 267397.23627211,
+    "cost_barrier_weight": 1623828.943650646,
+    "cost_barrier_n": 7304,
+    "cost_barrier_pct": 16.4671
+  },
+  {
+    "year": 2023,
+    "state": "OH",
+    "respondents": 4014,
+    "cost_barrier_yes": 424120.14170100004,
+    "cost_barrier_weight": 2593110.707855596,
+    "cost_barrier_n": 3988,
+    "cost_barrier_pct": 16.3557
+  },
+  {
+    "year": 2023,
+    "state": "MN",
+    "respondents": 4374,
+    "cost_barrier_yes": 178058.66434360007,
+    "cost_barrier_weight": 1105870.3911398998,
+    "cost_barrier_n": 4347,
+    "cost_barrier_pct": 16.1012
+  },
+  {
+    "year": 2023,
+    "state": "NM",
+    "respondents": 1147,
+    "cost_barrier_yes": 85896.78866513004,
+    "cost_barrier_weight": 535503.9827701901,
+    "cost_barrier_n": 1143,
+    "cost_barrier_pct": 16.0404
+  },
+  {
+    "year": 2023,
+    "state": "MI",
+    "respondents": 3073,
+    "cost_barrier_yes": 369955.7762907001,
+    "cost_barrier_weight": 2326675.6063659997,
+    "cost_barrier_n": 3057,
+    "cost_barrier_pct": 15.9006
+  },
+  {
+    "year": 2023,
+    "state": "MT",
+    "respondents": 2332,
+    "cost_barrier_yes": 43605.289287019994,
+    "cost_barrier_weight": 278004.60761982016,
+    "cost_barrier_n": 2320,
+    "cost_barrier_pct": 15.6851
+  },
+  {
+    "year": 2023,
+    "state": "VA",
+    "respondents": 2263,
+    "cost_barrier_yes": 298959.3273284001,
+    "cost_barrier_weight": 1975280.4354881993,
+    "cost_barrier_n": 2252,
+    "cost_barrier_pct": 15.135
+  },
+  {
+    "year": 2023,
+    "state": "OR",
+    "respondents": 1824,
+    "cost_barrier_yes": 145008.2136085,
+    "cost_barrier_weight": 969267.0614530994,
+    "cost_barrier_n": 1811,
+    "cost_barrier_pct": 14.9606
+  },
+  {
+    "year": 2023,
+    "state": "RI",
+    "respondents": 1520,
+    "cost_barrier_yes": 36250.94971889999,
+    "cost_barrier_weight": 243675.77761300025,
+    "cost_barrier_n": 1515,
+    "cost_barrier_pct": 14.8767
+  },
+  {
+    "year": 2023,
+    "state": "CT",
+    "respondents": 2206,
+    "cost_barrier_yes": 97318.68025979999,
+    "cost_barrier_weight": 658522.4761517891,
+    "cost_barrier_n": 2199,
+    "cost_barrier_pct": 14.7783
+  },
+  {
+    "year": 2023,
+    "state": "WI",
+    "respondents": 3990,
+    "cost_barrier_yes": 177087.84392809993,
+    "cost_barrier_weight": 1221528.7583269994,
+    "cost_barrier_n": 3976,
+    "cost_barrier_pct": 14.4972
+  },
+  {
+    "year": 2023,
+    "state": "NE",
+    "respondents": 3676,
+    "cost_barrier_yes": 55096.26031537001,
+    "cost_barrier_weight": 389126.5469341398,
+    "cost_barrier_n": 3664,
+    "cost_barrier_pct": 14.159
+  },
+  {
+    "year": 2023,
+    "state": "DE",
+    "respondents": 1324,
+    "cost_barrier_yes": 30762.3605943,
+    "cost_barrier_weight": 226848.59331738003,
+    "cost_barrier_n": 1318,
+    "cost_barrier_pct": 13.5607
+  },
+  {
+    "year": 2023,
+    "state": "HI",
+    "respondents": 2237,
+    "cost_barrier_yes": 39267.59606022,
+    "cost_barrier_weight": 296395.47305203014,
+    "cost_barrier_n": 2233,
+    "cost_barrier_pct": 13.2484
+  },
+  {
+    "year": 2023,
+    "state": "MA",
+    "respondents": 2412,
+    "cost_barrier_yes": 183941.46129260003,
+    "cost_barrier_weight": 1442434.0675858103,
+    "cost_barrier_n": 2397,
+    "cost_barrier_pct": 12.7522
+  },
+  {
+    "year": 2023,
+    "state": "ME",
+    "respondents": 4148,
+    "cost_barrier_yes": 45149.66435820999,
+    "cost_barrier_weight": 356172.64868964994,
+    "cost_barrier_n": 4129,
+    "cost_barrier_pct": 12.6763
+  },
+  {
+    "year": 2023,
+    "state": "NH",
+    "respondents": 2052,
+    "cost_barrier_yes": 38504.864568000005,
+    "cost_barrier_weight": 306110.95951893984,
+    "cost_barrier_n": 2040,
+    "cost_barrier_pct": 12.5787
+  },
+  {
+    "year": 2023,
+    "state": "IA",
+    "respondents": 2575,
+    "cost_barrier_yes": 79541.23241829994,
+    "cost_barrier_weight": 665672.6843763293,
+    "cost_barrier_n": 2566,
+    "cost_barrier_pct": 11.949
+  },
+  {
+    "year": 2023,
+    "state": "PR",
+    "respondents": 1965,
+    "cost_barrier_yes": 132749.3145588,
+    "cost_barrier_weight": 1153524.4999175,
+    "cost_barrier_n": 1963,
+    "cost_barrier_pct": 11.5081
+  },
+  {
+    "year": 2023,
+    "state": "VT",
+    "respondents": 1901,
+    "cost_barrier_yes": 14865.5253574,
+    "cost_barrier_weight": 137897.85294070997,
+    "cost_barrier_n": 1884,
+    "cost_barrier_pct": 10.7801
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "prediction": 0,
+    "profile": "Mid-range states",
+    "size": 17,
+    "mobility_pct": 12.9377,
+    "hearing_pct": 8.049476470588235,
+    "vision_pct": 4.392564705882353,
+    "cognitive_pct": 13.815276470588236,
+    "cost_barrier_pct": 9.632235294117647,
+    "dependency_rate": 4.646484304179337,
+    "annual_growth_pct": 3.9895787006506587
+  },
+  {
+    "prediction": 4,
+    "profile": "Lower disability burden, lower power dependency",
+    "size": 15,
+    "mobility_pct": 11.826253333333336,
+    "hearing_pct": 5.802953333333334,
+    "vision_pct": 4.456239999999999,
+    "cognitive_pct": 11.864093333333333,
+    "cost_barrier_pct": 9.095046666666667,
+    "dependency_rate": 3.402537702553012,
+    "annual_growth_pct": 4.093774928411423
+  },
+  {
+    "prediction": 1,
+    "profile": "Higher disability burden, higher power dependency",
+    "size": 10,
+    "mobility_pct": 18.55103,
+    "hearing_pct": 9.30838,
+    "vision_pct": 8.59355,
+    "cognitive_pct": 17.33862,
+    "cost_barrier_pct": 12.82037,
+    "dependency_rate": 6.171134070414545,
+    "annual_growth_pct": 2.7762216687445167
+  },
+  {
+    "prediction": 3,
+    "profile": "Mid-range disability burden, lower power dependency",
+    "size": 6,
+    "mobility_pct": 14.6678,
+    "hearing_pct": 6.8867666666666665,
+    "vision_pct": 6.379683333333333,
+    "cognitive_pct": 13.62593333333333,
+    "cost_barrier_pct": 15.870800000000001,
+    "dependency_rate": 3.3477008491534868,
+    "annual_growth_pct": 8.517118212598584
+  },
+  {
+    "prediction": 2,
+    "profile": "Mid-range disability burden, higher power dependency",
+    "size": 4,
+    "mobility_pct": 11.92965,
+    "hearing_pct": 7.628275,
+    "vision_pct": 5.238675000000001,
+    "cognitive_pct": 14.06235,
+    "cost_barrier_pct": 11.597550000000002,
+    "dependency_rate": 10.898023070903578,
+    "annual_growth_pct": 6.396394538863759
+  }
+]

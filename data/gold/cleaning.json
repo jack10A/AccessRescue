@@ -1,0 +1,16 @@
+[
+  {
+    "source": "CDC BRFSS",
+    "bronze": 878455,
+    "silver": 878455,
+    "duplicate_keys": 0,
+    "invalid_identity": 0,
+    "invalid_dates": 6
+  },
+  {
+    "source": "HHS emPOWER monthly",
+    "bronze": 844872,
+    "silver": 844872,
+    "duplicate_keys": 0
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "k": 5,
+  "n": 52,
+  "silhouette": 0.363268836737661,
+  "seed_agreement": 0.8653846153846154,
+  "features": [
+    "mobility_pct",
+    "hearing_pct",
+    "vision_pct",
+    "cognitive_pct",
+    "cost_barrier_pct",
+    "dependency_rate",
+    "annual_growth_pct"
+  ],
+  "selection": "Highest silhouette among fully populated models with each cluster at least 1% and at least two entities, preferring K of at least 3 so profiles separate more than size. Highest score overall if none qualify."
+}

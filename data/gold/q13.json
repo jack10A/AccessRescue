@@ -1,0 +1,482 @@
+[
+  {
+    "year": 2022,
+    "state": "AR",
+    "indicator": "cognitive",
+    "prevalence_pct": 19.1535,
+    "valid_responses": 4894,
+    "rank": 1
+  },
+  {
+    "year": 2022,
+    "state": "LA",
+    "indicator": "cognitive",
+    "prevalence_pct": 18.9238,
+    "valid_responses": 5330,
+    "rank": 2
+  },
+  {
+    "year": 2022,
+    "state": "PR",
+    "indicator": "cognitive",
+    "prevalence_pct": 18.8581,
+    "valid_responses": 5444,
+    "rank": 3
+  },
+  {
+    "year": 2022,
+    "state": "WV",
+    "indicator": "cognitive",
+    "prevalence_pct": 18.8263,
+    "valid_responses": 4838,
+    "rank": 4
+  },
+  {
+    "year": 2022,
+    "state": "OK",
+    "indicator": "cognitive",
+    "prevalence_pct": 17.8442,
+    "valid_responses": 5494,
+    "rank": 5
+  },
+  {
+    "year": 2022,
+    "state": "OK",
+    "indicator": "hearing",
+    "prevalence_pct": 12.0043,
+    "valid_responses": 5559,
+    "rank": 1
+  },
+  {
+    "year": 2022,
+    "state": "MT",
+    "indicator": "hearing",
+    "prevalence_pct": 10.7623,
+    "valid_responses": 6885,
+    "rank": 2
+  },
+  {
+    "year": 2022,
+    "state": "KY",
+    "indicator": "hearing",
+    "prevalence_pct": 10.6533,
+    "valid_responses": 3946,
+    "rank": 3
+  },
+  {
+    "year": 2022,
+    "state": "NC",
+    "indicator": "hearing",
+    "prevalence_pct": 10.1895,
+    "valid_responses": 4402,
+    "rank": 4
+  },
+  {
+    "year": 2022,
+    "state": "MS",
+    "indicator": "hearing",
+    "prevalence_pct": 9.9873,
+    "valid_responses": 4134,
+    "rank": 5
+  },
+  {
+    "year": 2022,
+    "state": "PR",
+    "indicator": "independent_living",
+    "prevalence_pct": 12.9949,
+    "valid_responses": 5458,
+    "rank": 1
+  },
+  {
+    "year": 2022,
+    "state": "WV",
+    "indicator": "independent_living",
+    "prevalence_pct": 11.9065,
+    "valid_responses": 4837,
+    "rank": 2
+  },
+  {
+    "year": 2022,
+    "state": "AR",
+    "indicator": "independent_living",
+    "prevalence_pct": 11.1538,
+    "valid_responses": 4866,
+    "rank": 3
+  },
+  {
+    "year": 2022,
+    "state": "AL",
+    "indicator": "independent_living",
+    "prevalence_pct": 10.5986,
+    "valid_responses": 4367,
+    "rank": 4
+  },
+  {
+    "year": 2022,
+    "state": "LA",
+    "indicator": "independent_living",
+    "prevalence_pct": 10.4381,
+    "valid_responses": 5314,
+    "rank": 5
+  },
+  {
+    "year": 2022,
+    "state": "PR",
+    "indicator": "mobility",
+    "prevalence_pct": 23.5649,
+    "valid_responses": 5459,
+    "rank": 1
+  },
+  {
+    "year": 2022,
+    "state": "WV",
+    "indicator": "mobility",
+    "prevalence_pct": 20.8909,
+    "valid_responses": 4852,
+    "rank": 2
+  },
+  {
+    "year": 2022,
+    "state": "AR",
+    "indicator": "mobility",
+    "prevalence_pct": 19.9732,
+    "valid_responses": 4895,
+    "rank": 3
+  },
+  {
+    "year": 2022,
+    "state": "MS",
+    "indicator": "mobility",
+    "prevalence_pct": 19.4673,
+    "valid_responses": 4103,
+    "rank": 4
+  },
+  {
+    "year": 2022,
+    "state": "VI",
+    "indicator": "mobility",
+    "prevalence_pct": 19.2506,
+    "valid_responses": 1447,
+    "rank": 5
+  },
+  {
+    "year": 2022,
+    "state": "PR",
+    "indicator": "self_care",
+    "prevalence_pct": 6.6792,
+    "valid_responses": 5460,
+    "rank": 1
+  },
+  {
+    "year": 2022,
+    "state": "WV",
+    "indicator": "self_care",
+    "prevalence_pct": 6.6036,
+    "valid_responses": 4857,
+    "rank": 2
+  },
+  {
+    "year": 2022,
+    "state": "VI",
+    "indicator": "self_care",
+    "prevalence_pct": 6.5571,
+    "valid_responses": 1452,
+    "rank": 3
+  },
+  {
+    "year": 2022,
+    "state": "MS",
+    "indicator": "self_care",
+    "prevalence_pct": 5.9725,
+    "valid_responses": 4106,
+    "rank": 4
+  },
+  {
+    "year": 2022,
+    "state": "LA",
+    "indicator": "self_care",
+    "prevalence_pct": 5.9228,
+    "valid_responses": 5347,
+    "rank": 5
+  },
+  {
+    "year": 2022,
+    "state": "PR",
+    "indicator": "vision",
+    "prevalence_pct": 17.9056,
+    "valid_responses": 5464,
+    "rank": 1
+  },
+  {
+    "year": 2022,
+    "state": "MS",
+    "indicator": "vision",
+    "prevalence_pct": 10.508,
+    "valid_responses": 4116,
+    "rank": 2
+  },
+  {
+    "year": 2022,
+    "state": "VI",
+    "indicator": "vision",
+    "prevalence_pct": 9.7212,
+    "valid_responses": 1461,
+    "rank": 3
+  },
+  {
+    "year": 2022,
+    "state": "GU",
+    "indicator": "vision",
+    "prevalence_pct": 9.4218,
+    "valid_responses": 2157,
+    "rank": 4
+  },
+  {
+    "year": 2022,
+    "state": "KY",
+    "indicator": "vision",
+    "prevalence_pct": 7.9761,
+    "valid_responses": 3943,
+    "rank": 5
+  },
+  {
+    "year": 2023,
+    "state": "WV",
+    "indicator": "cognitive",
+    "prevalence_pct": 19.7253,
+    "valid_responses": 4236,
+    "rank": 1
+  },
+  {
+    "year": 2023,
+    "state": "AR",
+    "indicator": "cognitive",
+    "prevalence_pct": 19.4786,
+    "valid_responses": 5126,
+    "rank": 2
+  },
+  {
+    "year": 2023,
+    "state": "TN",
+    "indicator": "cognitive",
+    "prevalence_pct": 17.7871,
+    "valid_responses": 5354,
+    "rank": 3
+  },
+  {
+    "year": 2023,
+    "state": "OK",
+    "indicator": "cognitive",
+    "prevalence_pct": 17.7641,
+    "valid_responses": 6408,
+    "rank": 4
+  },
+  {
+    "year": 2023,
+    "state": "LA",
+    "indicator": "cognitive",
+    "prevalence_pct": 17.6459,
+    "valid_responses": 5093,
+    "rank": 5
+  },
+  {
+    "year": 2023,
+    "state": "ID",
+    "indicator": "hearing",
+    "prevalence_pct": 10.6151,
+    "valid_responses": 6784,
+    "rank": 1
+  },
+  {
+    "year": 2023,
+    "state": "AR",
+    "indicator": "hearing",
+    "prevalence_pct": 10.1632,
+    "valid_responses": 5172,
+    "rank": 2
+  },
+  {
+    "year": 2023,
+    "state": "OK",
+    "indicator": "hearing",
+    "prevalence_pct": 9.9739,
+    "valid_responses": 6483,
+    "rank": 3
+  },
+  {
+    "year": 2023,
+    "state": "MO",
+    "indicator": "hearing",
+    "prevalence_pct": 9.7084,
+    "valid_responses": 7081,
+    "rank": 4
+  },
+  {
+    "year": 2023,
+    "state": "MT",
+    "indicator": "hearing",
+    "prevalence_pct": 9.6962,
+    "valid_responses": 7000,
+    "rank": 5
+  },
+  {
+    "year": 2023,
+    "state": "WV",
+    "indicator": "independent_living",
+    "prevalence_pct": 13.3386,
+    "valid_responses": 4230,
+    "rank": 1
+  },
+  {
+    "year": 2023,
+    "state": "PR",
+    "indicator": "independent_living",
+    "prevalence_pct": 11.7516,
+    "valid_responses": 4550,
+    "rank": 2
+  },
+  {
+    "year": 2023,
+    "state": "TN",
+    "indicator": "independent_living",
+    "prevalence_pct": 11.3658,
+    "valid_responses": 5361,
+    "rank": 3
+  },
+  {
+    "year": 2023,
+    "state": "AR",
+    "indicator": "independent_living",
+    "prevalence_pct": 11.2311,
+    "valid_responses": 5093,
+    "rank": 4
+  },
+  {
+    "year": 2023,
+    "state": "NV",
+    "indicator": "independent_living",
+    "prevalence_pct": 10.735,
+    "valid_responses": 2551,
+    "rank": 5
+  },
+  {
+    "year": 2023,
+    "state": "PR",
+    "indicator": "mobility",
+    "prevalence_pct": 22.6994,
+    "valid_responses": 4556,
+    "rank": 1
+  },
+  {
+    "year": 2023,
+    "state": "MS",
+    "indicator": "mobility",
+    "prevalence_pct": 20.1572,
+    "valid_responses": 3977,
+    "rank": 2
+  },
+  {
+    "year": 2023,
+    "state": "WV",
+    "indicator": "mobility",
+    "prevalence_pct": 20.0827,
+    "valid_responses": 4238,
+    "rank": 3
+  },
+  {
+    "year": 2023,
+    "state": "AR",
+    "indicator": "mobility",
+    "prevalence_pct": 19.0053,
+    "valid_responses": 5127,
+    "rank": 4
+  },
+  {
+    "year": 2023,
+    "state": "LA",
+    "indicator": "mobility",
+    "prevalence_pct": 18.1484,
+    "valid_responses": 5091,
+    "rank": 5
+  },
+  {
+    "year": 2023,
+    "state": "PR",
+    "indicator": "self_care",
+    "prevalence_pct": 6.8927,
+    "valid_responses": 4552,
+    "rank": 1
+  },
+  {
+    "year": 2023,
+    "state": "TN",
+    "indicator": "self_care",
+    "prevalence_pct": 5.7827,
+    "valid_responses": 5390,
+    "rank": 2
+  },
+  {
+    "year": 2023,
+    "state": "LA",
+    "indicator": "self_care",
+    "prevalence_pct": 5.6588,
+    "valid_responses": 5105,
+    "rank": 3
+  },
+  {
+    "year": 2023,
+    "state": "WV",
+    "indicator": "self_care",
+    "prevalence_pct": 5.4812,
+    "valid_responses": 4246,
+    "rank": 4
+  },
+  {
+    "year": 2023,
+    "state": "MS",
+    "indicator": "self_care",
+    "prevalence_pct": 5.1624,
+    "valid_responses": 3984,
+    "rank": 5
+  },
+  {
+    "year": 2023,
+    "state": "PR",
+    "indicator": "vision",
+    "prevalence_pct": 19.8294,
+    "valid_responses": 4558,
+    "rank": 1
+  },
+  {
+    "year": 2023,
+    "state": "NV",
+    "indicator": "vision",
+    "prevalence_pct": 8.1621,
+    "valid_responses": 2576,
+    "rank": 2
+  },
+  {
+    "year": 2023,
+    "state": "TN",
+    "indicator": "vision",
+    "prevalence_pct": 8.0461,
+    "valid_responses": 5416,
+    "rank": 3
+  },
+  {
+    "year": 2023,
+    "state": "LA",
+    "indicator": "vision",
+    "prevalence_pct": 8.0032,
+    "valid_responses": 5131,
+    "rank": 4
+  },
+  {
+    "year": 2023,
+    "state": "AR",
+    "indicator": "vision",
+    "prevalence_pct": 7.755,
+    "valid_responses": 5159,
+    "rank": 5
+  }
+]

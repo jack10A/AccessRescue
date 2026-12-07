@@ -1,0 +1,14 @@
+[
+  {
+    "year": 2022,
+    "from_date": "2022-01-04",
+    "to_date": "2023-02-21",
+    "geographies": 54
+  },
+  {
+    "year": 2023,
+    "from_date": "2023-01-03",
+    "to_date": "2024-03-05",
+    "geographies": 52
+  }
+]

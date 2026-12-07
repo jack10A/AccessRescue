@@ -1,0 +1,95 @@
+{
+  "counties": 3228,
+  "train": 2239,
+  "test": 989,
+  "features": [
+    "dec22",
+    "mean22",
+    "jan22",
+    "medicare22"
+  ],
+  "models": [
+    {
+      "model": "Repeat December 2022",
+      "rmse": 99.27334571201594,
+      "mae": 39.96359959555106,
+      "r2": 0.9978273594972561,
+      "wape_pct": 3.9952571231601386
+    },
+    {
+      "model": "MLlib linear regression",
+      "rmse": 88.5386960834148,
+      "mae": 26.80154818725619,
+      "r2": 0.998271820705044,
+      "wape_pct": 2.6794152025979057
+    }
+  ],
+  "volume_spearman": 0.9990888582270827,
+  "volume_top_n": [
+    {
+      "n": 10,
+      "overlap": 0.9,
+      "picked_share": 8.011759991204832,
+      "best_share": 8.02607470799106
+    },
+    {
+      "n": 25,
+      "overlap": 1.0,
+      "picked_share": 14.343088296977498,
+      "best_share": 14.343088296977498
+    },
+    {
+      "n": 50,
+      "overlap": 0.98,
+      "picked_share": 21.349336155009038,
+      "best_share": 21.35384980444614
+    },
+    {
+      "n": 100,
+      "overlap": 0.99,
+      "picked_share": 31.088695468263726,
+      "best_share": 31.09240310887277
+    },
+    {
+      "n": 250,
+      "overlap": 0.988,
+      "picked_share": 48.335640130599224,
+      "best_share": 48.34163683627994
+    }
+  ],
+  "rate_spearman": 0.9897020725395248,
+  "rate_top_n": [
+    {
+      "n": 10,
+      "overlap": 1.0,
+      "picked_share": 0.17998098509635685,
+      "best_share": 0.17998098509635685
+    },
+    {
+      "n": 25,
+      "overlap": 0.96,
+      "picked_share": 0.48748358215915005,
+      "best_share": 0.4962591933432294
+    },
+    {
+      "n": 50,
+      "overlap": 0.9,
+      "picked_share": 1.2907596376287844,
+      "best_share": 1.3102214174134033
+    },
+    {
+      "n": 100,
+      "overlap": 0.91,
+      "picked_share": 3.17023001816001,
+      "best_share": 3.267279858450363
+    },
+    {
+      "n": 250,
+      "overlap": 0.928,
+      "picked_share": 7.5826785626390825,
+      "best_share": 7.578274565882496
+    }
+  ],
+  "rate_counties": 2952,
+  "note": "Rankings use December 2022 values to predict the December 2023 ranking. Share columns show what share of December 2023 beneficiaries the 2022 list actually reaches, next to the best possible list for the same N."
+}

@@ -1,0 +1,530 @@
+[
+  {
+    "year": 2022,
+    "category": "$100k+",
+    "count": 96361,
+    "field": "income_group"
+  },
+  {
+    "year": 2023,
+    "category": "Unknown",
+    "count": 86623,
+    "field": "income_group"
+  },
+  {
+    "year": 2023,
+    "category": "Under $25k",
+    "count": 50256,
+    "field": "income_group"
+  },
+  {
+    "year": 2022,
+    "category": "Unknown",
+    "count": 96047,
+    "field": "income_group"
+  },
+  {
+    "year": 2023,
+    "category": "$50k–<$100k",
+    "count": 107027,
+    "field": "income_group"
+  },
+  {
+    "year": 2023,
+    "category": "$25k–<$50k",
+    "count": 86010,
+    "field": "income_group"
+  },
+  {
+    "year": 2022,
+    "category": "$25k–<$50k",
+    "count": 89125,
+    "field": "income_group"
+  },
+  {
+    "year": 2022,
+    "category": "Under $25k",
+    "count": 56015,
+    "field": "income_group"
+  },
+  {
+    "year": 2022,
+    "category": "$50k–<$100k",
+    "count": 107584,
+    "field": "income_group"
+  },
+  {
+    "year": 2023,
+    "category": "$100k+",
+    "count": 103407,
+    "field": "income_group"
+  },
+  {
+    "year": 2022,
+    "category": "Overweight",
+    "count": 139995,
+    "field": "bmi_category"
+  },
+  {
+    "year": 2022,
+    "category": "Underweight",
+    "count": 6778,
+    "field": "bmi_category"
+  },
+  {
+    "year": 2023,
+    "category": "Unknown",
+    "count": 40535,
+    "field": "bmi_category"
+  },
+  {
+    "year": 2022,
+    "category": "Unknown",
+    "count": 48806,
+    "field": "bmi_category"
+  },
+  {
+    "year": 2022,
+    "category": "Normal",
+    "count": 116976,
+    "field": "bmi_category"
+  },
+  {
+    "year": 2023,
+    "category": "Obese",
+    "count": 129906,
+    "field": "bmi_category"
+  },
+  {
+    "year": 2023,
+    "category": "Normal",
+    "count": 116500,
+    "field": "bmi_category"
+  },
+  {
+    "year": 2022,
+    "category": "Obese",
+    "count": 132577,
+    "field": "bmi_category"
+  },
+  {
+    "year": 2023,
+    "category": "Overweight",
+    "count": 139615,
+    "field": "bmi_category"
+  },
+  {
+    "year": 2023,
+    "category": "Underweight",
+    "count": 6767,
+    "field": "bmi_category"
+  },
+  {
+    "year": 2023,
+    "category": "50–64",
+    "count": 107484,
+    "field": "age_group"
+  },
+  {
+    "year": 2023,
+    "category": "Unknown",
+    "count": 7779,
+    "field": "age_group"
+  },
+  {
+    "year": 2022,
+    "category": "Unknown",
+    "count": 9079,
+    "field": "age_group"
+  },
+  {
+    "year": 2022,
+    "category": "18–34",
+    "count": 74738,
+    "field": "age_group"
+  },
+  {
+    "year": 2023,
+    "category": "18–34",
+    "count": 72330,
+    "field": "age_group"
+  },
+  {
+    "year": 2022,
+    "category": "65+",
+    "count": 159340,
+    "field": "age_group"
+  },
+  {
+    "year": 2022,
+    "category": "35–49",
+    "count": 86999,
+    "field": "age_group"
+  },
+  {
+    "year": 2023,
+    "category": "35–49",
+    "count": 82686,
+    "field": "age_group"
+  },
+  {
+    "year": 2022,
+    "category": "50–64",
+    "count": 114976,
+    "field": "age_group"
+  },
+  {
+    "year": 2023,
+    "category": "65+",
+    "count": 163044,
+    "field": "age_group"
+  },
+  {
+    "year": 2023,
+    "category": "Unknown",
+    "count": 19400,
+    "field": "independent_living"
+  },
+  {
+    "year": 2022,
+    "category": "Unknown",
+    "count": 25656,
+    "field": "independent_living"
+  },
+  {
+    "year": 2023,
+    "category": "0",
+    "count": 381959,
+    "field": "independent_living"
+  },
+  {
+    "year": 2023,
+    "category": "1",
+    "count": 31964,
+    "field": "independent_living"
+  },
+  {
+    "year": 2022,
+    "category": "0",
+    "count": 387029,
+    "field": "independent_living"
+  },
+  {
+    "year": 2022,
+    "category": "1",
+    "count": 32447,
+    "field": "independent_living"
+  },
+  {
+    "year": 2023,
+    "category": "Unknown",
+    "count": 21087,
+    "field": "any_disability"
+  },
+  {
+    "year": 2022,
+    "category": "Unknown",
+    "count": 27258,
+    "field": "any_disability"
+  },
+  {
+    "year": 2023,
+    "category": "0",
+    "count": 281113,
+    "field": "any_disability"
+  },
+  {
+    "year": 2023,
+    "category": "1",
+    "count": 131123,
+    "field": "any_disability"
+  },
+  {
+    "year": 2022,
+    "category": "0",
+    "count": 285047,
+    "field": "any_disability"
+  },
+  {
+    "year": 2022,
+    "category": "1",
+    "count": 132827,
+    "field": "any_disability"
+  },
+  {
+    "year": 2023,
+    "category": "Unknown",
+    "count": 1538,
+    "field": "cost_barrier"
+  },
+  {
+    "year": 2022,
+    "category": "Unknown",
+    "count": 1609,
+    "field": "cost_barrier"
+  },
+  {
+    "year": 2023,
+    "category": "0",
+    "count": 394587,
+    "field": "cost_barrier"
+  },
+  {
+    "year": 2023,
+    "category": "1",
+    "count": 37198,
+    "field": "cost_barrier"
+  },
+  {
+    "year": 2022,
+    "category": "0",
+    "count": 406296,
+    "field": "cost_barrier"
+  },
+  {
+    "year": 2022,
+    "category": "1",
+    "count": 37227,
+    "field": "cost_barrier"
+  },
+  {
+    "year": 2023,
+    "category": "Unknown",
+    "count": 18128,
+    "field": "cognitive"
+  },
+  {
+    "year": 2022,
+    "category": "Unknown",
+    "count": 24240,
+    "field": "cognitive"
+  },
+  {
+    "year": 2023,
+    "category": "0",
+    "count": 365547,
+    "field": "cognitive"
+  },
+  {
+    "year": 2023,
+    "category": "1",
+    "count": 49648,
+    "field": "cognitive"
+  },
+  {
+    "year": 2022,
+    "category": "0",
+    "count": 370792,
+    "field": "cognitive"
+  },
+  {
+    "year": 2022,
+    "category": "1",
+    "count": 50100,
+    "field": "cognitive"
+  },
+  {
+    "year": 2023,
+    "category": "Unknown",
+    "count": 17676,
+    "field": "self_care"
+  },
+  {
+    "year": 2022,
+    "category": "Unknown",
+    "count": 23915,
+    "field": "self_care"
+  },
+  {
+    "year": 2023,
+    "category": "0",
+    "count": 399108,
+    "field": "self_care"
+  },
+  {
+    "year": 2023,
+    "category": "1",
+    "count": 16539,
+    "field": "self_care"
+  },
+  {
+    "year": 2022,
+    "category": "0",
+    "count": 404404,
+    "field": "self_care"
+  },
+  {
+    "year": 2022,
+    "category": "1",
+    "count": 16813,
+    "field": "self_care"
+  },
+  {
+    "year": 2023,
+    "category": "Unknown",
+    "count": 17850,
+    "field": "mobility"
+  },
+  {
+    "year": 2022,
+    "category": "Unknown",
+    "count": 24012,
+    "field": "mobility"
+  },
+  {
+    "year": 2023,
+    "category": "0",
+    "count": 348452,
+    "field": "mobility"
+  },
+  {
+    "year": 2023,
+    "category": "1",
+    "count": 67021,
+    "field": "mobility"
+  },
+  {
+    "year": 2022,
+    "category": "0",
+    "count": 353039,
+    "field": "mobility"
+  },
+  {
+    "year": 2022,
+    "category": "1",
+    "count": 68081,
+    "field": "mobility"
+  },
+  {
+    "year": 2023,
+    "category": "Unknown",
+    "count": 23682,
+    "field": "multiple"
+  },
+  {
+    "year": 2022,
+    "category": "Unknown",
+    "count": 30078,
+    "field": "multiple"
+  },
+  {
+    "year": 2023,
+    "category": "0",
+    "count": 353822,
+    "field": "multiple"
+  },
+  {
+    "year": 2023,
+    "category": "1",
+    "count": 55819,
+    "field": "multiple"
+  },
+  {
+    "year": 2022,
+    "category": "0",
+    "count": 358181,
+    "field": "multiple"
+  },
+  {
+    "year": 2022,
+    "category": "1",
+    "count": 56873,
+    "field": "multiple"
+  },
+  {
+    "year": 2023,
+    "category": "Unknown",
+    "count": 14792,
+    "field": "hearing"
+  },
+  {
+    "year": 2022,
+    "category": "Unknown",
+    "count": 20647,
+    "field": "hearing"
+  },
+  {
+    "year": 2023,
+    "category": "0",
+    "count": 379796,
+    "field": "hearing"
+  },
+  {
+    "year": 2023,
+    "category": "1",
+    "count": 38735,
+    "field": "hearing"
+  },
+  {
+    "year": 2022,
+    "category": "0",
+    "count": 385539,
+    "field": "hearing"
+  },
+  {
+    "year": 2022,
+    "category": "1",
+    "count": 38946,
+    "field": "hearing"
+  },
+  {
+    "year": 2023,
+    "category": "Unknown",
+    "count": 15710,
+    "field": "vision"
+  },
+  {
+    "year": 2022,
+    "category": "Unknown",
+    "count": 21564,
+    "field": "vision"
+  },
+  {
+    "year": 2023,
+    "category": "0",
+    "count": 395423,
+    "field": "vision"
+  },
+  {
+    "year": 2023,
+    "category": "1",
+    "count": 22190,
+    "field": "vision"
+  },
+  {
+    "year": 2022,
+    "category": "0",
+    "count": 399910,
+    "field": "vision"
+  },
+  {
+    "year": 2022,
+    "category": "1",
+    "count": 23658,
+    "field": "vision"
+  },
+  {
+    "year": 2022,
+    "category": "Female",
+    "count": 235894,
+    "field": "sex"
+  },
+  {
+    "year": 2022,
+    "category": "Male",
+    "count": 209238,
+    "field": "sex"
+  },
+  {
+    "year": 2023,
+    "category": "Female",
+    "count": 229523,
+    "field": "sex"
+  },
+  {
+    "year": 2023,
+    "category": "Male",
+    "count": 203800,
+    "field": "sex"
+  }
+]

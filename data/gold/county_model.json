@@ -1,0 +1,14 @@
+{
+  "k": 3,
+  "n": 3226,
+  "silhouette": 0.36137525409597426,
+  "seed_agreement": 0.9894606323620583,
+  "features": [
+    "avg_dependent",
+    "avg_rate",
+    "peak_dependent",
+    "std_dependent",
+    "growth_pct"
+  ],
+  "selection": "Highest silhouette among fully populated models with each cluster at least 1% and at least two entities, preferring K of at least 3 so profiles separate more than size. Highest score overall if none qualify."
+}

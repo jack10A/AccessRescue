@@ -1,0 +1,394 @@
+[
+  {
+    "state": "AS",
+    "top5": 33,
+    "dependent": 33,
+    "counties_reporting": 1,
+    "top5_share_pct": 100.0
+  },
+  {
+    "state": "DC",
+    "top5": 2694,
+    "dependent": 2694,
+    "counties_reporting": 1,
+    "top5_share_pct": 100.0
+  },
+  {
+    "state": "DE",
+    "top5": 9124,
+    "dependent": 9124,
+    "counties_reporting": 3,
+    "top5_share_pct": 100.0
+  },
+  {
+    "state": "GU",
+    "top5": 241,
+    "dependent": 241,
+    "counties_reporting": 1,
+    "top5_share_pct": 100.0
+  },
+  {
+    "state": "HI",
+    "top5": 6746,
+    "dependent": 6746,
+    "counties_reporting": 5,
+    "top5_share_pct": 100.0
+  },
+  {
+    "state": "MP",
+    "top5": 75,
+    "dependent": 75,
+    "counties_reporting": 3,
+    "top5_share_pct": 100.0
+  },
+  {
+    "state": "RI",
+    "top5": 5947,
+    "dependent": 5947,
+    "counties_reporting": 5,
+    "top5_share_pct": 100.0
+  },
+  {
+    "state": "VI",
+    "top5": 222,
+    "dependent": 222,
+    "counties_reporting": 3,
+    "top5_share_pct": 100.0
+  },
+  {
+    "state": "NV",
+    "top5": 32031,
+    "dependent": 35686,
+    "counties_reporting": 17,
+    "top5_share_pct": 89.75788824749202
+  },
+  {
+    "state": "CT",
+    "top5": 18720,
+    "dependent": 21795,
+    "counties_reporting": 8,
+    "top5_share_pct": 85.89125946317962
+  },
+  {
+    "state": "AZ",
+    "top5": 58267,
+    "dependent": 70383,
+    "counties_reporting": 15,
+    "top5_share_pct": 82.78561584473523
+  },
+  {
+    "state": "NH",
+    "top5": 7228,
+    "dependent": 10029,
+    "counties_reporting": 10,
+    "top5_share_pct": 72.07099411706052
+  },
+  {
+    "state": "UT",
+    "top5": 31404,
+    "dependent": 44213,
+    "counties_reporting": 29,
+    "top5_share_pct": 71.02888290774206
+  },
+  {
+    "state": "AK",
+    "top5": 2918,
+    "dependent": 4126,
+    "counties_reporting": 29,
+    "top5_share_pct": 70.72224915172079
+  },
+  {
+    "state": "MA",
+    "top5": 26097,
+    "dependent": 41217,
+    "counties_reporting": 14,
+    "top5_share_pct": 63.31610743139966
+  },
+  {
+    "state": "NM",
+    "top5": 26641,
+    "dependent": 44639,
+    "counties_reporting": 33,
+    "top5_share_pct": 59.68099643809225
+  },
+  {
+    "state": "ME",
+    "top5": 7956,
+    "dependent": 13483,
+    "counties_reporting": 16,
+    "top5_share_pct": 59.0076392494252
+  },
+  {
+    "state": "MD",
+    "top5": 20683,
+    "dependent": 36966,
+    "counties_reporting": 24,
+    "top5_share_pct": 55.95141481361251
+  },
+  {
+    "state": "VT",
+    "top5": 3022,
+    "dependent": 5480,
+    "counties_reporting": 14,
+    "top5_share_pct": 55.14598540145985
+  },
+  {
+    "state": "WY",
+    "top5": 8589,
+    "dependent": 15983,
+    "counties_reporting": 23,
+    "top5_share_pct": 53.738346993680786
+  },
+  {
+    "state": "ID",
+    "top5": 14835,
+    "dependent": 27843,
+    "counties_reporting": 44,
+    "top5_share_pct": 53.28089645512337
+  },
+  {
+    "state": "WA",
+    "top5": 27804,
+    "dependent": 52962,
+    "counties_reporting": 39,
+    "top5_share_pct": 52.49801744647106
+  },
+  {
+    "state": "CA",
+    "top5": 124936,
+    "dependent": 245943,
+    "counties_reporting": 58,
+    "top5_share_pct": 50.79876231484531
+  },
+  {
+    "state": "CO",
+    "top5": 57393,
+    "dependent": 113950,
+    "counties_reporting": 64,
+    "top5_share_pct": 50.36682755594559
+  },
+  {
+    "state": "IL",
+    "top5": 45096,
+    "dependent": 98966,
+    "counties_reporting": 102,
+    "top5_share_pct": 45.56716448073075
+  },
+  {
+    "state": "NE",
+    "top5": 9664,
+    "dependent": 21580,
+    "counties_reporting": 93,
+    "top5_share_pct": 44.782205746061166
+  },
+  {
+    "state": "SD",
+    "top5": 4953,
+    "dependent": 11118,
+    "counties_reporting": 66,
+    "top5_share_pct": 44.54937938478143
+  },
+  {
+    "state": "OR",
+    "top5": 17519,
+    "dependent": 39560,
+    "counties_reporting": 36,
+    "top5_share_pct": 44.28463094034378
+  },
+  {
+    "state": "MT",
+    "top5": 7983,
+    "dependent": 18203,
+    "counties_reporting": 56,
+    "top5_share_pct": 43.85540844915673
+  },
+  {
+    "state": "MI",
+    "top5": 46551,
+    "dependent": 107671,
+    "counties_reporting": 83,
+    "top5_share_pct": 43.234482822672774
+  },
+  {
+    "state": "ND",
+    "top5": 3148,
+    "dependent": 7295,
+    "counties_reporting": 53,
+    "top5_share_pct": 43.15284441398218
+  },
+  {
+    "state": "NJ",
+    "top5": 24082,
+    "dependent": 56222,
+    "counties_reporting": 21,
+    "top5_share_pct": 42.833766141368145
+  },
+  {
+    "state": "KS",
+    "top5": 13613,
+    "dependent": 32311,
+    "counties_reporting": 105,
+    "top5_share_pct": 42.13116276190771
+  },
+  {
+    "state": "OK",
+    "top5": 18946,
+    "dependent": 47362,
+    "counties_reporting": 77,
+    "top5_share_pct": 40.0025336767873
+  },
+  {
+    "state": "MN",
+    "top5": 17164,
+    "dependent": 43779,
+    "counties_reporting": 87,
+    "top5_share_pct": 39.206012014892984
+  },
+  {
+    "state": "SC",
+    "top5": 19892,
+    "dependent": 53041,
+    "counties_reporting": 46,
+    "top5_share_pct": 37.50306366772874
+  },
+  {
+    "state": "NY",
+    "top5": 47562,
+    "dependent": 129578,
+    "counties_reporting": 62,
+    "top5_share_pct": 36.705304912871014
+  },
+  {
+    "state": "TX",
+    "top5": 71892,
+    "dependent": 213170,
+    "counties_reporting": 254,
+    "top5_share_pct": 33.725195853075014
+  },
+  {
+    "state": "WI",
+    "top5": 15743,
+    "dependent": 47595,
+    "counties_reporting": 72,
+    "top5_share_pct": 33.07700388696292
+  },
+  {
+    "state": "LA",
+    "top5": 14868,
+    "dependent": 45937,
+    "counties_reporting": 64,
+    "top5_share_pct": 32.36606656943205
+  },
+  {
+    "state": "AL",
+    "top5": 19444,
+    "dependent": 60302,
+    "counties_reporting": 67,
+    "top5_share_pct": 32.24437000431163
+  },
+  {
+    "state": "PA",
+    "top5": 43949,
+    "dependent": 139744,
+    "counties_reporting": 67,
+    "top5_share_pct": 31.449650790016033
+  },
+  {
+    "state": "FL",
+    "top5": 58931,
+    "dependent": 189614,
+    "counties_reporting": 67,
+    "top5_share_pct": 31.07945615830055
+  },
+  {
+    "state": "MO",
+    "top5": 22357,
+    "dependent": 73685,
+    "counties_reporting": 115,
+    "top5_share_pct": 30.341317771595307
+  },
+  {
+    "state": "OH",
+    "top5": 40482,
+    "dependent": 135353,
+    "counties_reporting": 88,
+    "top5_share_pct": 29.908461578243557
+  },
+  {
+    "state": "WV",
+    "top5": 10651,
+    "dependent": 36849,
+    "counties_reporting": 55,
+    "top5_share_pct": 28.904447881896388
+  },
+  {
+    "state": "IA",
+    "top5": 8809,
+    "dependent": 30786,
+    "counties_reporting": 99,
+    "top5_share_pct": 28.61365555772104
+  },
+  {
+    "state": "PR",
+    "top5": 12495,
+    "dependent": 44070,
+    "counties_reporting": 78,
+    "top5_share_pct": 28.35262083049694
+  },
+  {
+    "state": "IN",
+    "top5": 21332,
+    "dependent": 75631,
+    "counties_reporting": 92,
+    "top5_share_pct": 28.2053655247187
+  },
+  {
+    "state": "AR",
+    "top5": 13128,
+    "dependent": 47244,
+    "counties_reporting": 75,
+    "top5_share_pct": 27.78765557531115
+  },
+  {
+    "state": "TN",
+    "top5": 24819,
+    "dependent": 93083,
+    "counties_reporting": 95,
+    "top5_share_pct": 26.66330049525692
+  },
+  {
+    "state": "MS",
+    "top5": 9485,
+    "dependent": 39619,
+    "counties_reporting": 82,
+    "top5_share_pct": 23.940533582372094
+  },
+  {
+    "state": "KY",
+    "top5": 17709,
+    "dependent": 74387,
+    "counties_reporting": 120,
+    "top5_share_pct": 23.806579106564318
+  },
+  {
+    "state": "GA",
+    "top5": 20971,
+    "dependent": 94915,
+    "counties_reporting": 159,
+    "top5_share_pct": 22.094505610282887
+  },
+  {
+    "state": "NC",
+    "top5": 23646,
+    "dependent": 107692,
+    "counties_reporting": 100,
+    "top5_share_pct": 21.957062734464955
+  },
+  {
+    "state": "VA",
+    "top5": 14053,
+    "dependent": 75561,
+    "counties_reporting": 133,
+    "top5_share_pct": 18.59821865777319
+  }
+]

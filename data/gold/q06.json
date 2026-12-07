@@ -1,0 +1,254 @@
+[
+  {
+    "year": 2022,
+    "segment": "Female",
+    "indicator": "any_disability",
+    "prevalence_pct": 32.2249,
+    "valid_responses": 221747
+  },
+  {
+    "year": 2022,
+    "segment": "Female",
+    "indicator": "cognitive",
+    "prevalence_pct": 14.8098,
+    "valid_responses": 223238
+  },
+  {
+    "year": 2022,
+    "segment": "Female",
+    "indicator": "cost_barrier",
+    "prevalence_pct": 11.9424,
+    "valid_responses": 235127
+  },
+  {
+    "year": 2022,
+    "segment": "Female",
+    "indicator": "hearing",
+    "prevalence_pct": 5.8029,
+    "valid_responses": 225167
+  },
+  {
+    "year": 2022,
+    "segment": "Female",
+    "indicator": "independent_living",
+    "prevalence_pct": 9.8085,
+    "valid_responses": 222399
+  },
+  {
+    "year": 2022,
+    "segment": "Female",
+    "indicator": "mobility",
+    "prevalence_pct": 15.9334,
+    "valid_responses": 223255
+  },
+  {
+    "year": 2022,
+    "segment": "Female",
+    "indicator": "multiple",
+    "prevalence_pct": 14.3832,
+    "valid_responses": 220212
+  },
+  {
+    "year": 2022,
+    "segment": "Female",
+    "indicator": "self_care",
+    "prevalence_pct": 4.1032,
+    "valid_responses": 223390
+  },
+  {
+    "year": 2022,
+    "segment": "Female",
+    "indicator": "vision",
+    "prevalence_pct": 6.3475,
+    "valid_responses": 224564
+  },
+  {
+    "year": 2022,
+    "segment": "Male",
+    "indicator": "any_disability",
+    "prevalence_pct": 27.7179,
+    "valid_responses": 196127
+  },
+  {
+    "year": 2022,
+    "segment": "Male",
+    "indicator": "cognitive",
+    "prevalence_pct": 12.0311,
+    "valid_responses": 197654
+  },
+  {
+    "year": 2022,
+    "segment": "Male",
+    "indicator": "cost_barrier",
+    "prevalence_pct": 10.2365,
+    "valid_responses": 208396
+  },
+  {
+    "year": 2022,
+    "segment": "Male",
+    "indicator": "hearing",
+    "prevalence_pct": 8.4626,
+    "valid_responses": 199318
+  },
+  {
+    "year": 2022,
+    "segment": "Male",
+    "indicator": "independent_living",
+    "prevalence_pct": 6.0498,
+    "valid_responses": 197077
+  },
+  {
+    "year": 2022,
+    "segment": "Male",
+    "indicator": "mobility",
+    "prevalence_pct": 11.5811,
+    "valid_responses": 197865
+  },
+  {
+    "year": 2022,
+    "segment": "Male",
+    "indicator": "multiple",
+    "prevalence_pct": 11.5138,
+    "valid_responses": 194842
+  },
+  {
+    "year": 2022,
+    "segment": "Male",
+    "indicator": "self_care",
+    "prevalence_pct": 3.6131,
+    "valid_responses": 197827
+  },
+  {
+    "year": 2022,
+    "segment": "Male",
+    "indicator": "vision",
+    "prevalence_pct": 5.2478,
+    "valid_responses": 199004
+  },
+  {
+    "year": 2023,
+    "segment": "Female",
+    "indicator": "any_disability",
+    "prevalence_pct": 31.8987,
+    "valid_responses": 218402
+  },
+  {
+    "year": 2023,
+    "segment": "Female",
+    "indicator": "cognitive",
+    "prevalence_pct": 15.0832,
+    "valid_responses": 219905
+  },
+  {
+    "year": 2023,
+    "segment": "Female",
+    "indicator": "cost_barrier",
+    "prevalence_pct": 12.4032,
+    "valid_responses": 228795
+  },
+  {
+    "year": 2023,
+    "segment": "Female",
+    "indicator": "hearing",
+    "prevalence_pct": 5.3056,
+    "valid_responses": 221764
+  },
+  {
+    "year": 2023,
+    "segment": "Female",
+    "indicator": "independent_living",
+    "prevalence_pct": 9.695,
+    "valid_responses": 219180
+  },
+  {
+    "year": 2023,
+    "segment": "Female",
+    "indicator": "mobility",
+    "prevalence_pct": 15.6752,
+    "valid_responses": 219964
+  },
+  {
+    "year": 2023,
+    "segment": "Female",
+    "indicator": "multiple",
+    "prevalence_pct": 14.202,
+    "valid_responses": 217006
+  },
+  {
+    "year": 2023,
+    "segment": "Female",
+    "indicator": "self_care",
+    "prevalence_pct": 4.053,
+    "valid_responses": 220183
+  },
+  {
+    "year": 2023,
+    "segment": "Female",
+    "indicator": "vision",
+    "prevalence_pct": 6.075,
+    "valid_responses": 221155
+  },
+  {
+    "year": 2023,
+    "segment": "Male",
+    "indicator": "any_disability",
+    "prevalence_pct": 28.2506,
+    "valid_responses": 193834
+  },
+  {
+    "year": 2023,
+    "segment": "Male",
+    "indicator": "cognitive",
+    "prevalence_pct": 12.1997,
+    "valid_responses": 195290
+  },
+  {
+    "year": 2023,
+    "segment": "Male",
+    "indicator": "cost_barrier",
+    "prevalence_pct": 10.6819,
+    "valid_responses": 202990
+  },
+  {
+    "year": 2023,
+    "segment": "Male",
+    "indicator": "hearing",
+    "prevalence_pct": 8.2806,
+    "valid_responses": 196767
+  },
+  {
+    "year": 2023,
+    "segment": "Male",
+    "indicator": "independent_living",
+    "prevalence_pct": 6.0246,
+    "valid_responses": 194743
+  },
+  {
+    "year": 2023,
+    "segment": "Male",
+    "indicator": "mobility",
+    "prevalence_pct": 11.4035,
+    "valid_responses": 195509
+  },
+  {
+    "year": 2023,
+    "segment": "Male",
+    "indicator": "multiple",
+    "prevalence_pct": 11.1999,
+    "valid_responses": 192635
+  },
+  {
+    "year": 2023,
+    "segment": "Male",
+    "indicator": "self_care",
+    "prevalence_pct": 3.5562,
+    "valid_responses": 195464
+  },
+  {
+    "year": 2023,
+    "segment": "Male",
+    "indicator": "vision",
+    "prevalence_pct": 5.2838,
+    "valid_responses": 196458
+  }
+]

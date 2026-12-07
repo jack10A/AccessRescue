@@ -1,0 +1,50 @@
+[
+  {
+    "year": 2023,
+    "level": "county",
+    "from_date": "2023-01-01",
+    "to_date": "2023-12-01",
+    "geographies": 56,
+    "snapshots": 38736
+  },
+  {
+    "year": 2022,
+    "level": "county",
+    "from_date": "2022-01-01",
+    "to_date": "2022-12-01",
+    "geographies": 56,
+    "snapshots": 38736
+  },
+  {
+    "year": 2023,
+    "level": "state",
+    "from_date": "2023-01-01",
+    "to_date": "2023-12-01",
+    "geographies": 56,
+    "snapshots": 672
+  },
+  {
+    "year": 2023,
+    "level": "zip",
+    "from_date": "2023-01-01",
+    "to_date": "2023-12-01",
+    "geographies": 56,
+    "snapshots": 383028
+  },
+  {
+    "year": 2022,
+    "level": "state",
+    "from_date": "2022-01-01",
+    "to_date": "2022-12-01",
+    "geographies": 56,
+    "snapshots": 672
+  },
+  {
+    "year": 2022,
+    "level": "zip",
+    "from_date": "2022-01-01",
+    "to_date": "2022-12-01",
+    "geographies": 56,
+    "snapshots": 383028
+  }
+]

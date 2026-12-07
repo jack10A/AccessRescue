@@ -1,0 +1,32 @@
+[
+  {
+    "prediction": 0,
+    "profile": "Typical counties",
+    "size": 1939,
+    "avg_dependent": 970.4571299638981,
+    "avg_rate": 5.186508051602408,
+    "peak_dependent": 1020.339865910263,
+    "std_dependent": 32.63250140645725,
+    "growth_pct": 5.248204430425343
+  },
+  {
+    "prediction": 1,
+    "profile": "High-rate, smaller-volume counties",
+    "size": 1234,
+    "avg_dependent": 364.6312803889789,
+    "avg_rate": 8.631986719720654,
+    "peak_dependent": 381.2706645056726,
+    "std_dependent": 10.686935768602565,
+    "growth_pct": -0.797334004647033
+  },
+  {
+    "prediction": 2,
+    "profile": "Highest-volume counties",
+    "size": 53,
+    "avg_dependent": 12266.084905660377,
+    "avg_rate": 5.014979389285839,
+    "peak_dependent": 12899.77358490566,
+    "std_dependent": 441.8889789828447,
+    "growth_pct": 4.478999847337605
+  }
+]
