@@ -1,0 +1,14 @@
+# Render blueprint for the AccessRescue web platform (free plan). See docs/deploy.md.
+services:
+  - type: web
+    name: accessrescue
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      # Optional: a Groq key lets a language model choose which data tool answers a question.
+      # Without it, Ask the data uses its keyword matcher. Set the value in the Render dashboard, never here.
+      - key: ACCESSRESCUE_LLM_KEY
+        sync: false

@@ -1,0 +1,20 @@
+# Keep secrets and local files out of the image build. The Dockerfile copies only what it names,
+# but the whole folder is sent to Docker first, so these never leave the laptop.
+.env
+.env.*
+.venv/
+.git/
+.claude/
+.vscode/
+**/__pycache__/
+.pytest_cache/
+web/node_modules/
+web/dist/
+web/e2e-output/
+web/shot-*.png
+data/*
+!data/gold/
+**/*.crc
+*.pdf
+*.zip
+*.ipynb

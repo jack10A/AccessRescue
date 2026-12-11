@@ -155,7 +155,8 @@ def make_handler(api, dist=DIST):
 def main():
     llm.load_env()
     host = os.getenv('ACCESSRESCUE_WEB_HOST', '127.0.0.1')
-    port = int(os.getenv('ACCESSRESCUE_WEB_PORT', '8765'))
+    # Hosting services (Render, Hugging Face, Railway) say which port to use through PORT.
+    port = int(os.getenv('ACCESSRESCUE_WEB_PORT') or os.getenv('PORT') or '8765')
     api = Api(config=llm_config())
     print('Loading December county and ZIP tables...', flush=True)
     api.facts.warm()

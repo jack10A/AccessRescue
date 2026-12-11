@@ -14,6 +14,14 @@ const context = await browser.newContext({ viewport: { width: 1440, height: 1000
   ...(browserName === 'chromium' ? { permissions: ['clipboard-read', 'clipboard-write'] } : {}) });
 const page = await context.newPage();
 const errors = watch(page);
+// Remember what the app writes to the clipboard. Reading the clipboard back is refused in WebKit and
+// Firefox, but the app calling writeText with the link is what we need to see.
+await page.addInitScript(() => {
+  const clip = navigator.clipboard;
+  if (!clip || !clip.writeText) return;
+  const original = clip.writeText.bind(clip);
+  clip.writeText = (text) => { window.__copied = text; return original(text).catch(() => undefined); };
+});
 let prompted = '';
 page.on('dialog', async (d) => { prompted = d.defaultValue() || ''; await d.dismiss(); });
 
@@ -36,7 +44,8 @@ else {
   await share.click();
   await page.waitForTimeout(600);
 }
-const link = prompted || await page.evaluate(() => navigator.clipboard.readText()).catch((e) => { fail('clipboard read failed: ' + e); return ''; });
+const link = prompted || await page.evaluate(() => window.__copied || '');
+if (!link) fail('the app neither copied a link nor offered one to copy');
 out.steps.push({ step: 'share-clicked', linkLength: link.length, looksLikeScenario: /#\/scenario\?s=/.test(link) });
 if (!/#\/scenario\?s=/.test(link)) fail('Copied link is not a scenario link: ' + link.slice(0, 80));
 

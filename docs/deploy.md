@@ -29,3 +29,20 @@ Hugging Face now restricts Docker Spaces on free accounts, so use Streamlit Comm
 
 Every page was checked inside a 1 GB container with a 768 MB Spark heap (set by default in `dashboard.py`). If the host has less memory the app may restart; set the secret `ACCESSRESCUE_SPARK_MEMORY = "512m"` in the app settings.
 The app has no model key. "Ask the data" uses its keyword matcher unless a visitor pastes their own key. The WhatsApp bot is not hosted.
+
+# The web platform on Render (free, one link for everything)
+
+The React web app and its data API (`server.py`) run from one small Docker image: Python with pandas, the built site and the saved Gold tables. There is no Spark or Java in it, so it starts in seconds. It was built and tested locally with Docker, with the browser checks from `web/scripts/e2e` passing against the running container.
+
+1. Push the project to GitHub (branch `web-platform` or `main`).
+2. Sign in at render.com with GitHub and allow access to the repository (private repositories work).
+3. **New > Blueprint**, pick the repository and branch. Render reads `render.yaml`: a Docker web service on the free plan with a health check at `/api/health`.
+4. Wait for the first build (a few minutes). The link looks like `https://accessrescue-xxxx.onrender.com`.
+5. Optional: in the service's **Environment** tab set `ACCESSRESCUE_LLM_KEY` to a Groq key so a language model picks the data tool for Ask the data. Without it the keyword matcher answers. Never put the key in a file in the repository.
+
+Notes
+- A free service sleeps after about 15 minutes without visitors and takes roughly a minute to wake. Open the link once before a presentation.
+- Every push to the deployed branch redeploys it (`autoDeploy`).
+- Test the same image locally: `docker build -t accessrescue-web .` then `docker run --rm -p 8765:8765 accessrescue-web`.
+- Check a deployed copy with the browser suite: `cd web; $env:E2E_BASE='https://your-link'; npm run e2e` (PowerShell).
+- `server.py` reads the port from `PORT`, so any Docker host that sets it (Hugging Face, Railway, Fly.io) works with the same image.

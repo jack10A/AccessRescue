@@ -1,6 +1,6 @@
-# AccessRescue web platform: testing and known limitations
+﻿# AccessRescue web platform: testing and known limitations
 
-Run on 11 December 2026 with Windows 11, Python 3.12.10, Node 25.8.1 and Vite 6.0.7.
+Run on 12 December 2026 with Windows 11, Python 3.12.10, Node 25.8.1 and Vite 6.0.7.
 
 ## Automated checks
 
@@ -9,9 +9,15 @@ Run on 11 December 2026 with Windows 11, Python 3.12.10, Node 25.8.1 and Vite 6.
 | Survey, power, what-if and ranking parity with the Python code, plus simulation engine, share-link and export behaviour | `cd web && npm test` | 35 of 35 passed |
 | Gold export, survey cube parity with published state rates and the q04 income table, power totals against q07, the ask, ZIP, briefing and examples endpoints, and input guards | `python -m pytest tests/test_web.py` | 7 of 7 passed |
 | Production build | `cd web && npm run build` | Built without errors or warnings |
-| Headless browser audit with axe (Chromium at 1440×900) | Ad hoc Playwright script, not part of the repository | All 20 routes rendered with no page errors, console errors or error boundaries; axe (WCAG 2.0/2.1/2.2 AA tags) reported 0 violations on every route. The 20 routes cover the 14 pages (including the Decision Lab, the shelter kiosk, the county card and the scenario page), the tabbed views and a refused scenario link |
-| Scenario share round trip | Ad hoc Playwright script, not part of the repository | A flood scene built on the Action planner, shared with "Share scenario" and opened from the copied link in a fresh tab loads the same emergency, clock and action count. A corrupt token shows the refusal message and no page errors |
-| Offline kiosk (service worker) | Ad hoc Playwright script, not part of the repository | After loading #/kiosk online twice, a reload with the network cut keeps the app shell and saved data: the county picker keeps all 3,309 counties and the header shows the offline chip |
+| Headless browser audit with axe (1440×900) | `cd web; npm run e2e -- audit` (`web/scripts/e2e/audit.mjs`) | All 20 routes rendered with no page errors, console errors or error boundaries; axe (WCAG 2.0/2.1/2.2 AA tags) reported 0 violations on every route. The 20 routes cover the 14 pages (including the Decision Lab, the shelter kiosk, the county card and the scenario page), the tabbed views and a refused scenario link |
+| Scenario share round trip | `npm run e2e -- scenario` | A flood scene built on the Action planner, shared with "Share scenario" and opened from the copied link in a fresh tab loads the same emergency, clock and action count. A corrupt token shows the refusal message and no page errors |
+| Offline kiosk (service worker) | `npm run e2e -- kiosk` | After loading #/kiosk online twice, a reload with the network cut keeps the app shell and saved data: the county picker keeps all 3,309 counties and the header shows the offline chip |
+| Before-and-after comparison: each of the six emergencies, from a calm city at hour 0 | 
+pm run e2e -- before | Choosing an emergency jumps to hour 12; `after` has fewer open requests than `before` for all six; the summary states the difference |
+| Floating Ask the data robot | 
+pm run e2e -- askbot | Opens with focus in the question box, answers an example question, closes with Escape and returns focus to the button, shares its conversation with the full page, and is hidden on the Ask the data page and the kiosk |
+| Same five browser checks in Firefox and WebKit (the engine Safari uses) | `E2E_BROWSER=firefox` or `webkit` with `npm run e2e` | All five pass in Chromium, Firefox and WebKit. WebKit runs the offline kiosk test with the service worker active (3,309 counties offline). The test WebKit build is not Safari itself: see Not tested |
+| Docker image (Python and pandas only, no Spark) | `docker build -t accessrescue-web .`, then the browser checks against the running container on a different `PORT` | Image builds; before-and-after, robot, sharing and offline kiosk checks pass against it; no `.env` file inside |
 | API smoke test against the running server | Manual HTTP requests | `/api/health`, `/api/ask`, `/api/zips`, `/api/briefing` and `/api/examples` all answered correctly |
 
 Browser prevalence figures match `pipeline.add_rates` to the fourth published decimal. The sums are exported at six decimals, and the test tolerance is one unit in the fourth decimal.
@@ -20,7 +26,7 @@ Browser prevalence figures match `pipeline.add_rates` to the fourth published de
 
 - No screen reader (NVDA, JAWS or VoiceOver) session and no formal WCAG 2.2 audit were run. The interface aims for WCAG 2.2 AA (keyboard operation, focus management, live regions, text alternatives, contrast tokens, reduced motion) but does not claim conformance.
 - Speech synthesis, speech recognition and vibration depend on the browser and device. They were not exercised in the headless run.
-- Safari and Firefox were not tested.
+- Real Safari on macOS or iOS was not tested. WebKit through Playwright is the same engine, but not the same browser build, so fonts, speech and the install-to-home-screen flow can differ. Firefox and WebKit run the automated checks only: nobody has used the interface by hand in them.
 
 ## Known limitations
 
@@ -31,3 +37,6 @@ Browser prevalence figures match `pipeline.add_rates` to the fourth published de
 - **Server-only features.** Ask the data, ZIP drill-down and the state briefing need `python server.py`. On a static host those panels say so and the rest of the site keeps working.
 - **Offline use.** A service worker caches the app shell and the saved JSON exports, so a reload with no connection still renders every saved-data page (verified for the kiosk). Ask the data, ZIP drill-down and the state briefing are never cached: an answer is not a saved document, so they answer only while `python server.py` is running.
 - **Bundle size.** The county outline file (about 250 kB gzipped) loads only when a county map opens.
+
+
+
