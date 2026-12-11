@@ -28,7 +28,7 @@ page.on('dialog', async (d) => { prompted = d.defaultValue() || ''; await d.dism
 // 1. Build a scene.
 await page.goto(base + '/#/action-planner', { waitUntil: 'networkidle', timeout: 60000 });
 await page.waitForTimeout(2500);
-const flood = page.getByRole('button', { name: /Flood/i }).first();
+const flood = page.getByRole('button', { name: 'Flood', exact: true }).first();   // not the top bar's "Flood demo"
 if (await flood.count() === 0) fail('Flood hazard button not found on the action planner');
 else await flood.click();
 await page.waitForTimeout(800);

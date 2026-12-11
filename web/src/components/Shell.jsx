@@ -1,4 +1,4 @@
-import { Accessibility, Activity, Building2, ChevronsLeft, ChevronsRight, Database, Hospital, Lightbulb, Map, Menu, MessageSquare,
+import { Accessibility, Activity, Building2, ChevronsLeft, ChevronsRight, Database, Droplets, Hospital, Lightbulb, Map, Menu, MessageSquare,
   Moon, Network, PanelRight, Presentation, RotateCcw, ShieldAlert, Sun, Users, Volume2, VolumeX, WifiOff, Zap } from 'lucide-react';
 import { scenarioLabel, useFilters, usePrefs, useSim } from '../store.jsx';
 import { useOnline } from '../services/online.js';
@@ -69,7 +69,7 @@ export function Sidebar({ current, open, collapsed, onCollapse, states }) {
   );
 }
 
-export function TopBar({ current, onMenu, onDock, onPanel, onTour }) {
+export function TopBar({ current, onMenu, onDock, onPanel, onTour, onDemo }) {
   const { state, reset } = useSim();
   const { filters } = useFilters();
   const { prefs, set } = usePrefs();
@@ -96,6 +96,7 @@ export function TopBar({ current, onMenu, onDock, onPanel, onTour }) {
         <button type="button" className="btn ghost icon" onClick={onDock} aria-label="Accessibility settings" title="Accessibility settings">{I(Accessibility, 18)}</button>
         <button type="button" className="btn ghost icon hide-sm" onClick={onPanel} aria-label="Open context panel" title="Selection, requests and activity">{I(PanelRight, 18)}</button>
         <button type="button" className="btn ghost hide-sm" onClick={() => { stopSpeaking(); reset(); }} title="Reset the simulation: emergencies, actions and time">{I(RotateCcw)}Reset</button>
+        <button type="button" className="btn hide-sm" onClick={onDemo} title="A five-minute walkthrough of one flood and one resident (Alt + D)">{I(Droplets)}Flood demo</button>
         <button type="button" className="btn primary" onClick={onTour}>{I(Presentation)}<span className="hide-sm">Experience AccessRescue</span></button>
       </div>
     </header>
@@ -148,7 +149,7 @@ export function AccessibilityDock({ onClose, onKeys }) {
 
 export function KeyHelp({ onClose }) {
   const rows = [['Tab / Shift+Tab', 'Move between controls'], ['Enter or Space', 'Activate a button, building, resident or chart mark'], ['Arrow keys', 'Inside a chart or map: read the next value'],
-    ['Escape', 'Close a dialog or panel'], ['Alt + P', 'Play or pause the simulation'], ['Alt + R', 'Reset the simulation'], ['Alt + A', 'Open accessibility settings'], ['Alt + E', 'Start or exit the guided experience']];
+    ['Escape', 'Close a dialog or panel'], ['Alt + P', 'Play or pause the simulation'], ['Alt + R', 'Reset the simulation'], ['Alt + A', 'Open accessibility settings'], ['Alt + E', 'Start or exit the guided experience'], ['Alt + D', 'Start or exit the five-minute flood demo']];
   return (
     <Drawer title="Keyboard shortcuts" onClose={onClose}>
       <table className="table"><tbody>{rows.map(([k, v]) => <tr key={k}><td><kbd className="chip">{k}</kbd></td><td>{v}</td></tr>)}</tbody></table>

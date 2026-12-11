@@ -1,4 +1,4 @@
-# AccessRescue
+﻿# AccessRescue
 
 **Big Data Analytics for Disability-Inclusive Crisis Management and Emergency Resource Planning Using PySpark**
 
@@ -43,6 +43,10 @@ python server.py                     # http://127.0.0.1:8765, serves the site an
 On Windows, `run-web.cmd` runs these steps in order. For development, run `python server.py` and `npm run dev` in `web/` together; Vite proxies `/api` to the Python server. The fourteen pages, the charts and the simulation also work from any static host (for example `npm run preview`). Ask the data, ZIP drill-down and state briefings need `server.py`. Set `ACCESSRESCUE_LLM_KEY` only if a language model should choose the data tool for Ask the data; answers always come from the fixed tools.
 
 Highlights: a Decision Lab that turns the findings into planning decisions (coverage, blind spots, time to harm, resident stories, cost of exclusion and a cross-dataset disagreement finder, with CSV and PNG exports), a shareable scenario link for the simulation, a county card, and a large-type shelter kiosk that keeps working offline from saved data (a service worker caches the app shell and the saved exports; Ask the data is never cached and always needs the server).
+
+**Presenting it.** The top bar has two walkthroughs. **Experience AccessRescue** (Alt + E) is the eight-chapter story of a power outage. **Flood demo** (Alt + D, about five minutes) follows one resident, Walter Hughes, through one flood: the warning, the river rising, a rescue vehicle and charger dispatched to him, and the before-and-after comparison. Both save the visitor's own simulation when they start and give it back when they exit. Open `/#/overview?present=flood` to start the flood demo from a link or QR code. Start `python server.py` and click through the pages once before presenting so the data is warm; a free hosted copy sleeps when idle (see `docs/deploy.md`).
+
+**Checks.** `cd web && npm test` runs the simulation and data tests. With `python server.py` running, `npm run e2e` drives the real site in a browser: accessibility audit, scenario sharing, offline kiosk, the Ask the data robot, before-and-after, and the flood demo. Set `E2E_BROWSER` to `firefox` or `webkit` for the other engines. See `docs/web_testing.md`.
 
 Tests: `python -m pytest tests/test_web.py` checks the export and the API, and `npm test` in `web/` checks that the browser calculations match the Python ones. Results and known limitations are in [docs/web_testing.md](docs/web_testing.md); the design is in [docs/web_platform_plan.md](docs/web_platform_plan.md).
 
@@ -96,3 +100,4 @@ The Section 6 retail lab informed the notebook flow from `printSchema()` and `co
 ## Verification
 
 The delivered build was run against all four official downloads in a clean Python 3.12 and Java 17 environment. The full pipeline completed, both notebooks executed with their saved outputs, and the Pytest checks passed for layouts, row counts, keys, survey weights, question outputs, and MLlib models and profile names. The findings and numerical recommendations are generated from the saved Spark outputs.
+

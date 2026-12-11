@@ -14,6 +14,7 @@ Run on 12 December 2026 with Windows 11, Python 3.12.10, Node 25.8.1 and Vite 6.
 | Offline kiosk (service worker) | `npm run e2e -- kiosk` | After loading #/kiosk online twice, a reload with the network cut keeps the app shell and saved data: the county picker keeps all 3,309 counties and the header shows the offline chip |
 | Before-and-after comparison: each of the six emergencies, from a calm city at hour 0 | 
 pm run e2e -- before | Choosing an emergency jumps to hour 12; `after` has fewer open requests than `before` for all six; the summary states the difference |
+| Flood demo (eight chapters, one resident) | `npm run e2e -- flood` | Starts from `?present=flood`; the river-rises chapter lands on hour 20 with Walter's requests open; the dispatch chapter moves him to the shelter; stepping back and forth never stacks dispatches; Escape returns a calm city. Found and fixed a timing bug: a clock tick queued before a jump could overwrite the new hour |
 | Floating Ask the data robot | 
 pm run e2e -- askbot | Opens with focus in the question box, answers an example question, closes with Escape and returns focus to the button, shares its conversation with the full page, and is hidden on the Ask the data page and the kiosk |
 | Same five browser checks in Firefox and WebKit (the engine Safari uses) | `E2E_BROWSER=firefox` or `webkit` with `npm run e2e` | All five pass in Chromium, Firefox and WebKit. WebKit runs the offline kiosk test with the service worker active (3,309 counties offline). The test WebKit build is not Safari itself: see Not tested |
@@ -37,6 +38,7 @@ Browser prevalence figures match `pipeline.add_rates` to the fourth published de
 - **Server-only features.** Ask the data, ZIP drill-down and the state briefing need `python server.py`. On a static host those panels say so and the rest of the site keeps working.
 - **Offline use.** A service worker caches the app shell and the saved JSON exports, so a reload with no connection still renders every saved-data page (verified for the kiosk). Ask the data, ZIP drill-down and the state briefing are never cached: an answer is not a saved document, so they answer only while `python server.py` is running.
 - **Bundle size.** The county outline file (about 250 kB gzipped) loads only when a county map opens.
+
 
 
 

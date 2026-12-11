@@ -1,10 +1,10 @@
-import { Suspense, lazy, useCallback, useEffect, useMemo, useState } from 'react';
+﻿import { Suspense, lazy, useCallback, useEffect, useMemo, useState } from 'react';
 import { AnnounceProvider, FiltersProvider, PrefsProvider, SimProvider, useSim } from './store.jsx';
 import { useData } from './data/load.js';
 import { PAGE, PAGES } from './pages/copy.js';
 import { AccessibilityDock, ContextPanel, KeyHelp, Sidebar, TopBar } from './components/Shell.jsx';
 import { ErrorBoundary, Loading } from './components/ui.jsx';
-import { Tour } from './Tour.jsx';
+import { FLOOD_DEMO, Tour } from './Tour.jsx';
 import { AskProvider } from './components/askStore.jsx';
 import { AskBot } from './components/AskBot.jsx';
 
@@ -43,7 +43,8 @@ function Shell() {
   const [dock, setDock] = useState(false);
   const [keys, setKeys] = useState(false);
   const [panel, setPanel] = useState(false);
-  const [tour, setTour] = useState(false);
+  // false, 'story' (Experience AccessRescue) or 'flood' (the five-minute flood demo)
+  const [tour, setTour] = useState(() => (parseHash().params.present === 'flood' ? 'flood' : false));
   const sim = useSim();
   const { data } = useData('meta');
   const states = data?.meta.states || [];
@@ -80,7 +81,8 @@ function Shell() {
       if (k === 'p') { e.preventDefault(); sim.playing ? sim.pause() : sim.play(); }
       if (k === 'r') { e.preventDefault(); sim.reset(); }
       if (k === 'a') { e.preventDefault(); setDock(true); }
-      if (k === 'e') { e.preventDefault(); setTour((v) => !v); }
+      if (k === 'e') { e.preventDefault(); setTour((v) => (v ? false : 'story')); }
+      if (k === 'd') { e.preventDefault(); setTour((v) => (v ? false : 'flood')); }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
@@ -95,7 +97,7 @@ function Shell() {
       <Sidebar current={route.slug} open={nav} collapsed={collapsed} onCollapse={() => setCollapsed((c) => !c)} states={states} />
       {nav && <div className="backdrop" onClick={() => setNav(false)} style={{ zIndex: 60 }} />}
       <div className="main">
-        <TopBar current={route.slug} onMenu={() => setNav(true)} onDock={() => setDock(true)} onPanel={() => setPanel(true)} onTour={() => setTour((v) => !v)} />
+        <TopBar current={route.slug} onMenu={() => setNav(true)} onDock={() => setDock(true)} onPanel={() => setPanel(true)} onTour={() => setTour((v) => (v ? false : 'story'))} onDemo={() => setTour((v) => (v ? false : 'flood'))} />
         <main id="main" className="content" style={tour ? { paddingBottom: 260 } : undefined}>
           <header className="page-head">
             <span className="xs muted">{page.group} · {page.env}</span>
@@ -118,7 +120,8 @@ function Shell() {
       {dock && <AccessibilityDock onClose={() => setDock(false)} onKeys={() => { setDock(false); setKeys(true); }} />}
       {keys && <KeyHelp onClose={() => setKeys(false)} />}
       {panel && <ContextPanel onClose={() => setPanel(false)} go={go} />}
-      {tour && <Tour go={go} onExit={() => setTour(false)} />}
+      {tour === 'story' && <Tour go={go} onExit={() => setTour(false)} />}
+      {tour === 'flood' && <Tour go={go} onExit={() => setTour(false)} chapters={FLOOD_DEMO} label="Flood demonstration, guided presentation" />}
       {!tour && !NO_BOT.has(route.slug) && <AskBot go={go} />}
     </div>
   );
@@ -141,3 +144,4 @@ export default function App() {
 }
 
 export { PAGES };
+

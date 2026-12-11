@@ -108,10 +108,15 @@ const HOUR_MS = 1200;   // one simulated hour per 1.2 s at speed 1
 
 export function SimProvider({ children }) {
   const [state, dispatch] = useReducer(reducer, undefined, loadSim);
-  const [playing, setPlaying] = useState(false);   // never persisted: a reload never starts an unseen simulation
+  const [playing, setPlayingState] = useState(false);   // never persisted: a reload never starts an unseen simulation
   const { prefs } = usePrefs();
   const stateRef = useRef(state);
   stateRef.current = state;
+  // The clock loop must stop the instant pause() or reset() is called, not at the next render. Otherwise a
+  // frame that was already queued runs after a jump (a tour chapter, Reset) and overwrites the new hour with
+  // one computed from the old hour.
+  const playingRef = useRef(false);
+  const setPlaying = useCallback((v) => { playingRef.current = v; setPlayingState(v); }, []);
 
   useEffect(() => { try { sessionStorage.setItem(SIM_KEY, JSON.stringify(state)); } catch { /* ignore */ } }, [state]);
 
@@ -120,6 +125,7 @@ export function SimProvider({ children }) {
     let raf;
     let last = performance.now();
     const tick = (now) => {
+      if (!playingRef.current) return;
       // Re-render about 12 times a second, not 60: every page derives from this state.
       if (now - last < 80) { raf = requestAnimationFrame(tick); return; }
       const dt = Math.min(250, now - last);
@@ -132,7 +138,7 @@ export function SimProvider({ children }) {
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [playing]);
+  }, [playing, setPlaying]);
 
   const d = useMemo(() => derive(state), [state]);
 
