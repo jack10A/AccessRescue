@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { checkAssignment, derive, gridOn, initialState, planRoute, roads, route, validate } from '../src/sim/engine.js';
+import { checkAssignment, derive, gridOn, helpReceived, initialState, planRoute, roads, route, validate } from '../src/sim/engine.js';
 
 const withHazards = (hazards, extra = {}) => ({ ...initialState(), hazards, ...extra });
 
@@ -29,6 +29,20 @@ test('device batteries only fall during an outage, and recover once power return
   }
   const restored = { ...s, events: [{ id: 1, type: 'grid', district: 'all', on: true, hour: 6 }] };
   assert.ok(derive(restored, 8).residents.elena.battery.oxygen > derive(s, 8).residents.elena.battery.oxygen);
+});
+
+test('helpReceived lists support that arrived, support on the way, and alerts, per resident', () => {
+  const s = withHazards(['flood'], { events: [
+    { id: 1, type: 'assign', resident: 'walter', resource: 'vehicle', need: 'evacuation', hour: 20 },
+    { id: 2, type: 'alert', resident: 'aisha', hour: 6 },
+  ] });
+  const early = derive(s, 20.1);
+  assert.deepEqual(helpReceived(early, s, 'walter'), { done: [], coming: ['Accessible rescue vehicle'] });
+  const later = derive(s, 24);
+  assert.deepEqual(helpReceived(later, s, 'walter'), { done: ['Accessible rescue vehicle'], coming: [] });
+  assert.deepEqual(helpReceived(later, s, 'aisha'), { done: ['Accessible alert'], coming: [] });
+  assert.deepEqual(helpReceived(derive(s, 5), s, 'aisha'), { done: [], coming: [] }, 'nothing before the alert is sent');
+  assert.deepEqual(helpReceived(later, s, 'maya'), { done: [], coming: [] });
 });
 
 test('scrubbing gives the same answer as playing straight through', () => {

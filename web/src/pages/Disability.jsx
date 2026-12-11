@@ -2,12 +2,26 @@ import { useMemo, useState } from 'react';
 import { useFilters, useSim } from '../store.jsx';
 import { BRFSS, RESIDENT, RESIDENTS, categoryLabel } from '../sim/residents.js';
 import { NEEDS } from '../sim/resources.js';
+import { helpReceived } from '../sim/engine.js';
 import { DIFFICULTIES, fmt, ranking, surveyBy, surveyTotals } from '../data/stats.js';
 import { BarRank, Bars, ChartFrame, Heatmap } from '../components/charts.jsx';
 import { ResidentHome } from '../components/ResidentHome.jsx';
 import { HazardPicker } from '../components/SimControls.jsx';
 import { DataChip, Figure, Section, Seg, SimChip, Stat, StatusDot, residentStatus } from '../components/ui.jsx';
 import { LABELS, WithData, delta, scopeLabel } from './common.jsx';
+
+// "What helped me": only shows once the simulation has done something for this person.
+function HelpLine({ d, state, id }) {
+  const h = helpReceived(d, state, id);
+  if (!h.done.length && !h.coming.length) return null;
+  const list = (xs) => xs.map((x) => x.toLowerCase()).join(', ');
+  return (
+    <span className="xs help-line">
+      {h.done.length > 0 && <span><b>What helped:</b> {list(h.done)}</span>}
+      {h.coming.length > 0 && <span><b>On the way:</b> {list(h.coming)}</span>}
+    </span>
+  );
+}
 
 function Gallery() {
   const sim = useSim();
@@ -23,6 +37,7 @@ function Gallery() {
             <span className="person-name">{r.name}</span>
             <span className="xs muted">{categoryLabel(r)}</span>
             <StatusDot status={residentStatus(d, r.id)} />
+            <HelpLine d={d} state={state} id={r.id} />
           </button>
         ))}
       </div>

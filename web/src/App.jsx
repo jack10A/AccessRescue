@@ -50,7 +50,13 @@ function Shell() {
   const states = data?.meta.states || [];
 
   useEffect(() => {
-    const on = () => { setRoute(parseHash()); setNav(false); };
+    const on = () => {
+      const next = parseHash();
+      setRoute(next);
+      setNav(false);
+      // Pasting #/overview?present=flood into a tab that is already open starts the demo too.
+      if (next.params.present === 'flood') setTour('flood');
+    };
     window.addEventListener('hashchange', on);
     return () => window.removeEventListener('hashchange', on);
   }, []);

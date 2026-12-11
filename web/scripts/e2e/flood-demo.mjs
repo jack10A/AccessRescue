@@ -35,11 +35,34 @@ for (let i = 0; i < total; i++) {
     await page.screenshot({ path: outPath('flood-demo-river-rises.png') });
   }
   if (i === 5) {
-    await page.waitForTimeout(7000);   // let the van arrive: about 2 simulated hours at 1.2 s each
+    // Walter walks to the shelter: sample his position while the van arrives. A jump would show one or two
+    // values; a walk shows many in between.
+    // Sampled inside the page on every animation frame: a round trip from the test is too slow to see a 1.6 s walk.
+    const seen = await page.evaluate(() => new Promise((resolve) => {
+      const el = document.querySelector('.mover[aria-label^="Walter Hughes"]');
+      const positions = new Set();
+      const t0 = performance.now();
+      const frame = () => {
+        positions.add(getComputedStyle(el).transform);
+        if (performance.now() - t0 < 7000) requestAnimationFrame(frame); else resolve(positions.size);   // about 2 simulated hours
+      };
+      requestAnimationFrame(frame);
+    }));
+    out.walterPositions = seen;
+    if (seen < 10) fail(`Walter jumped to the shelter: only ${seen} distinct positions seen while moving`);
     const feed = await page.locator('.feed').first().innerText();
     out.afterDispatch = feed.split('\n').filter((l) => /Walter|reached/.test(l)).slice(0, 4);
     if (!/Walter/.test(feed) || !/reached|addressed/.test(feed)) fail('after "Help arrives" the activity feed does not show help reaching Walter');
     await page.screenshot({ path: outPath('flood-demo-help-arrives.png') });
+    // "What helped me" on Walter's card (the demo only moves the route on chapter changes, so this is safe).
+    await page.evaluate(() => { window.location.hash = '#/disability'; });
+    await page.waitForTimeout(900);
+    const card = (await page.locator('.person', { hasText: 'Walter Hughes' }).first().innerText().catch(() => '')).replace(/\s+/g, ' ');
+    out.walterCard = card;
+    if (!/What helped:.*rescue vehicle/i.test(card)) fail(`Walter's card does not say what helped him: "${card}"`);
+    if (!/Support arrived/.test(card)) fail(`Walter is not shown as fully supported after the rescue: "${card}"`);
+    await page.evaluate(() => { window.location.hash = '#/overview'; });
+    await page.waitForTimeout(500);
   }
   if (i < total - 1) { await page.getByRole('button', { name: /^Next/ }).click(); await page.waitForTimeout(700); }
 }

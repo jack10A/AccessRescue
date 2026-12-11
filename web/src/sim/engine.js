@@ -343,6 +343,19 @@ export function checkAssignment(state, derived, residentId, resourceId) {
   return { ok: true, need: fits[0], reason: `${res.label} can meet ${first}'s request for ${fits.map((n) => NEEDS[n].label.toLowerCase()).join(' and ')}.` };
 }
 
+// What the simulation did for one resident so far, for the "what helped me" line on their card:
+// support that has arrived, support still on the way, and an accessible alert if one was sent.
+export function helpReceived(derived, state, residentId) {
+  const done = [];
+  const coming = [];
+  for (const a of derived.assignments) {
+    if (a.resident !== residentId) continue;
+    (a.arrival <= derived.hour ? done : coming).push(RESOURCES[a.resource].label);
+  }
+  if (state.events.some((e) => e.type === 'alert' && e.resident === residentId && e.hour <= derived.hour)) done.push('Accessible alert');
+  return { done: [...new Set(done)], coming: [...new Set(coming)] };
+}
+
 // ---- evacuation routes for the map --------------------------------------------------------------------------
 export const ROUTE_PREFS = {
   stepfree: { label: 'Step-free route', mode: 'stepfree' },

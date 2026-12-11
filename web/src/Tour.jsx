@@ -31,6 +31,7 @@ export const CHAPTERS = [
 const WALTER_RESCUE = [
   { type: 'assign', resident: 'walter', resource: 'vehicle', need: 'evacuation', hour: 20 },
   { type: 'assign', resident: 'walter', resource: 'charger', need: 'power', hour: 20.5 },
+  { type: 'alert', resident: 'walter', hour: 20.25 },   // the warning, in a form he can use: without it his alert request stays open
 ];
 export const FLOOD_DEMO = [
   { title: 'A quiet day in a fictional city', route: ['overview'], set: { hazards: [], hour: 0, sky: 'day', events: [], selected: 'walter' },
@@ -44,7 +45,7 @@ export const FLOOD_DEMO = [
   { title: 'Coordinate the response', route: ['action-planner', 'mission'], set: { hazards: ['flood'], hour: 20, events: [], selected: 'walter' },
     say: 'You are the coordinator. Each request says what the person needs, and each resource can meet only some needs. An accessible rescue vehicle can carry Walter out. A generator would not help him get downstairs. Resources are limited, and nothing here contacts a real service.' },
   { title: 'Help arrives', route: ['overview'], set: { hazards: ['flood'], hour: 20, events: [], selected: 'walter' }, add: WALTER_RESCUE, play: true,
-    say: 'A rescue vehicle and a portable charger are dispatched to Walter. Watch the van cross the city. When it arrives, Walter moves to the accessible shelter, and his two urgent requests turn from red to green.' },
+    say: 'A rescue vehicle and a portable charger are dispatched to Walter, and he is sent the warning in a form he can use. Watch the van cross the city. When it arrives, Walter walks to the accessible shelter, and everything he asked for turns green.' },
   { title: 'What would have changed this?', route: ['insights'], set: { hazards: ['flood'], hour: 24, events: [], selected: 'walter' },
     say: 'Now compare the same flood with and without preparedness. Backup power and multichannel alerts mean fewer people are left waiting at this hour. The difference is illustrative, not a measured result.' },
   { title: 'What the numbers can and cannot say', route: ['insights', null, 'evidence'], set: { hazards: ['flood'], hour: 24, events: [], selected: 'walter' },

@@ -1,4 +1,4 @@
-import { memo, useMemo } from 'react';
+﻿import { memo, useMemo } from 'react';
 import { BUILDING, BUILDINGS } from '../sim/city.js';
 import { clockLabel } from '../sim/hazards.js';
 import { RESIDENTS, RESIDENT } from '../sim/residents.js';
@@ -204,16 +204,18 @@ export const LivingCity = memo(function LivingCity({ d, sky, onResident, onBuild
         const y = GROUND - PERSON_H;
         const s = sel ? PERSON_SCALE * 1.1 : PERSON_SCALE;
         return (
-          <g key={r.id} role="button" tabIndex={onResident ? 0 : -1} className={onResident ? 'clickable' : undefined}
+          // Everything about a resident is drawn at x = 0 and the whole group is moved by CSS, so when the
+          // simulation sends someone to the shelter or the hospital they walk there instead of jumping.
+          <g key={r.id} className={`mover${onResident ? ' clickable' : ''}`} style={{ transform: `translate(${x}px, 0px)` }} role="button" tabIndex={onResident ? 0 : -1}
             aria-label={`${r.name}, fictional resident. ${STATUS_COLORS[status].label}.`} aria-pressed={onResident ? sel : undefined}
             onClick={onResident ? () => onResident(r.id) : undefined} onKeyDown={onResident ? key(() => onResident(r.id)) : undefined}>
-            <rect className="hit" x={x - 4} y={y - 18} width={PERSON_W + 8} height={PERSON_H + 22} rx="8" />
+            <rect className="hit" x={-4} y={y - 18} width={PERSON_W + 8} height={PERSON_H + 22} rx="8" />
             {/* scale about the feet so a selected resident grows upward, not into the road */}
-            <g transform={`translate(${x + PERSON_W / 2} ${GROUND}) scale(${s}) translate(-60 -200)`} dangerouslySetInnerHTML={{ __html: FIGURES[r.figure] }} />
+            <g transform={`translate(${PERSON_W / 2} ${GROUND}) scale(${s}) translate(-60 -200)`} dangerouslySetInnerHTML={{ __html: FIGURES[r.figure] }} />
             {badges && status !== 'ok'
-              ? <StatusBadge cx={x + PERSON_W / 2} cy={y - 20} status={status} />
-              : <circle cx={x + PERSON_W / 2} cy={y - 8} r="6" fill={STATUS_COLORS[status].color} stroke="#0a0f1c" strokeWidth="1.5" />}
-            {sel && <rect x={x} y={GROUND + 3} width={PERSON_W} height="3" rx="1.5" fill="var(--accent)" />}
+              ? <StatusBadge cx={PERSON_W / 2} cy={y - 20} status={status} />
+              : <circle cx={PERSON_W / 2} cy={y - 8} r="6" fill={STATUS_COLORS[status].color} stroke="#0a0f1c" strokeWidth="1.5" />}
+            {sel && <rect x={0} y={GROUND + 3} width={PERSON_W} height="3" rx="1.5" fill="var(--accent)" />}
           </g>
         );
       })}
@@ -237,12 +239,18 @@ export const LivingCity = memo(function LivingCity({ d, sky, onResident, onBuild
         const bx = Math.min(W - w - 8, Math.max(8, p.x + PERSON_W / 2 - w / 2));
         return (
           <g aria-hidden="true">
-            <rect x={bx} y={GROUND - PERSON_H - 62} width={w} height="34" rx="10" fill="#eaf3ff" />
-            <path d={`M${p.x + PERSON_W / 2 - 7} ${GROUND - PERSON_H - 28}l7 10l7 -10z`} fill="#eaf3ff" />
-            <text x={bx + 12} y={GROUND - PERSON_H - 40} fontSize="12.5" fill="#0a0f1c">{text}</text>
+            <g className="mover" style={{ transform: `translate(${bx}px, 0px)` }}>
+              <rect x={0} y={GROUND - PERSON_H - 62} width={w} height="34" rx="10" fill="#eaf3ff" />
+              <text x={12} y={GROUND - PERSON_H - 40} fontSize="12.5" fill="#0a0f1c">{text}</text>
+            </g>
+            <g className="mover" style={{ transform: `translate(${p.x + PERSON_W / 2 - 7}px, 0px)` }}>
+              <path d={`M0 ${GROUND - PERSON_H - 28}l7 10l7 -10z`} fill="#eaf3ff" />
+            </g>
           </g>
         );
       })()}
     </svg>
   );
 });
+
+

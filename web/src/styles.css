@@ -1,4 +1,4 @@
-/* AccessRescue design system.
+﻿/* AccessRescue design system.
    Quiet ink-navy chrome, one accent (safety turquoise). Hazard colours live only inside simulation scenes and charts.
    4px spacing grid, one easing curve, three text roles. */
 
@@ -280,6 +280,8 @@ details.more[open] summary { margin-bottom: 8px; }
 .clickable:focus-visible { outline: none; }
 .clickable:focus-visible > .hit, .clickable:hover > .hit { stroke: var(--focus); stroke-width: 3; }
 .hit { fill: transparent; stroke: transparent; }
+/* Residents (and their speech bubble) slide to a new building instead of jumping. Off under reduced motion. */
+.mover { transition: transform 1.6s cubic-bezier(0.45, 0, 0.25, 1); }
 .flow { stroke-dasharray: 6 10; animation: flow 1.2s linear infinite; }
 @keyframes flow { to { stroke-dashoffset: -32; } }
 .drift { animation: drift 90s linear infinite; }
@@ -448,6 +450,8 @@ details.more[open] summary { margin-bottom: 8px; }
 @keyframes swing { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
 @keyframes beat { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.12); opacity: .8; } }
 .person-name { font-size: 0.9375rem; font-weight: 500; }
+.help-line { display: grid; gap: 2px; text-align: left; color: var(--text-2); line-height: 1.35; padding-top: 6px; border-top: 1px solid var(--line); width: 100%; }
+.help-line b { font-weight: 500; color: var(--text); }
 .bubble { background: var(--text); color: var(--bg); border-radius: 10px; padding: 6px 10px; font-size: 0.8125rem; position: relative; }
 
 .home { position: relative; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); }
@@ -537,13 +541,20 @@ details.more[open] summary { margin-bottom: 8px; }
 .card-sheet ul, .card-sheet ol { padding-left: 20px; margin: 6px 0; }
 
 @media print {
+  .no-print { display: none !important; }
+  /* the scenario summary is the whole page: no page heading, no side panels */
+  body:has(.scenario-sheet) .page-head { display: none !important; }
+  .scenario-sheet { break-inside: avoid; }
+  .scenario-sheet .grid.g4 { grid-template-columns: repeat(4, 1fr); }
+  .scenario-sheet .grid.g2 { grid-template-columns: 1fr 1fr; }
   @page { margin: 14mm; }
   body, .card-sheet { background: #fff !important; color: #111 !important; }
   .card-sheet { border: 0; padding: 0; }
   .card-sheet .stat, .card-sheet .stat-value, .card-sheet .stat-label, .card-sheet .stat-note,
   .card-sheet h2, .card-sheet h3, .card-sheet p, .card-sheet li, .card-sheet span { color: #111 !important; }
-  .card-sheet .stat { border: 1px solid #ccc; }
+  .card-sheet .stat { border: 1px solid #ccc; background: #fff !important; box-shadow: none; }
   .btn, .tabs, .chip { display: none !important; }
   .content { padding: 0 !important; }
   footer { display: none !important; }
 }
+

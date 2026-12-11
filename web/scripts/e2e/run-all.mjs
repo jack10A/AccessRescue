@@ -3,7 +3,7 @@
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
-const CHECKS = ['flood-demo.mjs', 'before-after.mjs', 'askbot.mjs', 'scenario-e2e.mjs', 'kiosk-offline.mjs', 'audit.mjs'];
+const CHECKS = ['flood-demo.mjs', 'print-summary.mjs', 'before-after.mjs', 'askbot.mjs', 'scenario-e2e.mjs', 'kiosk-offline.mjs', 'audit.mjs'];
 const here = fileURLToPath(new URL('.', import.meta.url));
 const only = process.argv.slice(2);
 let failed = 0;
