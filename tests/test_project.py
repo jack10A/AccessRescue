@@ -2,6 +2,7 @@
 import pytest
 from pyspark.sql import functions as F
 
+from conftest import hadoop_ready, raw_layout_ready, spark_data_ready
 from evidence import findings, load
 from pipeline import GOLD, SILVER, add_rates, spark_session, survey_stats
 from questions import QUESTIONS
@@ -15,12 +16,14 @@ def spark():
     instance.stop()
 
 
+@pytest.mark.skipif(not raw_layout_ready(), reason='Official raw layout files are missing; run `python pipeline.py` first.')
 def test_year_specific_layout():
     assert len(layout(2022)) == 326 and len(layout(2023)) == 345
     assert layout(2022)['DIFFWALK'] == (200, 1)
     assert layout(2023)['DIFFWALK'] == (218, 1)
 
 
+@pytest.mark.skipif(not spark_data_ready(), reason='Official silver layer or Hadoop native I/O is missing; run `python pipeline.py` first.')
 def test_verified_releases_and_unique_keys(spark):
     b = spark.read.parquet(str(SILVER / 'brfss_cleaned.parquet'))
     e = spark.read.parquet(str(SILVER / 'empower_cleaned.parquet'))
@@ -33,6 +36,7 @@ def test_verified_releases_and_unique_keys(spark):
     assert b.schema['interview_date'].dataType.typeName() == 'date'
 
 
+@pytest.mark.skipif(not spark_data_ready(), reason='Official silver layer or Hadoop native I/O is missing; run `python pipeline.py` first.')
 def test_weights_and_missing_responses(spark):
     b = spark.read.parquet(str(SILVER / 'brfss_cleaned.parquet'))
     by_year = add_rates(survey_stats(b, ['year'], ('hearing',)), ('hearing',))
@@ -47,6 +51,7 @@ def test_weights_and_missing_responses(spark):
         assert row.hearing_pct == pytest.approx(pct, abs=.08)
 
 
+@pytest.mark.skipif(not hadoop_ready(), reason='Hadoop winutils is missing on Windows; Spark parquet reads will fail.')
 def test_join_preserves_state_year(spark):
     joint = spark.read.parquet(str(GOLD / 'integrated'))
     assert joint.count() == joint.select('year', 'state').distinct().count()

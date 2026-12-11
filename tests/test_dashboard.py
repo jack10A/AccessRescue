@@ -1,14 +1,16 @@
 """Render every dashboard page with Streamlit's AppTest and check the filter behaviour."""
+import os
 from pathlib import Path
 
 import pytest
 from streamlit.testing.v1 import AppTest
 
+from conftest import spark_data_ready
 from dashboard import FILTERS, PAGES
-from pipeline import GOLD
 
-pytestmark = pytest.mark.skipif(not (GOLD / 'county_model.json').exists(), reason='Gold layer not built')
+pytestmark = pytest.mark.skipif(not spark_data_ready(), reason='Official silver layer or Hadoop native I/O is missing; run `python pipeline.py` first.')
 FILTER_KEYS = ('year', 'state', 'age', 'income', 'month')
+os.environ['ACCESSRESCUE_STATIC_SCENE'] = '1'   # AppTest cannot render the v2 community component; browser checks cover it
 
 
 @pytest.fixture(scope='module')

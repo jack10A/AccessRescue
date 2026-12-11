@@ -13,17 +13,20 @@ import streamlit as st
 from pyspark.sql import functions as F
 
 import assistant
+import community
 import llm
 import planner
+import visuals
 from evidence import findings, load
 from pipeline import AGE, INCOME, DISABILITY, GOLD, METRICS, add_rates, read, spark_session
 
 os.environ.setdefault('ACCESSRESCUE_SPARK_MEMORY', '768m')   # small hosts: every page was checked inside a 1 GB container
 llm.load_env()   # picks up ACCESSRESCUE_LLM_KEY from .env when present
 
-PAGES = (
-    'Overview', 'Action planner', 'Ask the data', 'Disability', 'Electricity', 'Healthcare',
-    'Preparedness explorer', 'Community clusters', 'Data quality', 'Insights and actions',
+PAGES = (   # grouped in the sidebar: Situation (1-4), Planning (5-8), Reference (9-10)
+    'Overview', 'Disability', 'Electricity', 'Healthcare',
+    'Action planner', 'Preparedness explorer', 'Community clusters', 'Ask the data',
+    'Insights and actions', 'Data quality',
 )
 NAMES = {
     'any_disability': 'Any disability', 'multiple': 'Multiple disabilities',
@@ -43,10 +46,10 @@ NAMES = {
     'selected': 'Model', 'n': 'Counties reached (N)', 'share': 'Share of beneficiaries (%)', 'list': 'List',
     'p50': 'Typical beneficiaries needing support', 'zip': 'ZIP code',
 }
-INK, MUTED, GRID = '#1B1F23', '#5B6773', '#E4E4E0'
+INK, MUTED, GRID = '#13263B', '#56657A', '#E1E6EC'
 NEUTRAL, ACCENT = '#6B7785', '#B45309'
 CAT = ['#0072B2', '#D55E00', '#009E73', '#CC79A7', '#E69F00', '#56B4E9']   # colour-blind-safe series colours
-SEQ = ['#F4EEE7', ACCENT]
+SEQ = ['#F5EEE6', '#E9B27A', ACCENT, '#6E2A0A']   # light to deep amber: more beneficiaries, more urgency
 SOURCES = {
     'Overview': 'BRFSS + emPOWER', 'Action planner': 'emPOWER December + BRFSS state context', 'Ask the data': 'emPOWER December + BRFSS + saved Spark outputs', 'Disability': 'BRFSS', 'Electricity': 'emPOWER', 'Healthcare': 'BRFSS',
     'Preparedness explorer': 'BRFSS + emPOWER December', 'Community clusters': 'emPOWER 2022 to 2023 monthly series',
@@ -58,26 +61,259 @@ FILTERS = {  # which sidebar filters each page reads
     'Preparedness explorer': {'year', 'state'}, 'Community clusters': {'state'},
     'Data quality': set(), 'Insights and actions': set(), 'Action planner': {'year', 'state'}, 'Ask the data': {'year'},
 }
+PAGE_KIND = {'Overview': 'community', 'Disability': 'people', 'Electricity': 'power', 'Healthcare': 'health',
+             'Action planner': 'ops', 'Preparedness explorer': 'explore', 'Community clusters': 'community',
+             'Ask the data': 'quiet', 'Insights and actions': 'ops', 'Data quality': 'quiet'}
+TAGLINES = {
+    'Overview': 'Turn disability and power-dependency data into practical emergency action.',
+    'Disability': 'Plan with people, not around them. Every difficulty below is a different way to reach safety.',
+    'Electricity': 'For some neighbors, a power cut is a medical emergency. See where backup power matters most.',
+    'Healthcare': 'Care that stays within reach when the lights go out, the roads close or the costs climb.',
+    'Action planner': 'Choose where your teams go first, then test how long an outage could stretch them.',
+    'Preparedness explorer': 'Link each kind of crisis to the communities and actions that need attention first.',
+    'Community clusters': 'Counties that share a profile can share a plan.',
+    'Ask the data': 'Ask a plain question. Every answer shows the table it came from.',
+    'Insights and actions': 'What the data supports, who can act on it and what to do next.',
+    'Data quality': 'Know what each number counts, and what it cannot tell you.',
+}
 SURVEY_PAGES = {'Overview', 'Disability', 'Healthcare'}
 DATA = []   # (title, frame) of every chart drawn in this run, shown in one expander per page
+def braille(fill, size=24, on='#FFFFFF', off=None, cell='r'):
+    """The signature: one braille cell. Dots 1-2-3 and 5 spell 'r' for rescue."""
+    raised = {'r': (1, 2, 3, 5)}[cell]
+    pts = {1: (0, 0), 2: (0, 1), 3: (0, 2), 4: (1, 0), 5: (1, 1), 6: (1, 2)}
+    dots = ''.join(f'<circle cx="{8 + 8 * x}" cy="{6 + 6 * y + 1}" r="2.6" fill="{on if n in raised else (off or "none")}"/>'
+                   for n, (x, y) in pts.items())
+    return f'<rect width="24" height="26" rx="6" fill="{fill}"/>{dots}' if size else dots
+
+
+def braille_uri(color):
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="16" height="26" viewBox="0 0 24 26">'
+           + braille('none', on=color, off=color + '33').replace('<rect width="24" height="26" rx="6" fill="none"/>', '') + '</svg>')
+    return 'url("data:image/svg+xml,' + svg.replace('#', '%23').replace('"', "'") + '")'
+
+
 CSS = f"""
 <style>
 .block-container {{max-width: 1440px; padding-top: 2rem;}}
 h1, h2, h3 {{font-weight: 500; letter-spacing: 0;}}
-h1 {{font-size: 2rem; margin-bottom: .25rem;}}
-.takeaway {{border-left: 3px solid {ACCENT}; padding: 2px 0 2px 12px; margin: 0 0 1.25rem; color: {INK}; font-size: .95rem;}}
-.notice {{background: #F3F3F0; border: 1px solid rgba(27,31,35,.12); border-radius: 8px; padding: 10px 14px; margin: 0 0 1rem; font-size: .9rem; color: {INK};}}
-.stamp {{font: 13px ui-monospace, Consolas, monospace; color: {MUTED}; margin: 0 0 1.25rem;}}
-.brand {{font-size: 1.25rem; font-weight: 500; color: {INK}; margin: .25rem 0 0;}}
-.brand-sub {{font-size: .8rem; color: {MUTED}; margin: 0 0 1rem;}}
-[data-testid=stMetric] {{background: #FFFFFF; border: 1px solid rgba(27,31,35,.12); border-radius: 12px; padding: 14px 16px; min-height: 128px;}}
+h1 {{font-size: 2rem; margin-bottom: .25rem; display: flex; align-items: center; gap: 12px; padding-bottom: 0;}}
+h1::before {{content: ''; width: 22px; height: 36px; background: {braille_uri(ACCENT)} no-repeat center / contain; flex: none;}}
+h3 {{font-size: 1.15rem; margin-top: 2rem; padding-bottom: 8px; border-bottom: 1px solid rgba(27,31,35,.1);}}
+.takeaway {{border-left: 3px solid {ACCENT}; padding: 4px 0 4px 12px; margin: 0 0 1.5rem; color: {INK}; font-size: .95rem;}}
+.notice {{background: #F4F5F6; border: 1px solid rgba(27,31,35,.1); border-radius: 8px; padding: 12px 16px; margin: 0 0 1rem; font-size: .9rem; color: {INK};}}
+.stamp {{font: 13px ui-monospace, Consolas, monospace; color: {MUTED}; margin: 0 0 1.5rem;}}
+[data-testid=stSidebar] {{border-right: 1px solid rgba(27,31,35,.1);}}
+[data-testid=stSidebar] [data-testid=stSidebarUserContent] {{padding-top: 1rem;}}
+.brand-row {{display: flex; align-items: center; gap: 10px; margin: 0 0 4px;}}
+.brand {{font-size: 1.2rem; font-weight: 500; color: {INK}; margin: 0;}}
+.brand-sub, [data-testid=stSidebar] p.brand-sub {{font-size: .8rem; color: {MUTED}; margin: 0 0 24px; line-height: 1.4;}}
+.side-label {{font-size: .8rem; color: {MUTED}; margin: 24px 0 8px; padding-top: 16px; border-top: 1px solid rgba(27,31,35,.1);}}
+[data-testid=stSidebar] [role=radiogroup] {{gap: 2px;}}
+[data-testid=stSidebar] [role=radiogroup] > label {{padding: 4px 10px; border-radius: 8px; border: 1px solid transparent; position: relative; margin: 0;}}
+[data-testid=stSidebar] [role=radiogroup] > label > div:first-child {{display: none;}}
+[data-testid=stSidebar] [role=radiogroup] > label:hover {{background: rgba(27,31,35,.05);}}
+[data-testid=stSidebar] [role=radiogroup] > label:has(input:checked) {{background: #FFFFFF; border-color: rgba(27,31,35,.1);}}
+[data-testid=stSidebar] [role=radiogroup] > label:has(input:checked) p {{color: {INK}; font-weight: 500;}}
+[data-testid=stSidebar] [role=radiogroup] > label:has(input:checked)::before {{content: ''; position: absolute; left: -1px; top: 8px; bottom: 8px; width: 3px; border-radius: 2px; background: {ACCENT};}}
+[data-testid=stSidebar] [role=radiogroup] > label p {{color: {MUTED}; font-size: .92rem;}}
+[data-testid=stSidebar] [role=radiogroup] > label:nth-child(1), [data-testid=stSidebar] [role=radiogroup] > label:nth-child(5),
+[data-testid=stSidebar] [role=radiogroup] > label:nth-child(9) {{margin-top: 28px;}}
+[data-testid=stSidebar] [role=radiogroup] > label:nth-child(1) {{margin-top: 20px;}}
+[data-testid=stSidebar] [role=radiogroup] > label:nth-child(1)::after, [data-testid=stSidebar] [role=radiogroup] > label:nth-child(5)::after,
+[data-testid=stSidebar] [role=radiogroup] > label:nth-child(9)::after {{position: absolute; left: 10px; top: -22px; font-size: .78rem; color: {MUTED}; opacity: .85;}}
+[data-testid=stSidebar] [role=radiogroup] > label:nth-child(1)::after {{content: 'Situation';}}
+[data-testid=stSidebar] [role=radiogroup] > label:nth-child(5)::after {{content: 'Planning';}}
+[data-testid=stSidebar] [role=radiogroup] > label:nth-child(9)::after {{content: 'Reference';}}
+[data-testid=stMetric] {{background: #FFFFFF; border: 1px solid rgba(27,31,35,.1); border-radius: 12px; padding: 16px 20px; min-height: 128px;}}
 [data-testid=stMetricValue] {{font-variant-numeric: tabular-nums; font-weight: 500; color: {INK}; font-size: 1.85rem;}}
 [data-testid=stMetricLabel] {{color: {MUTED};}}
 [data-testid=stMetricLabel] p {{font-size: .85rem;}}
 [data-testid=stMetricDelta] {{font-size: .8rem;}}
+.situation {{background: {INK}; color: #F4F5F6; border-radius: 16px; padding: 24px 28px; margin: 0 0 24px; display: grid;
+  grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); gap: 32px; align-items: end;}}
+.situation .lead-label {{display: flex; align-items: center; gap: 8px; font-size: .85rem; color: #A9B0B7; margin: 0 0 8px;}}
+.situation .lead-label::before {{content: ''; width: 12px; height: 20px; background: {braille_uri('#E9A05A')} no-repeat center / contain;}}
+.situation .lead-figure {{font-size: 3.25rem; line-height: 1.05; font-weight: 500; font-variant-numeric: tabular-nums; margin: 0 0 8px; color: #FFFFFF;}}
+.situation .lead-note {{font-size: .85rem; color: #A9B0B7; margin: 0;}}
+.situation .cell {{border-left: 1px solid rgba(255,255,255,.12); padding-left: 24px;}}
+.situation .cell-label {{font-size: .85rem; color: #A9B0B7; margin: 0 0 4px;}}
+.situation .cell-figure {{font-size: 1.6rem; font-weight: 500; font-variant-numeric: tabular-nums; margin: 0 0 4px; color: #FFFFFF;}}
+.situation .cell-note {{font-size: .8rem; color: #A9B0B7; margin: 0;}}
+@media (max-width: 900px) {{.situation {{grid-template-columns: 1fr 1fr;}} .situation .lead {{grid-column: 1 / -1;}}}}
+@media (max-width: 640px) {{.situation {{grid-template-columns: 1fr; gap: 20px; padding: 20px;}} .situation .lead-figure {{font-size: 2.6rem;}}
+  [data-testid=stMetric] {{min-height: 0;}}}}
 :focus-visible {{outline: 2px solid {ACCENT} !important; outline-offset: 2px;}}
+.plans {{display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin: 0 0 24px;}}
+.plan {{background: #FFFFFF; border: 1px solid rgba(19,38,59,.1); border-top: 3px solid {ACCENT}; border-radius: 12px; padding: 20px;
+  transition: transform .15s ease, border-color .15s ease;}}
+.plan:hover, .plan:focus-visible {{transform: translateY(-3px); border-color: {ACCENT};}}
+.plan-title {{font-size: 1rem; font-weight: 500; color: {INK}; margin: 12px 0 8px;}}
+.plan-text {{font-size: .88rem; line-height: 1.45; color: {MUTED}; margin: 0 0 12px;}}
+.plan-signal {{font-size: .78rem; color: {INK}; margin: 0; padding-top: 12px; border-top: 1px solid rgba(19,38,59,.1);}}
+.st-key-need [role=radiogroup] {{gap: 8px;}}
+.st-key-need [role=radiogroup] > label {{margin: 0; padding: 6px 14px; border-radius: 999px; background: #FFFFFF;
+  border: 1px solid rgba(19,38,59,.14); transition: border-color .15s ease;}}
+.st-key-need [role=radiogroup] > label > div:first-child {{display: none;}}
+.st-key-need [role=radiogroup] > label:hover {{border-color: {ACCENT};}}
+.st-key-need [role=radiogroup] > label:has(input:checked) {{background: {INK}; border-color: {INK};}}
+.st-key-need [role=radiogroup] > label:has(input:checked) p {{color: #FFFFFF;}}
+.st-key-need [role=radiogroup] > label:has(input:focus-visible) {{outline: 2px solid {ACCENT}; outline-offset: 2px;}}
+@media (max-width: 1100px) {{.plans {{grid-template-columns: repeat(2, minmax(0, 1fr));}}}}
+@media (max-width: 640px) {{.plans {{grid-template-columns: 1fr;}}}}
+@media (prefers-reduced-motion: reduce) {{* {{animation: none !important; transition: none !important;}}}}
 </style>
 """
+
+BRAND = (
+    '<div class="brand-row"><svg width="28" height="30" viewBox="0 0 24 26" aria-hidden="true">'
+    + braille(ACCENT, on='#FFFFFF', off='rgba(255,255,255,.28)') +
+    '</svg><p class="brand">AccessRescue</p></div><p class="brand-sub">Disability-inclusive emergency preparedness</p>'
+)
+
+DOTS = visuals.uri('<svg xmlns="http://www.w3.org/2000/svg" width="28" height="36"><g fill="#13263B" opacity=".07">'
+                   '<circle cx="9" cy="8" r="2.2"/><circle cx="19" cy="8" r="2.2"/><circle cx="9" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/>'
+                   '<circle cx="9" cy="28" r="2.2"/><circle cx="19" cy="28" r="2.2"/></g></svg>')
+
+
+def backdrop_css(page, scenario, motion=True):
+    """The illustrated page background: a scene across the top of the scrolling area, then paper with a faint braille-dot tile."""
+    scene = visuals.uri(visuals.scene(PAGE_KIND[page], scenario, motion))
+    return f"""<style>
+[data-testid=stApp] {{background: {visuals.PAPER};}}
+[data-testid=stHeader] {{background: transparent;}}
+[data-testid=stHeader] button, [data-testid=stHeader] a, [data-testid=stHeader] span {{color: #FFFFFF;}}
+[data-testid=stMainMenu], [data-testid=stAppDeployButton], [data-testid=stToolbarActions] {{display: none;}}
+[data-testid=stMain], [data-testid=stAppScrollToBottomContainer] {{background-color: {visuals.PAPER}; background-image: url("{scene}"), url("{DOTS}"); background-repeat: no-repeat, repeat;
+  background-size: 1600px 440px, 28px 36px; background-position: 0 0, 0 0; background-attachment: local, local;}}
+@media (max-width: 900px) {{[data-testid=stMain], [data-testid=stAppScrollToBottomContainer] {{background-position: 72% 0, 0 0;}} h1, .tagline {{text-shadow: 0 1px 8px rgba(8,16,28,.8);}}}}
+@media (min-width: 1900px) {{[data-testid=stMain], [data-testid=stAppScrollToBottomContainer] {{background-size: 100% auto, 28px 36px; background-position: 0 0, 0 0;}}}}
+h1, [data-testid=stHeading] h1 {{color: #FFFFFF !important;}}
+h1::before {{background-color: transparent;}}
+.stamp {{color: #D5E0EC; margin-bottom: 8px;}}
+.st-key-clear_filters button, .st-key-clear_filters button p {{color: #FFFFFF; min-height: 0; padding: 0;}}
+.st-key-clear_filters button:hover p {{text-decoration: underline;}}
+.tagline {{color: #FFFFFF; text-shadow: 0 1px 6px rgba(8,16,28,.7); font-size: 1.2rem; line-height: 1.45; max-width: 480px; margin: 0 0 148px;}}
+[data-testid=stPlotlyChart], [data-testid=stDataFrame] {{background: #FFFFFF; border: 1px solid rgba(19,38,59,.1); border-radius: 12px; padding: 8px;}}
+</style>"""
+
+
+NEEDS = {  # key -> (title, what responders can do)
+    'mobility': ('Moving and climbing', 'Step-free routes, accessible transport and trained lift help'),
+    'vision': ('Seeing', 'Audio and large-print alerts, guided evacuation, tactile signs'),
+    'hearing': ('Hearing', 'Visual alerts, captions and sign-language communication'),
+    'cognitive': ('Remembering and deciding', 'Plain language, familiar caregivers, quiet spaces'),
+    'self_care': ('Dressing and bathing', 'Personal-care help while sheltering'),
+    'independent_living': ('Running errands alone', 'Welfare checks and errand support'),
+}
+
+
+SCENE = st.components.v2.component('accessrescue_community', html=community.HTML, css=community.CSS, js=community.JS)
+
+
+def take_need(key):
+    """Scene-click callback: the person picked in the scene becomes the page's chosen need."""
+    picked = (st.session_state.get(key) or {}).get('picked')
+    if picked in NEEDS:
+        st.session_state['need'] = picked
+
+
+def community_scene(row, year, state, key, link=False):
+    """The interactive people scene. link=True ties its selection to the page's need buttons."""
+    stats = {k: None if pd.isna(row.get(f'{k}_pct')) else round(float(row[f'{k}_pct']), 1) for k in NEEDS}
+    who = ['adults' + ('' if state == 'All' else f' in {state}')]
+    for name in ('age', 'income'):
+        if st.session_state.get(name, 'All') != 'All':
+            who.append(f'{name} {st.session_state[name]}')
+    if os.environ.get('ACCESSRESCUE_STATIC_SCENE'):   # Streamlit 1.52 AppTest cannot render v2 components
+        st.caption('Community scene: ' + ', '.join(f'{NEEDS[k][0]} {val(v, "%", 1)}' for k, v in stats.items()))
+        return
+    data = dict(id=key, stats=stats, place=f"{', '.join(who)} in {year}", link=link,
+                selected=st.session_state.get('need') if link else None,
+                scenario=st.session_state.get('backdrop', 'Calm day'),
+                motion=st.session_state.get('motion', True), contrast=st.session_state.get('high_contrast', False))
+    SCENE(key=key, data=data, on_picked_change=(lambda: take_need(key)) if link else (lambda: None))
+
+
+ICONS = {
+    'evac': '<path d="M3 17h10l4-6h4M7 17a2 2 0 1 0 0 .01M17 17a2 2 0 1 0 0 .01M13 11V6h-3"/>',
+    'power': '<path d="M13 3L5 14h6l-1 7 8-11h-6z"/>',
+    'device': '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.4A4 4 0 0 1 19 10c0 5.6-7 10-7 10zM7 11h3l1.5-2.5L13 13l1-2h3"/>',
+    'comms': '<path d="M4 5h16v11H9l-5 4zM8 9h8M8 12h5"/>',
+    'check': '<path d="M3 11l9-7 9 7v9H3zM8 14l3 3 5-6"/>',
+}
+PLAN_CARDS = (
+    ('evac', 'Accessible evacuation', 'Step-free transport and trained helpers for people who cannot walk far or climb.', 'Mobility difficulty'),
+    ('power', 'Backup power', 'Generators and charging points where people depend on electricity at home.', 'Power-dependent beneficiaries'),
+    ('device', 'Medical-device continuity', 'Plans with utilities and care providers so equipment keeps running.', 'Dependency rate and care cost barrier'),
+    ('comms', 'Accessible communication', 'Alerts in text, visual, audio and plain-language formats.', 'Hearing, vision and cognitive difficulty'),
+    ('check', 'Welfare checks', 'Calls and visits for people who live alone or cannot easily ask for help.', 'Independent-living difficulty'),
+)
+
+
+def planning_cards():
+    cards = ''.join(
+        f'<div class="plan" tabindex="0"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="{ACCENT}" stroke-width="1.7" '
+        f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[icon]}</svg><p class="plan-title">{html.escape(title)}</p>'
+        f'<p class="plan-text">{html.escape(text)}</p><p class="plan-signal">Data signal · {html.escape(signal)}</p></div>'
+        for icon, title, text, signal in PLAN_CARDS)
+    st.markdown(f'<div class="plans">{cards}</div>', unsafe_allow_html=True)
+
+
+LARGE_TEXT = "<style>html {font-size: 118%;} .situation .lead-figure {font-size: 3.5rem;}</style>"
+HIGH_CONTRAST = f"""<style>
+[data-testid=stMetric], .notice, .situation, [data-testid=stSidebar] [role=radiogroup] > label:has(input:checked) {{border: 2px solid #000 !important;}}
+[data-testid=stSidebar] {{border-right: 2px solid #000;}}
+[data-testid=stMetricLabel], .stamp, .brand-sub, .side-label, [data-testid=stSidebar] [role=radiogroup] > label p,
+[data-testid=stCaptionContainer] {{color: #000 !important; opacity: 1 !important;}}
+h3 {{border-bottom: 2px solid #000;}}
+h1 {{color: #000 !important;}}
+.stamp, .tagline {{color: #000 !important;}}
+.tagline {{margin-bottom: 24px !important;}}
+</style>"""
+
+CHAT_CSS = f"""<style>
+.stamp, .tagline {{display: none;}}
+h1 {{position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);}}
+.block-container {{max-width: 880px;}}
+.ask-hero {{padding: 250px 0 28px;}}
+[data-testid=stAppScrollToBottomContainer] {{background-attachment: scroll, local !important; background-position: 0 -120px, 0 0 !important;}}
+[data-testid=stChatMessage]:not(:has([data-testid=stChatMessageAvatarUser])) {{background: #FFFFFF; border: 1px solid rgba(19,38,59,.1); border-radius: 16px; padding: 12px 16px;}}
+.ask-mark {{display: block; margin: 0 0 16px;}}
+[data-testid=stMarkdownContainer] p.ask-hello {{font-size: 2.75rem; line-height: 1.15; font-weight: 500; margin: 0; color: {INK};}}
+[data-testid=stMarkdownContainer] p.ask-sub {{font-size: 1.35rem; line-height: 1.3; color: {MUTED}; margin: 8px 0 0; max-width: 560px;}}
+[class*="st-key-example_"] button {{min-height: 104px; align-items: flex-start; justify-content: flex-start; text-align: left; padding: 16px;
+  background: #FFFFFF; border: 1px solid rgba(19,38,59,.12); border-radius: 12px; color: {INK}; transition: border-color .15s ease, transform .15s ease;}}
+[class*="st-key-example_"] button:hover {{border-color: {ACCENT}; color: {INK}; transform: translateY(-2px);}}
+[class*="st-key-example_"] button > div {{width: 100%; justify-content: flex-start;}}
+[class*="st-key-example_"] button p {{text-align: left; font-size: .95rem; line-height: 1.4;}}
+[class*="st-key-next_"] button {{border-radius: 999px; background: #FFFFFF; border: 1px solid rgba(19,38,59,.14); padding: 4px 14px; min-height: 0;}}
+[class*="st-key-next_"] button:hover {{border-color: {ACCENT}; color: {INK};}}
+[class*="st-key-next_"] button p {{font-size: .85rem;}}
+.next-label {{font-size: .8rem; color: {MUTED}; margin: 8px 0 4px;}}
+[data-testid=stChatInput] {{border-radius: 28px; background: #FFFFFF; border: 1px solid rgba(19,38,59,.16); box-shadow: none;}}
+[data-testid=stChatInput]:focus-within {{border-color: {ACCENT};}}
+[data-testid=stChatInput] > div, [data-testid=stChatInput] textarea {{background: transparent; border: none; box-shadow: none;}}
+[data-testid=stChatInput] textarea {{font-size: 1rem; padding: 14px 8px;}}
+[data-testid=stChatInput] button {{border-radius: 50%; background: {ACCENT}; color: #fff;}}
+[data-testid=stBottom] > div {{background: transparent;}}
+[data-testid=stBottomBlockContainer] {{max-width: 880px;}}
+[data-testid=stChatMessage] {{background: transparent; padding: 8px 0; gap: 16px;}}
+[data-testid=stChatMessageAvatarAssistant] {{background: transparent; border: none; color: {ACCENT};}}
+[data-testid=stChatMessage]:has([data-testid=stChatMessageAvatarUser]) {{flex-direction: row-reverse; justify-content: flex-start;}}
+[data-testid=stChatMessage]:has([data-testid=stChatMessageAvatarUser]) > :first-child {{display: none;}}
+[data-testid=stChatMessage]:has([data-testid=stChatMessageAvatarUser]) [data-testid=stChatMessageContent] {{
+  background: #F3EBE2; border-radius: 20px 20px 6px 20px; padding: 12px 20px; max-width: 75%; width: fit-content; margin: 0;}}
+[data-testid=stChatMessage]:has([data-testid=stChatMessageAvatarUser]) {{width: 100%;}}
+.notice {{background: transparent; border: none; border-left: 3px solid #D4D8DD; border-radius: 0; color: #5B6773; font-size: .85rem; padding: 2px 0 2px 12px;}}
+</style>"""
+
+HERO = (
+    '<div class="ask-hero"><svg class="ask-mark" width="34" height="37" viewBox="0 0 24 26" aria-hidden="true">'
+    + braille(ACCENT, on='#FFFFFF', off='rgba(255,255,255,.28)') +
+    '</svg><p class="ask-hello">Ask about your communities</p><p class="ask-sub">Counties to reach first, outage what-ifs, '
+    'ZIP codes and how far to trust a ranking. Every answer names the table it came from.</p></div>'
+)
 
 CONTEXTS = {
     'Power outage': (['dependency_rate'], 'Review backup power and equipment support with utilities and medical providers.'),
@@ -159,10 +395,50 @@ def val(value, suffix='', decimals=0):
     return '—' if pd.isna(value) else f'{value:,.{decimals}f}{suffix}'
 
 
+RATES = {'dependency_rate', 'avg_rate'}   # two decimals: small percentages where a tenth matters
+NAME_COLS = {'state', 'county_label', 'zip', 'indicator'}   # columns a ranking can name its bars by
+STATES = []   # every state and territory code the sidebar offers, filled in main()
+
+
+def value_format(col):
+    """(d3 number format, unit suffix) for a measure column, shared by hover text, ticks and labels."""
+    if col in RATES:
+        return ',.2f', '%'
+    if col == 'silhouette':
+        return '.3f', ''
+    if col and (col.endswith('_pct') or col == 'share'):
+        return ',.1f', '%'
+    return ',.0f', ''
+
+
+def show(value, col):
+    fmt, unit = value_format(col)
+    return '—' if pd.isna(value) else f'{value:{fmt}}{unit}'
+
+
+def headline(finding, title):
+    """A chart title that states the result, with the descriptive title underneath."""
+    return f'{finding}<br><span style="font-size:13px;color:{MUTED}">{title}</span>'
+
+
+def picked(event, axis):
+    """The value a reader clicked in a Plotly selection event, or None. axis is 'x', 'y' or 'location'."""
+    points = ((event or {}).get('selection') or {}).get('points') or []
+    return points[0].get(axis) if points else None
+
+
+def take_pick(key, axis, target, options):
+    """Chart-click callback: runs before the rerun, so it may set a widget's value directly."""
+    value = picked(st.session_state.get(key), axis)
+    if value is not None and str(value) in options:
+        st.session_state[target] = str(value)
+
+
 def style(fig, title):
     fig.update_layout(template='plotly_white', title=dict(text=title, font=dict(size=16, color=INK), x=0),
                       paper_bgcolor='rgba(0,0,0,0)', plot_bgcolor='rgba(0,0,0,0)', font=dict(color=INK, size=13),
-                      margin=dict(l=40, r=20, t=88, b=44),
+                      margin=dict(l=40, r=56, t=88, b=44), bargap=.32, bargroupgap=.08, barcornerradius=4,
+                      hoverlabel=dict(bgcolor='#FFFFFF', bordercolor=GRID, font=dict(color=INK, size=13)),
                       legend=dict(orientation='h', yanchor='bottom', y=1.01, x=0, title_text=''),
                       legend_title_text='')
     fig.update_xaxes(gridcolor=GRID, linecolor=GRID, zerolinecolor=GRID)
@@ -172,8 +448,22 @@ def style(fig, title):
     return fig
 
 
-def chart(fig, title, meaning=''):
-    st.plotly_chart(style(fig, title), width='stretch', config={'topojsonURL': '/app/static/'})
+def chart(fig, title, meaning='', pick=None, key=None):
+    """Draw a styled figure. pick=(widget key, valid values, axis) makes a click on a mark set that widget."""
+    config = {'topojsonURL': '/app/static/', 'displaylogo': False,
+              'modeBarButtonsToRemove': ['select2d', 'lasso2d', 'zoomIn2d', 'zoomOut2d', 'autoScale2d', 'toggleSpikelines'],
+              'toImageButtonOptions': {'filename': 'accessrescue_' + re.sub(r'\W+', '_', (key or 'chart').lower()), 'scale': 2}}
+    if pick:
+        target, options, axis = pick
+        # The key carries the current value, so a new choice draws a fresh chart and no stale selection lingers.
+        widget = f'pick_{target}_{re.sub(r"[^A-Za-z0-9]+", "_", key or title)}_{st.session_state.get(target)}'
+        st.plotly_chart(style(fig, title), width='stretch', config=config, key=widget, selection_mode='points',
+                        on_select=lambda: take_pick(widget, axis, target, options))
+        what = 'a state on the map' if axis == 'location' else 'a bar'
+        meaning = (meaning + ' ' if meaning else '') + (f'Select {what} to focus the page on that state.' if target == 'state'
+                                                       else 'Select a bar to open that county in the ZIP view below.')
+    else:
+        st.plotly_chart(style(fig, title), width='stretch', config=config)
     if meaning:
         st.caption(meaning)
 
@@ -193,37 +483,106 @@ def data_panel():
         st.download_button('Download CSV', table.to_csv(index=False), 'accessrescue_chart_data.csv', on_click='ignore')
 
 
-def figure(df, title, meaning, kind='bar', x=None, y=None, color=None, key=None, lead=False, selected=None, **kwargs):
+def ranking(df, x, y, selected, top):
+    """The bars to draw and a title stating the result. A chosen entry outside the top is appended so it stays visible."""
+    full = df.dropna(subset=[y]).sort_values(y, ascending=False, kind='stable').reset_index(drop=True)
+    full[x] = full[x].astype(str)
+    shown = full.head(top)
+    tied = int((full[y] == full[y].iloc[0]).sum())
+    finding = (f'{full[x].iloc[0]} is highest at {show(full[y].iloc[0], y)}' if tied == 1 else
+               f'{tied} places tie for highest at {show(full[y].iloc[0], y)}')
+    if selected is not None and str(selected) in set(full[x]):
+        rank = int(full.index[full[x] == str(selected)][0]) + 1
+        finding = f'{selected} ranks #{rank} of {len(full)} at {show(full[y].iloc[rank - 1], y)}'
+        if rank > top:
+            shown = pd.concat([shown, full.iloc[[rank - 1]]])
+    return shown, finding
+
+
+def figure(df, title, meaning, kind='bar', x=None, y=None, color=None, key=None, lead=False, selected=None,
+           top=15, pick=None, **kwargs):
+    """One chart. lead=True on a bar named by state, county, ZIP or difficulty draws a sorted horizontal ranking
+    whose title states the leader, or the rank of the selected entry. pick=(widget key, valid values) makes it clickable."""
     if df.empty or (y and df[y].isna().all()):
         st.info(f'{title} has no published values for these filters.')
         return
-    render = {'bar': px.bar, 'line': px.line, 'scatter': px.scatter, 'map': px.choropleth}[kind]
-    options = dict(labels=NAMES, color_discrete_sequence=CAT, **kwargs)
-    if kind == 'map':
-        options.update(color=color, color_continuous_scale=SEQ, scope='usa')
+    fmt, unit = value_format(y if kind != 'map' else color)
+    label = NAMES.get(y if kind != 'map' else color, '')
+    heading = title
+    if kind == 'bar' and color is None and lead and x in NAME_COLS:
+        shown, finding = ranking(df, x, y, selected, top)
+        heading = headline(finding, title)
+        names = list(shown[x])
+        marks, text = [NEUTRAL] * len(names), [''] * len(names)
+        focus = names.index(str(selected)) if str(selected) in names else 0
+        marks[focus] = ACCENT
+        for i in {0, focus}:                    # label the leader and the reader's choice, not every bar
+            text[i] = show(shown[y].iloc[i], y)
+        fig = px.bar(shown, x=y, y=x, orientation='h', labels=NAMES, **kwargs)
+        fig.update_traces(marker_color=marks, text=text, textposition='outside', cliponaxis=False,
+                          textfont=dict(color=INK, size=12),
+                          hovertemplate=f'<b>%{{y}}</b><br>{label}: %{{x:{fmt}}}{unit}<extra></extra>')
+        fig.update_yaxes(autorange='reversed', type='category', showgrid=False, title=None)
+        fig.update_xaxes(ticksuffix=unit, title=label)
+        if shown[y].min() >= 0:
+            fig.update_xaxes(range=[0, shown[y].max() * 1.16])
+        fig.update_layout(height=max(300, 26 * len(names) + 150), margin=dict(l=8))
+        df, axis = shown, 'y'
     else:
-        options.update(x=x, y=y, color=color)
-    fig = render(df, **options)
-    if kind == 'bar' and color is None:
-        marks = [NEUTRAL] * len(df)
-        names = list(df[x])
-        if selected in names:                   # the state the reader chose
-            marks[names.index(selected)] = ACCENT
-        elif lead and marks:                    # the top of a ranking
-            marks[0] = ACCENT
-        fig.update_traces(marker_color=marks)
-    elif kind == 'line' and color is None:
-        fig.update_traces(line_color=ACCENT, marker_color=ACCENT)
-    elif kind == 'scatter' and color is None:
-        fig.update_traces(marker=dict(color=NEUTRAL, opacity=.75))
-    chart(fig, title, meaning)
+        render = {'bar': px.bar, 'line': px.line, 'scatter': px.scatter, 'map': px.choropleth}[kind]
+        options = dict(labels=NAMES, color_discrete_sequence=CAT, **kwargs)
+        if kind == 'map':
+            options.update(color=color, color_continuous_scale=SEQ, scope='usa')
+        else:
+            options.update(x=x, y=y, color=color)
+        fig = render(df, **options)
+        axis = 'location' if kind == 'map' else 'x'
+        if kind == 'bar':
+            fig.update_xaxes(showgrid=False)
+            fig.update_yaxes(ticksuffix=unit, hoverformat=fmt)
+            if color is None:
+                marks = [NEUTRAL] * len(df)
+                names = list(df[x])
+                if selected in names:
+                    marks[names.index(selected)] = ACCENT
+                fig.update_traces(marker_color=marks, hovertemplate=f'<b>%{{x}}</b><br>{label}: %{{y:{fmt}}}{unit}<extra></extra>')
+                if len(df) <= 6:                # few bars: print each value and keep the bars slim
+                    fig.update_traces(text=[show(v, y) for v in df[y]], textposition='outside', cliponaxis=False,
+                                      textfont=dict(color=INK, size=12), width=.5 if len(df) > 3 else .32)
+        elif kind == 'line':
+            fig.update_traces(line=dict(width=2), marker=dict(size=8, line=dict(width=2, color='#FFFFFF')))
+            fig.update_yaxes(ticksuffix=unit, hoverformat=fmt)
+            fig.update_layout(hovermode='x unified')
+            if color is None:
+                fig.update_traces(line_color=ACCENT, marker_color=ACCENT, hovertemplate=f'%{{y:{fmt}}}{unit}<extra>{label}</extra>')
+                last = df.dropna(subset=[y]).iloc[-1]
+                fig.add_annotation(x=last[x], y=last[y], text=show(last[y], y), showarrow=False, xanchor='left', xshift=10,
+                                   font=dict(color=INK, size=12))
+        elif kind == 'scatter':
+            fig.update_traces(marker=dict(size=9, line=dict(width=1.5, color='#FFFFFF')))
+            fig.update_xaxes(hoverformat=value_format(x)[0])
+            fig.update_yaxes(hoverformat=fmt)
+            if color is None:
+                fig.update_traces(marker_color=NEUTRAL, opacity=.8)
+        elif kind == 'map' and pd.api.types.is_numeric_dtype(df[color]):
+            fig.update_traces(hovertemplate=f'<b>%{{location}}</b><br>{label}: %{{z:{fmt}}}{unit}<extra></extra>')
+            fig.update_coloraxes(colorbar=dict(ticksuffix=unit, orientation='h', x=.5, xanchor='center', y=-.02,
+                                               yanchor='top', len=.5, thickness=8))
+            fig.update_layout(margin=dict(b=56))
+            if selected in set(df.get('state', [])):    # outline the reader's state
+                fig.add_trace(go.Choropleth(locations=[selected], z=[0], locationmode='USA-states', showscale=False,
+                                            colorscale=[[0, 'rgba(0,0,0,0)'], [1, 'rgba(0,0,0,0)']],
+                                            marker_line=dict(color=INK, width=2.5), hoverinfo='skip'))
+    choose = (pick[0], pick[1], axis) if pick else None
+    chart(fig, heading, meaning, choose, key or title)
     columns = list(dict.fromkeys(c for c in (x, y, color, 'state', 'county_label', 'year')
                                  if c and c in df.columns))
     data_table(df[columns] if columns else df, key or title)
 
 
-def state_map(df, metric, title, use):
-    figure(df, title, use, 'map', color=metric, locations='state', locationmode='USA-states')
+def state_map(df, metric, title, use, selected=None):
+    figure(df, title, use, 'map', color=metric, locations='state', locationmode='USA-states',
+           selected=selected, pick=('state', STATES))
 
 
 def rates_long(df, category, metrics):
@@ -268,6 +627,22 @@ def power_cards(row, growth, before=None, year=2023, columns=None):
         ('Geographies reporting', val(row.reporting), 'State and territory rows with a published dependent count.'),
         ('Dec-to-Dec growth', val(growth, '%', 2), 'December change divided by the prior December count, using geographies publishing both snapshots.'),
     ], columns)
+
+
+def situation(row, growth, before=None, year=2023):
+    """The Overview's lead: how many people depend on power, and the three numbers that frame it."""
+    change = percent(row.dependent, before.dependent, year) if before is not None else None
+    cells = [
+        ('Dependency rate', val(row.rate, '%', 2), points(row.rate, before.rate, year) if before is not None else 'Of Medicare beneficiaries'),
+        ('Geographies reporting', val(row.reporting), 'States and territories with a count'),
+        ('Dec-to-Dec growth', val(growth, '%', 2), 'Same geographies'),
+    ]
+    cell_html = ''.join(f'<div class="cell"><p class="cell-label">{html.escape(a)}</p><p class="cell-figure">{html.escape(b)}</p>'
+                        f'<p class="cell-note">{html.escape(c or "")}</p></div>' for a, b, c in cells)
+    st.markdown(f'<div class="situation"><div class="lead"><p class="lead-label">Power-dependent beneficiaries</p>'
+                f'<p class="lead-figure">{html.escape(val(row.dependent))}</p>'
+                f'<p class="lead-note">{html.escape(change or "Published HHS emPOWER counts for the month")}</p></div>{cell_html}</div>',
+                unsafe_allow_html=True)
 
 
 def readout(text):
@@ -327,17 +702,20 @@ def overview(year, state, month, survey, power, earlier_survey=None, earlier_pow
     growth, totals, locations, trend, _, _ = power
     before_survey = earlier_survey[0].iloc[0] if earlier_survey is not None and len(earlier_survey[0]) else None
     before_power = earlier_power[1].iloc[0] if earlier_power is not None and len(earlier_power[1]) else None
+    situation(totals.iloc[0], growth, before_power, year)
     st.subheader('Disability and healthcare · BRFSS')
     survey_cards(summary.iloc[0], before_survey, year)
-    st.subheader('Electricity dependency · HHS emPOWER')
-    power_cards(totals.iloc[0], growth, before_power, year, columns=5)
     left, right = st.columns(2)
     with left:
-        state_map(states, 'any_disability_pct', 'Weighted disability prevalence', 'Review accessibility plans where prevalence is elevated.')
+        state_map(states, 'any_disability_pct', 'Weighted disability prevalence', 'Review accessibility plans where prevalence is elevated.', state)
     with right:
         figure(trend, 'Monthly power-dependent beneficiaries', 'Use monthly snapshots to review backup-power coordination.',
                'line', 'date', 'dependent', markers=True)
     readout(planner.readout_overview(published('q18').query('year == @year'), year))
+    st.subheader('Meet the people the plan is for')
+    community_scene(summary.iloc[0], year, state, 'scene_overview')
+    st.subheader('Plan for')
+    planning_cards()
     priority_table(year)
     for title, observation, action, _, _ in findings()[:3]:
         st.markdown(plain(f'**{title}** · {observation} {action}'))
@@ -346,22 +724,31 @@ def overview(year, state, month, survey, power, earlier_survey=None, earlier_pow
 def disability(year, state, survey):
     summary, states, ages, incomes = survey
     survey_cards(summary.iloc[0])
+    st.subheader('Who this plan is for')
+    need = st.radio('Choose a need to see where it is most common', list(NEEDS), format_func=lambda k: NEEDS[k][0],
+                    horizontal=True, key='need')
+    community_scene(summary.iloc[0], year, state, 'scene_disability', link=True)
+    figure(states, f'Where difficulty {NEEDS[need][0].lower()} is most common', f'Plan for: {NEEDS[need][1].lower()}.',
+           'bar', 'state', f'{need}_pct', lead=True, selected=state, pick=('state', STATES), key=f'need_{need}')
     readout(planner.readout_disability(ages))
     overall = rates_long(summary.assign(group='Selected survey'), 'group', DISABILITY.values())
     figure(overall, 'Prevalence by difficulty', 'Choose accessible formats, transport and assistance with community partners.',
-           'bar', 'indicator', 'prevalence_pct')
+           'bar', 'indicator', 'prevalence_pct', lead=True)
     figure(rates_long(ages, 'age_group', DISABILITY.values()), 'Difficulties by age group',
            'Test preparedness messages with people across age groups.', 'bar', 'age_group', 'prevalence_pct',
            'indicator', barmode='group', category_orders={'age_group': list(AGE)})
-    figure(states.head(15), 'State disability ranking', 'Confirm differences locally before changing resource allocations.',
-           'bar', 'state', 'any_disability_pct', lead=True, selected=state)
+    figure(states, 'State disability ranking', 'Confirm differences locally before changing resource allocations.',
+           'bar', 'state', 'any_disability_pct', lead=True, selected=state, pick=('state', STATES))
     figure(incomes, 'Mobility by household income', 'Consider the cost of accessing evacuation transportation.',
            'bar', 'income_group', 'mobility_pct', category_orders={'income_group': list(INCOME)})
     if not states.empty:
         matrix = states.head(15).set_index('state')[[f'{key}_pct' for key in DISABILITY.values()]]
-        chart(px.imshow(matrix, x=[NAMES[x] for x in DISABILITY.values()], labels={'color': 'Prevalence (%)'},
-                         aspect='auto', color_continuous_scale=SEQ),
-              'Disability profile by state', 'A single overall rate can hide differences in specific accessibility needs.')
+        heat = px.imshow(matrix, x=[NAMES[x] for x in DISABILITY.values()], labels={'color': 'Prevalence (%)'},
+                         aspect='auto', color_continuous_scale=SEQ)
+        heat.update_traces(xgap=2, ygap=2, hovertemplate='<b>%{y}</b> · %{x}<br>%{z:.1f}% of adults<extra></extra>')
+        heat.update_coloraxes(colorbar=dict(ticksuffix='%'))
+        chart(heat, 'Disability profile by state', 'A single overall rate can hide differences in specific accessibility needs.',
+              key='disability_heat')
         data_table(matrix.reset_index(), 'disability_heat')
     demographic = published_year('q06', year, 'All')
     demographic = demographic[demographic.indicator.isin(DISABILITY.values())].copy()
@@ -369,8 +756,8 @@ def disability(year, state, survey):
     st.caption('Sex breakdown uses all available BRFSS geographies in the selected release.')
     figure(demographic, 'Difficulty prevalence by reported sex', 'Check whether outreach reaches groups across the survey.',
            'bar', 'indicator', 'prevalence_pct', 'segment', barmode='group')
-    figure(states.sort_values('multiple_pct', ascending=False).head(15), 'Multiple disability by state',
-           'Practice coordination across accommodations.', 'bar', 'state', 'multiple_pct', lead=True, selected=state)
+    figure(states, 'Multiple disability by state', 'Practice coordination across accommodations.',
+           'bar', 'state', 'multiple_pct', lead=True, selected=state, pick=('state', STATES))
 
 
 def electricity(year, state, power, month):
@@ -379,9 +766,9 @@ def electricity(year, state, power, month):
     power_cards(totals.iloc[0], growth)
     readout(planner.readout_electricity(locations, f'{calendar.month_name[month]} {year}'))
     state_map(locations, 'dependency_rate', 'Medicare electricity dependency by state',
-              'Identify places to review equipment and utility contingency plans.')
-    figure(locations.head(15), 'State count ranking', 'Published counts provide scale for local planning.',
-           'bar', 'state', 'dependent', lead=True, selected=state)
+              'Identify places to review equipment and utility contingency plans.', state)
+    figure(locations, 'State count ranking', 'Published counts provide scale for local planning.',
+           'bar', 'state', 'dependent', lead=True, selected=state, pick=('state', STATES))
     figure(trend, 'Within-year monthly trend', 'Check changing demand across the reporting year.',
            'line', 'date', 'dependent', markers=True)
     figure(ranked, 'Highest county rates · at least 1,000 beneficiaries', 'Compare rates with published counts before acting.',
@@ -401,8 +788,8 @@ def healthcare(year, state, survey):
     summary, states, _, incomes = survey
     survey_cards(summary.iloc[0])
     readout(planner.readout_healthcare(incomes))
-    figure(states.sort_values('cost_barrier_pct', ascending=False).head(15), 'Cost barriers by state',
-           'Bring local health providers into continuity planning.', 'bar', 'state', 'cost_barrier_pct', lead=True, selected=state)
+    figure(states, 'Cost barriers by state', 'Bring local health providers into continuity planning.',
+           'bar', 'state', 'cost_barrier_pct', lead=True, selected=state, pick=('state', STATES))
     figure(incomes, 'Cost barriers by income', 'Review affordable options for continued care.', 'bar', 'income_group',
            'cost_barrier_pct', category_orders={'income_group': list(INCOME)})
     st.caption('Disability-status comparison uses all geographies for the selected release.')
@@ -424,7 +811,7 @@ def explorer(year, state):
     st.caption('Matched state-year aggregates pair BRFSS survey release indicators with HHS December snapshots.')
     for key in indicators:
         label = NAMES.get(key, NAMES.get(key.removesuffix('_pct'), key) + ' (%)')
-        figure(joint.sort_values(key, ascending=False).head(15), label, '', 'bar', 'state', key, lead=True, selected=state)
+        figure(joint, label, '', 'bar', 'state', key, lead=True, selected=state, pick=('state', STATES))
 
 
 @st.cache_data(show_spinner=False)
@@ -467,8 +854,10 @@ def clusters(state):
            'bar', 'profile', 'size')
     f1, f2 = ('avg_dependent', 'avg_rate') if scope == 'county' else ('mobility_pct', 'dependency_rate')
     label = 'county_label' if scope == 'county' else 'state'
-    figure(filtered, 'Community profiles by two model features', 'Similar profiles can share planning examples.',
-           'scatter', f1, f2, 'profile', hover_name=label)
+    st.subheader('Geography')
+    options = dict(log_x=True) if scope == 'county' else {}   # counties span several orders of magnitude, as in the notebook
+    figure(filtered, 'Community profiles by two model features' + (' (log scale)' if options else ''),
+           'Similar profiles can share planning examples.', 'scatter', f1, f2, 'profile', hover_name=label, **options)
     geo = county_geometry()
     if scope == 'county' and geo and not filtered.empty:
         available = {item['id'] for item in geo['features']}
@@ -477,14 +866,17 @@ def clusters(state):
             figure(mappable, 'County profiles by geography',
                    'Review contiguous areas for joint preparedness exercises.', 'map', color='profile',
                    geojson=geo, locations='county_fips')
-            st.caption('County outlines are unavailable for some workbook FIPS codes. The size and scatter charts retain those counties.')
+            st.caption(f'{len(mappable):,} of {len(filtered):,} counties in this view have map outlines. '
+                       'Outlines are unavailable for some workbook FIPS codes. The size and scatter charts retain those counties.')
     elif scope == 'state' and not filtered.empty:
         figure(filtered, 'State profiles by geography', 'Compare profiles before coordinating across states.',
                'map', color='profile', locations='state', locationmode='USA-states')
     centers = published(f'{scope}_centers').set_index('profile')
-    chart(px.imshow(centers, aspect='auto', color_continuous_scale='RdBu_r',
-                     color_continuous_midpoint=0, labels={'color': 'Standardized center'}),
-          'Profile feature centers', 'Read names as relative comparisons to the modeled communities.')
+    heat = px.imshow(centers, aspect='auto', color_continuous_scale=['#0072B2', '#E6E8EB', ACCENT],
+                     color_continuous_midpoint=0, labels={'color': 'Standardized center'})
+    heat.update_traces(xgap=2, ygap=2, hovertemplate='<b>%{y}</b> · %{x}<br>%{z:+.2f} SD from the average<extra></extra>')
+    chart(heat, 'Profile feature centers', 'Blue is below the modeled average and amber above it. '
+          'Read names as relative comparisons to the modeled communities.', key='profile_centers')
     data_table(profiles, 'cluster_profiles')
     st.caption('Model scores, profile centers and profile means describe the full training data.')
     st.caption('Clustering uses both years for counties and 2023 for the supplementary state model. County inclusion requires 24 complete snapshots and a positive December 2022 baseline.')
@@ -541,7 +933,7 @@ def zip_drilldown(year, view):
                  ('Beneficiaries', val(ranked.dependent.sum()), 'Sum of published ZIP counts in this county.'),
                  (f'Top {top} ZIP share', val(planner.zip_concentration(ranked, top), '%', 1),
                   'Share of the county total held by its largest ZIP codes.')])
-    figure(ranked.head(15), f'Largest ZIP codes in {choice}', 'ZIP counts show where to send teams inside a county.',
+    figure(ranked, f'Largest ZIP codes in {choice}', 'ZIP counts show where to send teams inside a county.',
            'bar', 'zip', 'dependent', lead=True)
     st.dataframe(ranked[['rank', 'zip', 'dependent', 'medicare', 'dependency_rate', 'cumulative_share_pct']].rename(columns={
         'rank': 'Rank', 'zip': 'ZIP', 'dependent': 'Beneficiaries', 'medicare': 'Medicare beneficiaries',
@@ -645,28 +1037,48 @@ def llm_config():
 
 
 def ask_data(year):
-    st.markdown(f'<p class="notice">{html.escape(planner.BANNER.format(year=year))}</p>', unsafe_allow_html=True)
     st.session_state.setdefault('chat', [])
     st.session_state.setdefault('breaker', llm.Breaker())
-    config = llm_config()
-    st.markdown('**Try a question**')
-    columns = st.columns(3)
-    for i, example in enumerate(assistant.EXAMPLES):
-        if columns[i % 3].button(example, key=f'example_{i}', width='stretch'):
-            st.session_state['pending'] = example
+    top, thread, foot = st.container(), st.container(), st.container()
+    with foot:
+        st.markdown(f'<p class="notice">{html.escape(planner.BANNER.format(year=year))}</p>', unsafe_allow_html=True)
+        config = llm_config()
+    if not st.session_state['chat']:
+        with top:
+            st.markdown(HERO, unsafe_allow_html=True)
+            columns = st.columns(3)
+            for i, example in enumerate(assistant.EXAMPLES):
+                if columns[i % 3].button(example, key=f'example_{i}', width='stretch'):
+                    st.session_state['pending'] = example
+        foot.caption('Answers are built from the saved Spark tables by fixed tools, so no number is generated by a model.')
     typed = st.chat_input('Ask about counties, outages, ZIP codes or how reliable the ranking is')
     question = st.session_state.pop('pending', None) or typed
     if question:
-        with st.spinner('Looking it up'):
+        with st.spinner('Reading the Spark tables'):
             result, note = llm.ask(question, chat_facts(), config, st.session_state['breaker'], default_year=year)
         st.session_state['chat'] = [*st.session_state['chat'],
                                     dict(role='user', text=question),
                                     dict(role='assistant', text=result.text, table=result.table, sources=result.sources,
                                          args=result.args, note=note, ok=result.ok)][-40:]
-    if not st.session_state['chat']:
-        st.caption('Answers are built from the saved Spark tables by fixed tools, so no number is generated by a model.')
+        st.rerun()
+    with thread:
+        chat_thread()
+        if st.session_state['chat']:
+            asked = {m['text'] for m in st.session_state['chat'] if m['role'] == 'user'}
+            fresh = [(i, e) for i, e in enumerate(assistant.EXAMPLES) if e not in asked][:3]
+            if fresh:
+                st.markdown('<p class="next-label">Try next</p>', unsafe_allow_html=True)
+                row = st.container(horizontal=True)
+                for i, example in fresh:
+                    row.button(example, key=f'next_{i}', on_click=st.session_state.__setitem__, args=('pending', example))
+    if st.session_state['chat'] and foot.button('Clear conversation', key='clear_chat'):
+        st.session_state['chat'] = []
+        st.rerun()
+
+
+def chat_thread():
     for message in st.session_state['chat']:
-        with st.chat_message(message['role']):
+        with st.chat_message(message['role'], avatar=':material/auto_awesome:' if message['role'] == 'assistant' else None):
             if message['role'] == 'user':
                 st.write(message['text'])
                 continue
@@ -689,9 +1101,6 @@ def ask_data(year):
                 st.caption(f"Ran {message['args']['tool']}({ran}) · Sources: {'; '.join(message['sources'])}")
             if message.get('note'):
                 st.caption(message['note'])
-    if st.session_state['chat'] and st.button('Clear conversation', key='clear_chat'):
-        st.session_state['chat'] = []
-        st.rerun()
 
 
 def action_planner(year, state):
@@ -722,8 +1131,9 @@ def action_planner(year, state):
         readout(f'The first {reach} counties by {mode.lower()} hold {share:.0f}% of published power-dependent beneficiaries in {place}. '
                 'Share and rate answer different questions, so check both before assigning teams.')
         view = ranked.head(reach)
-        figure(view.head(15), f'Top counties by {mode.lower()}', 'Scale and rate answer different planning questions.',
-               'bar', 'county_label', 'dependent' if mode == planner.VOLUME else 'dependency_rate', lead=True)
+        figure(view, f'Top counties by {mode.lower()}', 'Scale and rate answer different planning questions.',
+               'bar', 'county_label', 'dependent' if mode == planner.VOLUME else 'dependency_rate', lead=True,
+               selected=st.session_state.get('zip_county'), pick=('zip_county', list(view.county_label)))
         table = view[['rank', 'county_label', 'dependent', 'dependency_rate', 'cumulative_share_pct', 'profile', 'planning_prompt']].rename(columns={
             'rank': 'Rank', 'county_label': 'County', 'dependent': 'Beneficiaries', 'dependency_rate': 'Rate (%)',
             'cumulative_share_pct': 'Cumulative share (%)', 'profile': 'Community profile', 'planning_prompt': 'Planning prompt'})
@@ -801,11 +1211,12 @@ def main():
     if not (GOLD / 'county_model.json').exists():
         st.info('Run python pipeline.py from the project directory to build the data layers.')
         st.stop()
-    st.sidebar.markdown('<p class="brand">AccessRescue</p><p class="brand-sub">Disability-inclusive emergency preparedness</p>',
-                        unsafe_allow_html=True)
+    st.sidebar.markdown(BRAND, unsafe_allow_html=True)
     page = st.sidebar.radio('Page', PAGES, label_visibility='collapsed')
+    st.sidebar.markdown('<p class="side-label">Filters</p>', unsafe_allow_html=True)
     active = FILTERS[page]
     states = sorted(published('state_month').state.unique())
+    STATES[:] = states
 
     def pick(label, options, key, applies, **kwargs):
         on = key in active
@@ -818,12 +1229,32 @@ def main():
     income = pick('Household income · BRFSS', ['All', *INCOME], 'income', 'Applies to survey cards and charts.')
     month = pick('Reporting month · HHS', list(range(12, 0, -1)), 'month', 'Selects the emPOWER monthly snapshot.',
                  format_func=lambda x: calendar.month_name[x])
+    with st.sidebar.expander('Display and accessibility', icon=':material/visibility:'):
+        if st.toggle('Larger text', key='large_text', help='Raises the base text size by about 18 percent.'):
+            st.markdown(LARGE_TEXT, unsafe_allow_html=True)
+        contrast = st.toggle('High contrast', key='high_contrast', help='Black text, heavier borders and a plain background.')
+        motion = st.toggle('Animated scene', value=True, key='motion',
+                           help='Slow weather movement in the page illustration. Off also when your system asks for reduced motion.')
+        scenario = st.selectbox('Scene', visuals.SCENARIOS, key='backdrop',
+                                help='Illustration only. It sets the mood of the picture and does not change any data.')
+    if contrast:
+        st.markdown(HIGH_CONTRAST, unsafe_allow_html=True)
+    else:
+        st.markdown(backdrop_css(page, scenario, motion), unsafe_allow_html=True)
+    if page == 'Ask the data':
+        st.markdown(CHAT_CSS, unsafe_allow_html=True)
     st.title(page)
     stamp(page, year, state, age, income, month)
-    if page in SURVEY_PAGES:
-        s = survey_view(year, state, age, income)
-    if page in ('Overview', 'Electricity'):
-        p = power_view(year, state, month)
+    narrowed = [k for k in ('state', 'age', 'income') if k in active and st.session_state.get(k, 'All') != 'All']
+    if narrowed:
+        st.button('Clear filters', key='clear_filters', icon=':material/filter_alt_off:', type='tertiary',
+                  on_click=lambda: st.session_state.update({k: 'All' for k in narrowed}))
+    st.markdown(f'<p class="tagline">{html.escape(TAGLINES[page])}</p>', unsafe_allow_html=True)
+    with st.spinner('Reading the Spark tables'):
+        if page in SURVEY_PAGES:
+            s = survey_view(year, state, age, income)
+        if page in ('Overview', 'Electricity'):
+            p = power_view(year, state, month)
     if page == 'Overview':
         bundle = os.environ.get('ACCESSRESCUE_BUNDLE')
         if bundle and Path(bundle).is_file():

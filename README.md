@@ -30,6 +30,22 @@ python -m pytest -q
 
 On Windows, activate the virtual environment with `.venv\Scripts\activate`. Set `JAVA_HOME` to your Java install if Java is absent from the shell. Spark on native Windows also needs the Hadoop `winutils.exe` and `hadoop.dll` files (point `HADOOP_HOME` at them), or run everything under WSL or Docker. The first rebuild downloads about 119 MB and expands the CDC ASCII files to about 1.8 GB. Set `ACCESSRESCUE_SPARK_MASTER`, `ACCESSRESCUE_SPARK_MEMORY` and `ACCESSRESCUE_SHUFFLE` to tune local processing. Defaults are `local[2]`, `2g` and `8`.
 
+## Interactive web platform
+
+The Streamlit dashboard stays as the classic research dashboard. The `web/` folder adds an interactive, disability-inclusive preparedness platform (React and Vite) that reads the same Gold layer. It needs Node.js 20 or later. Spark and Java are not needed to run it.
+
+```bash
+python webdata.py                    # export the Gold layer to web/public/data (pandas only)
+cd web && npm install && npm run build && cd ..
+python server.py                     # http://127.0.0.1:8765, serves the site and the data API
+```
+
+On Windows, `run-web.cmd` runs these steps in order. For development, run `python server.py` and `npm run dev` in `web/` together; Vite proxies `/api` to the Python server. The fourteen pages, the charts and the simulation also work from any static host (for example `npm run preview`). Ask the data, ZIP drill-down and state briefings need `server.py`. Set `ACCESSRESCUE_LLM_KEY` only if a language model should choose the data tool for Ask the data; answers always come from the fixed tools.
+
+Highlights: a Decision Lab that turns the findings into planning decisions (coverage, blind spots, time to harm, resident stories, cost of exclusion and a cross-dataset disagreement finder, with CSV and PNG exports), a shareable scenario link for the simulation, a county card, and a large-type shelter kiosk that keeps working offline from saved data (a service worker caches the app shell and the saved exports; Ask the data is never cached and always needs the server).
+
+Tests: `python -m pytest tests/test_web.py` checks the export and the API, and `npm test` in `web/` checks that the browser calculations match the Python ones. Results and known limitations are in [docs/web_testing.md](docs/web_testing.md); the design is in [docs/web_platform_plan.md](docs/web_platform_plan.md).
+
 ## Source data and approval
 
 - [CDC BRFSS 2022 release](https://www.cdc.gov/brfss/annual_data/annual_2022.html), [ASCII](https://www.cdc.gov/brfss/annual_data/2022/files/LLCP2022ASC.zip), [layout](https://www.cdc.gov/brfss/annual_data/2022/llcp_varlayout_22_onecolumn.html), [codebook](https://www.cdc.gov/brfss/annual_data/2022/zip/codebook22_llcp-v2-508.zip)
@@ -50,7 +66,8 @@ The [dataset proposal](docs/dataset_proposal.md) records verified dimensions and
 | `pipeline.py` | Spark data layers, validation, IQR summaries and weighted aggregates |
 | `questions.py` | Spark DataFrame, SQL and Window analyses |
 | `clustering.py` | Spark MLlib county and supplementary state profiles |
-| `dashboard.py` | Nine Streamlit views (including the action planner), per-page filters, charts and downloadable tables |
+| `dashboard.py` | Ten Streamlit views (including the action planner), per-page filters, charts and downloadable tables |
+| `visuals.py` | Original vector illustrations (page backdrops and need portraits) drawn as SVG text, so the app ships no image files |
 | `extras.py` | Spark backtest (2022 list vs 2023) and 1,000-scenario outage simulation, built from the Gold layer (`python extras.py`) |
 | `assistant.py` / `llm.py` | The "Ask the data" page: fixed question tools with a keyword router, and an optional free language model that only chooses the tool |
 | `whatsapp_bot.py` | Twilio WhatsApp sandbox bot that reuses the question tools (setup in `docs/whatsapp.md`) |

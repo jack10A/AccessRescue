@@ -9,3 +9,8 @@ Big_Data_Project_Brief.pdf
 data/*
 !data/gold/
 *.crc
+web/node_modules/
+web/dist/
+web/e2e-output/
+web/shot-*.png
+.vscode/

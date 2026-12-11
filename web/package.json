@@ -1,0 +1,28 @@
+{
+  "name": "accessrescue-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AccessRescue interactive preparedness platform: living city simulation on top of the BRFSS and HHS emPOWER research data.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"test/*.test.js\"",
+    "e2e": "node scripts/e2e/run-all.mjs"
+  },
+  "dependencies": {
+    "d3-geo": "3.1.1",
+    "lucide-react": "0.468.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "topojson-client": "3.1.0",
+    "us-atlas": "3.0.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "playwright": "1.66.0",
+    "vite": "6.0.7"
+  }
+}

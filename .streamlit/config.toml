@@ -2,7 +2,7 @@
 base = "light"
 primaryColor = "#B45309"
 backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F3F3F0"
+secondaryBackgroundColor = "#F4F5F6"
 textColor = "#1B1F23"
 font = "sans serif"
 [client]

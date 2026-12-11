@@ -1,0 +1,4400 @@
+{
+ "survey": [
+  {
+   "args": [
+    2022,
+    "All",
+    "All",
+    "All"
+   ],
+   "out": {
+    "respondents": 445132,
+    "any_disability_pct": 30.0298,
+    "multiple_pct": 12.9853,
+    "hearing_pct": 7.0996,
+    "vision_pct": 5.8111,
+    "cognitive_pct": 13.4562,
+    "mobility_pct": 13.8112,
+    "self_care_pct": 3.8643,
+    "independent_living_pct": 7.9762,
+    "cost_barrier_pct": 11.1117
+   }
+  },
+  {
+   "args": [
+    2022,
+    "All",
+    "All",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 56015,
+    "any_disability_pct": 53.5282,
+    "multiple_pct": 30.9071,
+    "hearing_pct": 10.8795,
+    "vision_pct": 14.1667,
+    "cognitive_pct": 26.7021,
+    "mobility_pct": 30.7065,
+    "self_care_pct": 10.4115,
+    "independent_living_pct": 19.2286,
+    "cost_barrier_pct": 21.9256
+   }
+  },
+  {
+   "args": [
+    2022,
+    "All",
+    "All",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 96361,
+    "any_disability_pct": 14.5357,
+    "multiple_pct": 3.6355,
+    "hearing_pct": 4.1883,
+    "vision_pct": 1.9496,
+    "cognitive_pct": 5.8842,
+    "mobility_pct": 4.5886,
+    "self_care_pct": 1.1161,
+    "independent_living_pct": 2.265,
+    "cost_barrier_pct": 3.8541
+   }
+  },
+  {
+   "args": [
+    2022,
+    "All",
+    "18\u201334",
+    "All"
+   ],
+   "out": {
+    "respondents": 74738,
+    "any_disability_pct": 25.0547,
+    "multiple_pct": 8.3659,
+    "hearing_pct": 2.751,
+    "vision_pct": 4.0579,
+    "cognitive_pct": 18.4198,
+    "mobility_pct": 3.4537,
+    "self_care_pct": 1.4652,
+    "independent_living_pct": 6.914,
+    "cost_barrier_pct": 15.9056
+   }
+  },
+  {
+   "args": [
+    2022,
+    "All",
+    "18\u201334",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 8925,
+    "any_disability_pct": 36.1257,
+    "multiple_pct": 14.5629,
+    "hearing_pct": 3.8165,
+    "vision_pct": 7.0398,
+    "cognitive_pct": 26.638,
+    "mobility_pct": 7.5135,
+    "self_care_pct": 2.8592,
+    "independent_living_pct": 11.8152,
+    "cost_barrier_pct": 25.9123
+   }
+  },
+  {
+   "args": [
+    2022,
+    "All",
+    "18\u201334",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 13414,
+    "any_disability_pct": 15.6408,
+    "multiple_pct": 3.8515,
+    "hearing_pct": 2.2555,
+    "vision_pct": 2.1195,
+    "cognitive_pct": 11.2478,
+    "mobility_pct": 1.6089,
+    "self_care_pct": 1.0485,
+    "independent_living_pct": 3.2674,
+    "cost_barrier_pct": 6.6551
+   }
+  },
+  {
+   "args": [
+    2022,
+    "All",
+    "65+",
+    "All"
+   ],
+   "out": {
+    "respondents": 159340,
+    "any_disability_pct": 44.0445,
+    "multiple_pct": 20.733,
+    "hearing_pct": 16.4969,
+    "vision_pct": 8.2178,
+    "cognitive_pct": 10.4676,
+    "mobility_pct": 27.6111,
+    "self_care_pct": 5.8801,
+    "independent_living_pct": 10.7578,
+    "cost_barrier_pct": 3.6529
+   }
+  },
+  {
+   "args": [
+    2022,
+    "All",
+    "65+",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 22072,
+    "any_disability_pct": 62.8691,
+    "multiple_pct": 37.5262,
+    "hearing_pct": 19.7995,
+    "vision_pct": 16.8021,
+    "cognitive_pct": 19.6836,
+    "mobility_pct": 44.5207,
+    "self_care_pct": 11.8306,
+    "independent_living_pct": 20.4733,
+    "cost_barrier_pct": 8.705
+   }
+  },
+  {
+   "args": [
+    2022,
+    "All",
+    "65+",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 20368,
+    "any_disability_pct": 26.5706,
+    "multiple_pct": 6.9242,
+    "hearing_pct": 12.6758,
+    "vision_pct": 2.9087,
+    "cognitive_pct": 3.5774,
+    "mobility_pct": 12.4089,
+    "self_care_pct": 1.9157,
+    "independent_living_pct": 2.9802,
+    "cost_barrier_pct": 0.8745
+   }
+  },
+  {
+   "args": [
+    2022,
+    "CA",
+    "All",
+    "All"
+   ],
+   "out": {
+    "respondents": 10952,
+    "any_disability_pct": 27.5298,
+    "multiple_pct": 11.5128,
+    "hearing_pct": 6.305,
+    "vision_pct": 5.3027,
+    "cognitive_pct": 12.206,
+    "mobility_pct": 12.0752,
+    "self_care_pct": 3.4632,
+    "independent_living_pct": 7.2329,
+    "cost_barrier_pct": 10.1361
+   }
+  },
+  {
+   "args": [
+    2022,
+    "CA",
+    "All",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 1321,
+    "any_disability_pct": 45.4679,
+    "multiple_pct": 24.5886,
+    "hearing_pct": 9.7548,
+    "vision_pct": 12.5879,
+    "cognitive_pct": 24.2188,
+    "mobility_pct": 22.1703,
+    "self_care_pct": 7.7414,
+    "independent_living_pct": 16.5175,
+    "cost_barrier_pct": 18.2913
+   }
+  },
+  {
+   "args": [
+    2022,
+    "CA",
+    "All",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 3020,
+    "any_disability_pct": 16.0483,
+    "multiple_pct": 3.2641,
+    "hearing_pct": 4.4304,
+    "vision_pct": 2.0901,
+    "cognitive_pct": 5.6678,
+    "mobility_pct": 5.3406,
+    "self_care_pct": 1.001,
+    "independent_living_pct": 2.1684,
+    "cost_barrier_pct": 3.9375
+   }
+  },
+  {
+   "args": [
+    2022,
+    "CA",
+    "18\u201334",
+    "All"
+   ],
+   "out": {
+    "respondents": 2765,
+    "any_disability_pct": 22.8151,
+    "multiple_pct": 7.2232,
+    "hearing_pct": 2.9955,
+    "vision_pct": 3.7289,
+    "cognitive_pct": 16.8205,
+    "mobility_pct": 3.0289,
+    "self_care_pct": 1.4922,
+    "independent_living_pct": 5.495,
+    "cost_barrier_pct": 13.9459
+   }
+  },
+  {
+   "args": [
+    2022,
+    "CA",
+    "18\u201334",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 313,
+    "any_disability_pct": 31.6618,
+    "multiple_pct": 11.7216,
+    "hearing_pct": 5.3138,
+    "vision_pct": 8.6453,
+    "cognitive_pct": 22.6172,
+    "mobility_pct": 7.0179,
+    "self_care_pct": 2.2393,
+    "independent_living_pct": 10.3728,
+    "cost_barrier_pct": 17.6324
+   }
+  },
+  {
+   "args": [
+    2022,
+    "CA",
+    "18\u201334",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 631,
+    "any_disability_pct": 16.5575,
+    "multiple_pct": 2.2906,
+    "hearing_pct": 1.9837,
+    "vision_pct": 2.3408,
+    "cognitive_pct": 10.4952,
+    "mobility_pct": 1.8686,
+    "self_care_pct": 0.6247,
+    "independent_living_pct": 2.4498,
+    "cost_barrier_pct": 6.8299
+   }
+  },
+  {
+   "args": [
+    2022,
+    "CA",
+    "65+",
+    "All"
+   ],
+   "out": {
+    "respondents": 2932,
+    "any_disability_pct": 41.7091,
+    "multiple_pct": 19.5395,
+    "hearing_pct": 15.3551,
+    "vision_pct": 7.346,
+    "cognitive_pct": 10.1228,
+    "mobility_pct": 26.4332,
+    "self_care_pct": 5.497,
+    "independent_living_pct": 10.7679,
+    "cost_barrier_pct": 3.5941
+   }
+  },
+  {
+   "args": [
+    2022,
+    "CA",
+    "65+",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 334,
+    "any_disability_pct": 55.3378,
+    "multiple_pct": 32.0312,
+    "hearing_pct": 20.4514,
+    "vision_pct": 12.9833,
+    "cognitive_pct": 19.2251,
+    "mobility_pct": 37.2021,
+    "self_care_pct": 11.2591,
+    "independent_living_pct": 18.2996,
+    "cost_barrier_pct": 5.674
+   }
+  },
+  {
+   "args": [
+    2022,
+    "CA",
+    "65+",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 609,
+    "any_disability_pct": 27.1065,
+    "multiple_pct": 6.7593,
+    "hearing_pct": 12.2847,
+    "vision_pct": 2.361,
+    "cognitive_pct": 3.7105,
+    "mobility_pct": 14.3996,
+    "self_care_pct": 1.4354,
+    "independent_living_pct": 2.8415,
+    "cost_barrier_pct": 1.1201
+   }
+  },
+  {
+   "args": [
+    2022,
+    "TX",
+    "All",
+    "All"
+   ],
+   "out": {
+    "respondents": 14245,
+    "any_disability_pct": 29.555,
+    "multiple_pct": 12.8414,
+    "hearing_pct": 6.2889,
+    "vision_pct": 6.6236,
+    "cognitive_pct": 13.5292,
+    "mobility_pct": 13.6204,
+    "self_care_pct": 4.0346,
+    "independent_living_pct": 7.5167,
+    "cost_barrier_pct": 16.8484
+   }
+  },
+  {
+   "args": [
+    2022,
+    "TX",
+    "All",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 2119,
+    "any_disability_pct": 55.1362,
+    "multiple_pct": 33.1153,
+    "hearing_pct": 10.4988,
+    "vision_pct": 17.4508,
+    "cognitive_pct": 26.6896,
+    "mobility_pct": 33.417,
+    "self_care_pct": 13.0313,
+    "independent_living_pct": 17.2645,
+    "cost_barrier_pct": 34.4109
+   }
+  },
+  {
+   "args": [
+    2022,
+    "TX",
+    "All",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 3120,
+    "any_disability_pct": 13.7954,
+    "multiple_pct": 2.8508,
+    "hearing_pct": 4.0794,
+    "vision_pct": 2.0662,
+    "cognitive_pct": 5.2946,
+    "mobility_pct": 3.7872,
+    "self_care_pct": 0.6379,
+    "independent_living_pct": 1.9243,
+    "cost_barrier_pct": 4.472
+   }
+  },
+  {
+   "args": [
+    2022,
+    "TX",
+    "18\u201334",
+    "All"
+   ],
+   "out": {
+    "respondents": 2769,
+    "any_disability_pct": 24.3021,
+    "multiple_pct": 8.8343,
+    "hearing_pct": 2.5656,
+    "vision_pct": 4.3266,
+    "cognitive_pct": 18.3869,
+    "mobility_pct": 3.3055,
+    "self_care_pct": 0.8625,
+    "independent_living_pct": 6.7303,
+    "cost_barrier_pct": 22.0077
+   }
+  },
+  {
+   "args": [
+    2022,
+    "TX",
+    "18\u201334",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 349,
+    "any_disability_pct": 33.7293,
+    "multiple_pct": 12.676,
+    "hearing_pct": 2.4935,
+    "vision_pct": 6.988,
+    "cognitive_pct": 25.572,
+    "mobility_pct": 8.3618,
+    "self_care_pct": 2.036,
+    "independent_living_pct": 7.1434,
+    "cost_barrier_pct": 38.4
+   }
+  },
+  {
+   "args": [
+    2022,
+    "TX",
+    "18\u201334",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 497,
+    "any_disability_pct": 13.3201,
+    "multiple_pct": 3.3207,
+    "hearing_pct": 2.4139,
+    "vision_pct": 1.5858,
+    "cognitive_pct": 9.0301,
+    "mobility_pct": 1.4734,
+    "self_care_pct": 0.1818,
+    "independent_living_pct": 2.9424,
+    "cost_barrier_pct": 8.4109
+   }
+  },
+  {
+   "args": [
+    2022,
+    "TX",
+    "65+",
+    "All"
+   ],
+   "out": {
+    "respondents": 4569,
+    "any_disability_pct": 48.1787,
+    "multiple_pct": 23.3181,
+    "hearing_pct": 15.6626,
+    "vision_pct": 10.3534,
+    "cognitive_pct": 9.889,
+    "mobility_pct": 33.0609,
+    "self_care_pct": 7.7224,
+    "independent_living_pct": 11.4345,
+    "cost_barrier_pct": 4.6753
+   }
+  },
+  {
+   "args": [
+    2022,
+    "TX",
+    "65+",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 767,
+    "any_disability_pct": 70.8333,
+    "multiple_pct": 47.2029,
+    "hearing_pct": 19.2196,
+    "vision_pct": 23.7482,
+    "cognitive_pct": 18.2619,
+    "mobility_pct": 54.3341,
+    "self_care_pct": 17.8512,
+    "independent_living_pct": 23.3122,
+    "cost_barrier_pct": 10.7871
+   }
+  },
+  {
+   "args": [
+    2022,
+    "TX",
+    "65+",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 549,
+    "any_disability_pct": 28.9537,
+    "multiple_pct": 3.9563,
+    "hearing_pct": 10.6776,
+    "vision_pct": 5.0171,
+    "cognitive_pct": 2.7768,
+    "mobility_pct": 13.3858,
+    "self_care_pct": 0.3822,
+    "independent_living_pct": 1.3201,
+    "cost_barrier_pct": 1.3624
+   }
+  },
+  {
+   "args": [
+    2022,
+    "AK",
+    "All",
+    "All"
+   ],
+   "out": {
+    "respondents": 5865,
+    "any_disability_pct": 29.7362,
+    "multiple_pct": 11.9272,
+    "hearing_pct": 8.7966,
+    "vision_pct": 4.8497,
+    "cognitive_pct": 13.3937,
+    "mobility_pct": 10.4866,
+    "self_care_pct": 3.1612,
+    "independent_living_pct": 7.0858,
+    "cost_barrier_pct": 10.3055
+   }
+  },
+  {
+   "args": [
+    2022,
+    "AK",
+    "All",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 599,
+    "any_disability_pct": 56.7888,
+    "multiple_pct": 33.8068,
+    "hearing_pct": 14.1521,
+    "vision_pct": 12.5174,
+    "cognitive_pct": 30.9025,
+    "mobility_pct": 27.3542,
+    "self_care_pct": 9.8353,
+    "independent_living_pct": 22.0286,
+    "cost_barrier_pct": 23.5006
+   }
+  },
+  {
+   "args": [
+    2022,
+    "AK",
+    "All",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 1469,
+    "any_disability_pct": 17.2901,
+    "multiple_pct": 4.3378,
+    "hearing_pct": 6.8514,
+    "vision_pct": 2.1455,
+    "cognitive_pct": 5.7464,
+    "mobility_pct": 5.1486,
+    "self_care_pct": 1.2004,
+    "independent_living_pct": 2.3059,
+    "cost_barrier_pct": 3.3059
+   }
+  },
+  {
+   "args": [
+    2022,
+    "AK",
+    "18\u201334",
+    "All"
+   ],
+   "out": {
+    "respondents": 1050,
+    "any_disability_pct": 27.5777,
+    "multiple_pct": 7.9661,
+    "hearing_pct": 3.1117,
+    "vision_pct": 3.4954,
+    "cognitive_pct": 20.191,
+    "mobility_pct": 2.6134,
+    "self_care_pct": 0.8361,
+    "independent_living_pct": 6.9458,
+    "cost_barrier_pct": 12.9219
+   }
+  },
+  {
+   "args": [
+    2022,
+    "AK",
+    "18\u201334",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 80,
+    "any_disability_pct": 45.5114,
+    "multiple_pct": 14.0313,
+    "hearing_pct": 4.4167,
+    "vision_pct": 3.6024,
+    "cognitive_pct": 33.458,
+    "mobility_pct": 1.5904,
+    "self_care_pct": 0.9774,
+    "independent_living_pct": 18.8925,
+    "cost_barrier_pct": 17.7703
+   }
+  },
+  {
+   "args": [
+    2022,
+    "AK",
+    "18\u201334",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 176,
+    "any_disability_pct": 18.8981,
+    "multiple_pct": 4.9005,
+    "hearing_pct": 6.3867,
+    "vision_pct": 2.3715,
+    "cognitive_pct": 10.3448,
+    "mobility_pct": 1.8667,
+    "self_care_pct": 0.0,
+    "independent_living_pct": 2.9685,
+    "cost_barrier_pct": 4.2896
+   }
+  },
+  {
+   "args": [
+    2022,
+    "AK",
+    "65+",
+    "All"
+   ],
+   "out": {
+    "respondents": 1919,
+    "any_disability_pct": 45.7632,
+    "multiple_pct": 21.8159,
+    "hearing_pct": 23.0413,
+    "vision_pct": 7.8427,
+    "cognitive_pct": 10.4137,
+    "mobility_pct": 24.3444,
+    "self_care_pct": 5.4806,
+    "independent_living_pct": 9.0552,
+    "cost_barrier_pct": 4.8604
+   }
+  },
+  {
+   "args": [
+    2022,
+    "AK",
+    "65+",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 210,
+    "any_disability_pct": 66.1765,
+    "multiple_pct": 44.7855,
+    "hearing_pct": 29.97,
+    "vision_pct": 19.6114,
+    "cognitive_pct": 23.5343,
+    "mobility_pct": 41.8285,
+    "self_care_pct": 12.6855,
+    "independent_living_pct": 17.3479,
+    "cost_barrier_pct": 16.1117
+   }
+  },
+  {
+   "args": [
+    2022,
+    "AK",
+    "65+",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 328,
+    "any_disability_pct": 29.3234,
+    "multiple_pct": 6.7326,
+    "hearing_pct": 15.8213,
+    "vision_pct": 2.3492,
+    "cognitive_pct": 3.6756,
+    "mobility_pct": 11.9528,
+    "self_care_pct": 2.6061,
+    "independent_living_pct": 3.7692,
+    "cost_barrier_pct": 0.2759
+   }
+  },
+  {
+   "args": [
+    2022,
+    "PR",
+    "All",
+    "All"
+   ],
+   "out": {
+    "respondents": 5509,
+    "any_disability_pct": 44.5729,
+    "multiple_pct": 23.0591,
+    "hearing_pct": 8.7368,
+    "vision_pct": 17.9056,
+    "cognitive_pct": 18.8581,
+    "mobility_pct": 23.5649,
+    "self_care_pct": 6.6792,
+    "independent_living_pct": 12.9949,
+    "cost_barrier_pct": 9.5211
+   }
+  },
+  {
+   "args": [
+    2022,
+    "PR",
+    "All",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 2709,
+    "any_disability_pct": 52.2061,
+    "multiple_pct": 29.5072,
+    "hearing_pct": 10.5162,
+    "vision_pct": 22.5606,
+    "cognitive_pct": 21.5137,
+    "mobility_pct": 29.5466,
+    "self_care_pct": 8.8915,
+    "independent_living_pct": 16.8515,
+    "cost_barrier_pct": 12.1334
+   }
+  },
+  {
+   "args": [
+    2022,
+    "PR",
+    "All",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 169,
+    "any_disability_pct": 21.9939,
+    "multiple_pct": 5.8157,
+    "hearing_pct": 3.8222,
+    "vision_pct": 6.7374,
+    "cognitive_pct": 11.4876,
+    "mobility_pct": 5.8919,
+    "self_care_pct": 1.8748,
+    "independent_living_pct": 0.2826,
+    "cost_barrier_pct": 4.0874
+   }
+  },
+  {
+   "args": [
+    2022,
+    "PR",
+    "18\u201334",
+    "All"
+   ],
+   "out": {
+    "respondents": 1060,
+    "any_disability_pct": 27.8548,
+    "multiple_pct": 6.2473,
+    "hearing_pct": 1.9594,
+    "vision_pct": 10.4149,
+    "cognitive_pct": 16.8814,
+    "mobility_pct": 3.14,
+    "self_care_pct": 1.0949,
+    "independent_living_pct": 2.1184,
+    "cost_barrier_pct": 9.4002
+   }
+  },
+  {
+   "args": [
+    2022,
+    "PR",
+    "18\u201334",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 455,
+    "any_disability_pct": 32.2337,
+    "multiple_pct": 7.9069,
+    "hearing_pct": 2.0038,
+    "vision_pct": 12.1126,
+    "cognitive_pct": 21.0892,
+    "mobility_pct": 2.6949,
+    "self_care_pct": 1.1292,
+    "independent_living_pct": 2.6608,
+    "cost_barrier_pct": 11.3168
+   }
+  },
+  {
+   "args": [
+    2022,
+    "PR",
+    "18\u201334",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 24,
+    "any_disability_pct": 19.6691,
+    "multiple_pct": 5.4014,
+    "hearing_pct": 5.4014,
+    "vision_pct": 1.2733,
+    "cognitive_pct": 18.3957,
+    "mobility_pct": 0.0,
+    "self_care_pct": 0.0,
+    "independent_living_pct": 0.0,
+    "cost_barrier_pct": 5.5404
+   }
+  },
+  {
+   "args": [
+    2022,
+    "PR",
+    "65+",
+    "All"
+   ],
+   "out": {
+    "respondents": 1603,
+    "any_disability_pct": 66.8479,
+    "multiple_pct": 42.6453,
+    "hearing_pct": 18.7315,
+    "vision_pct": 25.901,
+    "cognitive_pct": 19.9373,
+    "mobility_pct": 47.6247,
+    "self_care_pct": 9.9955,
+    "independent_living_pct": 28.3799,
+    "cost_barrier_pct": 4.3008
+   }
+  },
+  {
+   "args": [
+    2022,
+    "PR",
+    "65+",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 913,
+    "any_disability_pct": 68.966,
+    "multiple_pct": 44.5497,
+    "hearing_pct": 19.986,
+    "vision_pct": 28.6512,
+    "cognitive_pct": 19.5011,
+    "mobility_pct": 48.6856,
+    "self_care_pct": 11.128,
+    "independent_living_pct": 29.6316,
+    "cost_barrier_pct": 5.5577
+   }
+  },
+  {
+   "args": [
+    2022,
+    "PR",
+    "65+",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 19,
+    "any_disability_pct": 43.5906,
+    "multiple_pct": 4.1816,
+    "hearing_pct": 2.4316,
+    "vision_pct": 0.0,
+    "cognitive_pct": 22.3409,
+    "mobility_pct": 21.7406,
+    "self_care_pct": 0.0,
+    "independent_living_pct": 4.1816,
+    "cost_barrier_pct": 0.0
+   }
+  },
+  {
+   "args": [
+    2022,
+    "GU",
+    "All",
+    "All"
+   ],
+   "out": {
+    "respondents": 2266,
+    "any_disability_pct": 31.2645,
+    "multiple_pct": 13.0876,
+    "hearing_pct": 9.3094,
+    "vision_pct": 9.4218,
+    "cognitive_pct": 13.0256,
+    "mobility_pct": 14.1629,
+    "self_care_pct": 4.1232,
+    "independent_living_pct": 7.6713,
+    "cost_barrier_pct": 15.36
+   }
+  },
+  {
+   "args": [
+    2022,
+    "GU",
+    "All",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 424,
+    "any_disability_pct": 42.6267,
+    "multiple_pct": 21.3329,
+    "hearing_pct": 15.8825,
+    "vision_pct": 11.7493,
+    "cognitive_pct": 20.6314,
+    "mobility_pct": 20.8324,
+    "self_care_pct": 6.5616,
+    "independent_living_pct": 12.9874,
+    "cost_barrier_pct": 30.2502
+   }
+  },
+  {
+   "args": [
+    2022,
+    "GU",
+    "All",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 365,
+    "any_disability_pct": 19.8379,
+    "multiple_pct": 7.4394,
+    "hearing_pct": 5.3711,
+    "vision_pct": 6.5329,
+    "cognitive_pct": 9.0196,
+    "mobility_pct": 5.2052,
+    "self_care_pct": 0.3802,
+    "independent_living_pct": 1.1794,
+    "cost_barrier_pct": 7.7937
+   }
+  },
+  {
+   "args": [
+    2022,
+    "GU",
+    "18\u201334",
+    "All"
+   ],
+   "out": {
+    "respondents": 515,
+    "any_disability_pct": 22.8028,
+    "multiple_pct": 5.0891,
+    "hearing_pct": 4.8218,
+    "vision_pct": 3.7614,
+    "cognitive_pct": 16.9939,
+    "mobility_pct": 1.5293,
+    "self_care_pct": 0.087,
+    "independent_living_pct": 1.4925,
+    "cost_barrier_pct": 15.5413
+   }
+  },
+  {
+   "args": [
+    2022,
+    "GU",
+    "18\u201334",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 94,
+    "any_disability_pct": 30.0996,
+    "multiple_pct": 14.6168,
+    "hearing_pct": 9.2561,
+    "vision_pct": 2.2937,
+    "cognitive_pct": 28.6622,
+    "mobility_pct": 4.364,
+    "self_care_pct": 0.4112,
+    "independent_living_pct": 0.7576,
+    "cost_barrier_pct": 39.7752
+   }
+  },
+  {
+   "args": [
+    2022,
+    "GU",
+    "18\u201334",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 42,
+    "any_disability_pct": 22.5546,
+    "multiple_pct": 3.1172,
+    "hearing_pct": 9.3584,
+    "vision_pct": 4.8281,
+    "cognitive_pct": 9.6033,
+    "mobility_pct": 0.0,
+    "self_care_pct": 0.0,
+    "independent_living_pct": 0.0,
+    "cost_barrier_pct": 12.4951
+   }
+  },
+  {
+   "args": [
+    2022,
+    "GU",
+    "65+",
+    "All"
+   ],
+   "out": {
+    "respondents": 597,
+    "any_disability_pct": 55.3138,
+    "multiple_pct": 30.9949,
+    "hearing_pct": 19.5535,
+    "vision_pct": 24.8387,
+    "cognitive_pct": 10.157,
+    "mobility_pct": 37.9853,
+    "self_care_pct": 12.8259,
+    "independent_living_pct": 21.6325,
+    "cost_barrier_pct": 11.1724
+   }
+  },
+  {
+   "args": [
+    2022,
+    "GU",
+    "65+",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 117,
+    "any_disability_pct": 52.7447,
+    "multiple_pct": 28.7039,
+    "hearing_pct": 13.8711,
+    "vision_pct": 23.8441,
+    "cognitive_pct": 13.9013,
+    "mobility_pct": 34.6664,
+    "self_care_pct": 7.4712,
+    "independent_living_pct": 19.3078,
+    "cost_barrier_pct": 12.1703
+   }
+  },
+  {
+   "args": [
+    2022,
+    "GU",
+    "65+",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 89,
+    "any_disability_pct": 21.6548,
+    "multiple_pct": 7.7884,
+    "hearing_pct": 9.3469,
+    "vision_pct": 4.3337,
+    "cognitive_pct": 4.8322,
+    "mobility_pct": 12.5484,
+    "self_care_pct": 0.0,
+    "independent_living_pct": 1.4637,
+    "cost_barrier_pct": 0.7894
+   }
+  },
+  {
+   "args": [
+    2022,
+    "WV",
+    "All",
+    "All"
+   ],
+   "out": {
+    "respondents": 4981,
+    "any_disability_pct": 39.767,
+    "multiple_pct": 19.6861,
+    "hearing_pct": 9.8469,
+    "vision_pct": 7.1014,
+    "cognitive_pct": 18.8263,
+    "mobility_pct": 20.8909,
+    "self_care_pct": 6.6036,
+    "independent_living_pct": 11.9065,
+    "cost_barrier_pct": 10.3104
+   }
+  },
+  {
+   "args": [
+    2022,
+    "WV",
+    "All",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 903,
+    "any_disability_pct": 62.5029,
+    "multiple_pct": 41.6182,
+    "hearing_pct": 13.329,
+    "vision_pct": 14.6094,
+    "cognitive_pct": 34.6312,
+    "mobility_pct": 39.4967,
+    "self_care_pct": 16.3132,
+    "independent_living_pct": 26.0346,
+    "cost_barrier_pct": 16.5225
+   }
+  },
+  {
+   "args": [
+    2022,
+    "WV",
+    "All",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 804,
+    "any_disability_pct": 16.371,
+    "multiple_pct": 4.1732,
+    "hearing_pct": 4.6585,
+    "vision_pct": 3.3012,
+    "cognitive_pct": 6.5274,
+    "mobility_pct": 4.2267,
+    "self_care_pct": 1.1486,
+    "independent_living_pct": 1.9947,
+    "cost_barrier_pct": 4.0231
+   }
+  },
+  {
+   "args": [
+    2022,
+    "WV",
+    "18\u201334",
+    "All"
+   ],
+   "out": {
+    "respondents": 636,
+    "any_disability_pct": 27.721,
+    "multiple_pct": 9.824,
+    "hearing_pct": 2.2401,
+    "vision_pct": 2.8561,
+    "cognitive_pct": 21.3939,
+    "mobility_pct": 4.0626,
+    "self_care_pct": 1.4173,
+    "independent_living_pct": 7.7935,
+    "cost_barrier_pct": 12.7661
+   }
+  },
+  {
+   "args": [
+    2022,
+    "WV",
+    "18\u201334",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 98,
+    "any_disability_pct": 37.4564,
+    "multiple_pct": 17.318,
+    "hearing_pct": 1.2228,
+    "vision_pct": 3.2809,
+    "cognitive_pct": 32.9931,
+    "mobility_pct": 7.3637,
+    "self_care_pct": 1.9078,
+    "independent_living_pct": 15.818,
+    "cost_barrier_pct": 17.0112
+   }
+  },
+  {
+   "args": [
+    2022,
+    "WV",
+    "18\u201334",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 102,
+    "any_disability_pct": 15.8501,
+    "multiple_pct": 2.5287,
+    "hearing_pct": 2.4434,
+    "vision_pct": 4.7382,
+    "cognitive_pct": 8.1047,
+    "mobility_pct": 0.9358,
+    "self_care_pct": 0.0,
+    "independent_living_pct": 2.1524,
+    "cost_barrier_pct": 6.2874
+   }
+  },
+  {
+   "args": [
+    2022,
+    "WV",
+    "65+",
+    "All"
+   ],
+   "out": {
+    "respondents": 1973,
+    "any_disability_pct": 55.8736,
+    "multiple_pct": 29.0984,
+    "hearing_pct": 20.4398,
+    "vision_pct": 9.9519,
+    "cognitive_pct": 16.3297,
+    "mobility_pct": 36.5865,
+    "self_care_pct": 9.4645,
+    "independent_living_pct": 15.8851,
+    "cost_barrier_pct": 4.8549
+   }
+  },
+  {
+   "args": [
+    2022,
+    "WV",
+    "65+",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 388,
+    "any_disability_pct": 72.8808,
+    "multiple_pct": 49.1301,
+    "hearing_pct": 25.6354,
+    "vision_pct": 17.4545,
+    "cognitive_pct": 26.7521,
+    "mobility_pct": 54.3528,
+    "self_care_pct": 17.9399,
+    "independent_living_pct": 25.3189,
+    "cost_barrier_pct": 12.7957
+   }
+  },
+  {
+   "args": [
+    2022,
+    "WV",
+    "65+",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 155,
+    "any_disability_pct": 31.312,
+    "multiple_pct": 9.3073,
+    "hearing_pct": 15.2158,
+    "vision_pct": 2.5462,
+    "cognitive_pct": 2.2595,
+    "mobility_pct": 14.9902,
+    "self_care_pct": 4.4924,
+    "independent_living_pct": 2.7472,
+    "cost_barrier_pct": 0.0
+   }
+  },
+  {
+   "args": [
+    2023,
+    "All",
+    "All",
+    "All"
+   ],
+   "out": {
+    "respondents": 433323,
+    "any_disability_pct": 30.1301,
+    "multiple_pct": 12.7462,
+    "hearing_pct": 6.7488,
+    "vision_pct": 5.6909,
+    "cognitive_pct": 13.6834,
+    "mobility_pct": 13.6014,
+    "self_care_pct": 3.8118,
+    "independent_living_pct": 7.9126,
+    "cost_barrier_pct": 11.5687
+   }
+  },
+  {
+   "args": [
+    2023,
+    "All",
+    "All",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 50256,
+    "any_disability_pct": 52.3545,
+    "multiple_pct": 29.4817,
+    "hearing_pct": 9.3631,
+    "vision_pct": 13.5076,
+    "cognitive_pct": 25.6563,
+    "mobility_pct": 30.0579,
+    "self_care_pct": 10.6009,
+    "independent_living_pct": 18.6479,
+    "cost_barrier_pct": 22.5975
+   }
+  },
+  {
+   "args": [
+    2023,
+    "All",
+    "All",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 103407,
+    "any_disability_pct": 14.5936,
+    "multiple_pct": 3.6368,
+    "hearing_pct": 3.8803,
+    "vision_pct": 1.7513,
+    "cognitive_pct": 6.4545,
+    "mobility_pct": 4.4635,
+    "self_care_pct": 0.9647,
+    "independent_living_pct": 2.2802,
+    "cost_barrier_pct": 4.1612
+   }
+  },
+  {
+   "args": [
+    2023,
+    "All",
+    "18\u201334",
+    "All"
+   ],
+   "out": {
+    "respondents": 72330,
+    "any_disability_pct": 25.6907,
+    "multiple_pct": 8.5173,
+    "hearing_pct": 2.4946,
+    "vision_pct": 4.0835,
+    "cognitive_pct": 19.0054,
+    "mobility_pct": 3.4069,
+    "self_care_pct": 1.4172,
+    "independent_living_pct": 7.1644,
+    "cost_barrier_pct": 16.8802
+   }
+  },
+  {
+   "args": [
+    2023,
+    "All",
+    "18\u201334",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 8067,
+    "any_disability_pct": 36.0562,
+    "multiple_pct": 15.4275,
+    "hearing_pct": 3.8762,
+    "vision_pct": 7.7391,
+    "cognitive_pct": 25.6502,
+    "mobility_pct": 7.2086,
+    "self_care_pct": 3.1101,
+    "independent_living_pct": 12.3963,
+    "cost_barrier_pct": 26.8972
+   }
+  },
+  {
+   "args": [
+    2023,
+    "All",
+    "18\u201334",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 14686,
+    "any_disability_pct": 16.3437,
+    "multiple_pct": 3.871,
+    "hearing_pct": 1.348,
+    "vision_pct": 1.7007,
+    "cognitive_pct": 12.6384,
+    "mobility_pct": 1.3509,
+    "self_care_pct": 0.8101,
+    "independent_living_pct": 3.8134,
+    "cost_barrier_pct": 8.0371
+   }
+  },
+  {
+   "args": [
+    2023,
+    "All",
+    "65+",
+    "All"
+   ],
+   "out": {
+    "respondents": 163044,
+    "any_disability_pct": 43.0484,
+    "multiple_pct": 19.453,
+    "hearing_pct": 15.7356,
+    "vision_pct": 7.7733,
+    "cognitive_pct": 9.5056,
+    "mobility_pct": 27.1331,
+    "self_care_pct": 5.7654,
+    "independent_living_pct": 10.2169,
+    "cost_barrier_pct": 3.5516
+   }
+  },
+  {
+   "args": [
+    2023,
+    "All",
+    "65+",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 19869,
+    "any_disability_pct": 62.6135,
+    "multiple_pct": 36.3042,
+    "hearing_pct": 17.5288,
+    "vision_pct": 16.8029,
+    "cognitive_pct": 17.6703,
+    "mobility_pct": 46.144,
+    "self_care_pct": 13.149,
+    "independent_living_pct": 20.822,
+    "cost_barrier_pct": 9.3173
+   }
+  },
+  {
+   "args": [
+    2023,
+    "All",
+    "65+",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 23747,
+    "any_disability_pct": 25.8221,
+    "multiple_pct": 7.4091,
+    "hearing_pct": 12.658,
+    "vision_pct": 2.4213,
+    "cognitive_pct": 3.342,
+    "mobility_pct": 13.0178,
+    "self_care_pct": 1.6843,
+    "independent_living_pct": 3.1637,
+    "cost_barrier_pct": 0.7262
+   }
+  },
+  {
+   "args": [
+    2023,
+    "CA",
+    "All",
+    "All"
+   ],
+   "out": {
+    "respondents": 11976,
+    "any_disability_pct": 28.6531,
+    "multiple_pct": 11.5551,
+    "hearing_pct": 5.4397,
+    "vision_pct": 5.4914,
+    "cognitive_pct": 13.1906,
+    "mobility_pct": 12.514,
+    "self_care_pct": 4.2033,
+    "independent_living_pct": 7.2827,
+    "cost_barrier_pct": 10.6664
+   }
+  },
+  {
+   "args": [
+    2023,
+    "CA",
+    "All",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 1621,
+    "any_disability_pct": 46.4979,
+    "multiple_pct": 24.1321,
+    "hearing_pct": 6.8092,
+    "vision_pct": 10.9274,
+    "cognitive_pct": 22.528,
+    "mobility_pct": 25.322,
+    "self_care_pct": 9.5001,
+    "independent_living_pct": 15.254,
+    "cost_barrier_pct": 21.3244
+   }
+  },
+  {
+   "args": [
+    2023,
+    "CA",
+    "All",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 3057,
+    "any_disability_pct": 15.2018,
+    "multiple_pct": 3.6883,
+    "hearing_pct": 3.4613,
+    "vision_pct": 1.7554,
+    "cognitive_pct": 6.6962,
+    "mobility_pct": 5.1383,
+    "self_care_pct": 1.3005,
+    "independent_living_pct": 2.5456,
+    "cost_barrier_pct": 3.8212
+   }
+  },
+  {
+   "args": [
+    2023,
+    "CA",
+    "18\u201334",
+    "All"
+   ],
+   "out": {
+    "respondents": 2651,
+    "any_disability_pct": 23.851,
+    "multiple_pct": 8.0113,
+    "hearing_pct": 2.6353,
+    "vision_pct": 3.3052,
+    "cognitive_pct": 17.6965,
+    "mobility_pct": 3.1752,
+    "self_care_pct": 1.9198,
+    "independent_living_pct": 6.0547,
+    "cost_barrier_pct": 15.7582
+   }
+  },
+  {
+   "args": [
+    2023,
+    "CA",
+    "18\u201334",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 383,
+    "any_disability_pct": 31.2571,
+    "multiple_pct": 11.6658,
+    "hearing_pct": 4.0332,
+    "vision_pct": 5.075,
+    "cognitive_pct": 20.7877,
+    "mobility_pct": 5.9624,
+    "self_care_pct": 3.1489,
+    "independent_living_pct": 10.3434,
+    "cost_barrier_pct": 26.0772
+   }
+  },
+  {
+   "args": [
+    2023,
+    "CA",
+    "18\u201334",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 551,
+    "any_disability_pct": 17.0594,
+    "multiple_pct": 4.1768,
+    "hearing_pct": 0.9789,
+    "vision_pct": 1.3556,
+    "cognitive_pct": 13.9017,
+    "mobility_pct": 1.0774,
+    "self_care_pct": 1.4642,
+    "independent_living_pct": 4.2595,
+    "cost_barrier_pct": 7.2868
+   }
+  },
+  {
+   "args": [
+    2023,
+    "CA",
+    "65+",
+    "All"
+   ],
+   "out": {
+    "respondents": 4086,
+    "any_disability_pct": 39.2262,
+    "multiple_pct": 16.7399,
+    "hearing_pct": 12.1943,
+    "vision_pct": 6.3615,
+    "cognitive_pct": 8.9122,
+    "mobility_pct": 25.6814,
+    "self_care_pct": 5.8895,
+    "independent_living_pct": 9.7867,
+    "cost_barrier_pct": 3.4537
+   }
+  },
+  {
+   "args": [
+    2023,
+    "CA",
+    "65+",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 505,
+    "any_disability_pct": 57.669,
+    "multiple_pct": 32.4981,
+    "hearing_pct": 14.0043,
+    "vision_pct": 14.0673,
+    "cognitive_pct": 16.9179,
+    "mobility_pct": 42.0741,
+    "self_care_pct": 12.3497,
+    "independent_living_pct": 18.382,
+    "cost_barrier_pct": 6.206
+   }
+  },
+  {
+   "args": [
+    2023,
+    "CA",
+    "65+",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 851,
+    "any_disability_pct": 26.1871,
+    "multiple_pct": 8.0814,
+    "hearing_pct": 12.6622,
+    "vision_pct": 2.8634,
+    "cognitive_pct": 4.6686,
+    "mobility_pct": 13.4548,
+    "self_care_pct": 2.5265,
+    "independent_living_pct": 3.9063,
+    "cost_barrier_pct": 0.8197
+   }
+  },
+  {
+   "args": [
+    2023,
+    "TX",
+    "All",
+    "All"
+   ],
+   "out": {
+    "respondents": 10059,
+    "any_disability_pct": 30.7678,
+    "multiple_pct": 12.6326,
+    "hearing_pct": 6.191,
+    "vision_pct": 6.7667,
+    "cognitive_pct": 15.168,
+    "mobility_pct": 13.2109,
+    "self_care_pct": 3.6477,
+    "independent_living_pct": 7.4986,
+    "cost_barrier_pct": 18.3194
+   }
+  },
+  {
+   "args": [
+    2023,
+    "TX",
+    "All",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 1457,
+    "any_disability_pct": 49.9183,
+    "multiple_pct": 28.2003,
+    "hearing_pct": 8.5427,
+    "vision_pct": 17.2261,
+    "cognitive_pct": 26.165,
+    "mobility_pct": 28.1967,
+    "self_care_pct": 11.102,
+    "independent_living_pct": 15.7071,
+    "cost_barrier_pct": 31.2707
+   }
+  },
+  {
+   "args": [
+    2023,
+    "TX",
+    "All",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 2350,
+    "any_disability_pct": 15.9935,
+    "multiple_pct": 3.7775,
+    "hearing_pct": 3.2467,
+    "vision_pct": 1.6883,
+    "cognitive_pct": 8.7404,
+    "mobility_pct": 4.0765,
+    "self_care_pct": 0.5106,
+    "independent_living_pct": 2.667,
+    "cost_barrier_pct": 6.6068
+   }
+  },
+  {
+   "args": [
+    2023,
+    "TX",
+    "18\u201334",
+    "All"
+   ],
+   "out": {
+    "respondents": 2110,
+    "any_disability_pct": 27.6452,
+    "multiple_pct": 8.1514,
+    "hearing_pct": 1.9747,
+    "vision_pct": 5.5556,
+    "cognitive_pct": 20.7371,
+    "mobility_pct": 3.9102,
+    "self_care_pct": 0.7568,
+    "independent_living_pct": 6.5809,
+    "cost_barrier_pct": 23.5684
+   }
+  },
+  {
+   "args": [
+    2023,
+    "TX",
+    "18\u201334",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 274,
+    "any_disability_pct": 35.4131,
+    "multiple_pct": 15.8846,
+    "hearing_pct": 4.6409,
+    "vision_pct": 15.5544,
+    "cognitive_pct": 24.1075,
+    "mobility_pct": 8.254,
+    "self_care_pct": 1.7242,
+    "independent_living_pct": 7.9207,
+    "cost_barrier_pct": 31.8161
+   }
+  },
+  {
+   "args": [
+    2023,
+    "TX",
+    "18\u201334",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 392,
+    "any_disability_pct": 21.4699,
+    "multiple_pct": 5.421,
+    "hearing_pct": 0.9131,
+    "vision_pct": 0.7105,
+    "cognitive_pct": 18.8986,
+    "mobility_pct": 2.2456,
+    "self_care_pct": 0.382,
+    "independent_living_pct": 5.9755,
+    "cost_barrier_pct": 14.3538
+   }
+  },
+  {
+   "args": [
+    2023,
+    "TX",
+    "65+",
+    "All"
+   ],
+   "out": {
+    "respondents": 3210,
+    "any_disability_pct": 46.253,
+    "multiple_pct": 21.6445,
+    "hearing_pct": 15.0743,
+    "vision_pct": 9.1885,
+    "cognitive_pct": 10.4005,
+    "mobility_pct": 30.9057,
+    "self_care_pct": 8.0867,
+    "independent_living_pct": 11.3799,
+    "cost_barrier_pct": 7.1127
+   }
+  },
+  {
+   "args": [
+    2023,
+    "TX",
+    "65+",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 499,
+    "any_disability_pct": 65.8017,
+    "multiple_pct": 43.532,
+    "hearing_pct": 15.3397,
+    "vision_pct": 21.8949,
+    "cognitive_pct": 22.1618,
+    "mobility_pct": 52.4911,
+    "self_care_pct": 19.4666,
+    "independent_living_pct": 23.7592,
+    "cost_barrier_pct": 13.6261
+   }
+  },
+  {
+   "args": [
+    2023,
+    "TX",
+    "65+",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 429,
+    "any_disability_pct": 26.3595,
+    "multiple_pct": 7.64,
+    "hearing_pct": 9.3798,
+    "vision_pct": 0.8047,
+    "cognitive_pct": 2.445,
+    "mobility_pct": 16.4701,
+    "self_care_pct": 1.4802,
+    "independent_living_pct": 4.2646,
+    "cost_barrier_pct": 3.571
+   }
+  },
+  {
+   "args": [
+    2023,
+    "AK",
+    "All",
+    "All"
+   ],
+   "out": {
+    "respondents": 5525,
+    "any_disability_pct": 29.9053,
+    "multiple_pct": 11.8392,
+    "hearing_pct": 9.446,
+    "vision_pct": 4.2271,
+    "cognitive_pct": 12.3711,
+    "mobility_pct": 11.8128,
+    "self_care_pct": 3.0786,
+    "independent_living_pct": 7.3498,
+    "cost_barrier_pct": 11.0728
+   }
+  },
+  {
+   "args": [
+    2023,
+    "AK",
+    "All",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 516,
+    "any_disability_pct": 60.8042,
+    "multiple_pct": 35.8901,
+    "hearing_pct": 16.2618,
+    "vision_pct": 13.3638,
+    "cognitive_pct": 26.7855,
+    "mobility_pct": 35.9023,
+    "self_care_pct": 12.0341,
+    "independent_living_pct": 21.4427,
+    "cost_barrier_pct": 22.6312
+   }
+  },
+  {
+   "args": [
+    2023,
+    "AK",
+    "All",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 1488,
+    "any_disability_pct": 16.3177,
+    "multiple_pct": 4.4367,
+    "hearing_pct": 6.6906,
+    "vision_pct": 1.3278,
+    "cognitive_pct": 5.6086,
+    "mobility_pct": 5.0399,
+    "self_care_pct": 1.2715,
+    "independent_living_pct": 2.3847,
+    "cost_barrier_pct": 6.4644
+   }
+  },
+  {
+   "args": [
+    2023,
+    "AK",
+    "18\u201334",
+    "All"
+   ],
+   "out": {
+    "respondents": 969,
+    "any_disability_pct": 27.4459,
+    "multiple_pct": 10.0211,
+    "hearing_pct": 5.1731,
+    "vision_pct": 4.1721,
+    "cognitive_pct": 18.9557,
+    "mobility_pct": 2.892,
+    "self_care_pct": 1.1613,
+    "independent_living_pct": 8.43,
+    "cost_barrier_pct": 14.6372
+   }
+  },
+  {
+   "args": [
+    2023,
+    "AK",
+    "18\u201334",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 83,
+    "any_disability_pct": 41.7835,
+    "multiple_pct": 20.0957,
+    "hearing_pct": 8.236,
+    "vision_pct": 10.4777,
+    "cognitive_pct": 31.6527,
+    "mobility_pct": 3.4175,
+    "self_care_pct": 3.7688,
+    "independent_living_pct": 12.5285,
+    "cost_barrier_pct": 22.0209
+   }
+  },
+  {
+   "args": [
+    2023,
+    "AK",
+    "18\u201334",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 176,
+    "any_disability_pct": 17.4596,
+    "multiple_pct": 4.629,
+    "hearing_pct": 5.3607,
+    "vision_pct": 1.4276,
+    "cognitive_pct": 11.054,
+    "mobility_pct": 1.506,
+    "self_care_pct": 0.8461,
+    "independent_living_pct": 3.9868,
+    "cost_barrier_pct": 10.5364
+   }
+  },
+  {
+   "args": [
+    2023,
+    "AK",
+    "65+",
+    "All"
+   ],
+   "out": {
+    "respondents": 1851,
+    "any_disability_pct": 42.329,
+    "multiple_pct": 17.7411,
+    "hearing_pct": 19.3816,
+    "vision_pct": 5.1269,
+    "cognitive_pct": 8.2456,
+    "mobility_pct": 23.8907,
+    "self_care_pct": 4.8764,
+    "independent_living_pct": 7.6376,
+    "cost_barrier_pct": 4.0683
+   }
+  },
+  {
+   "args": [
+    2023,
+    "AK",
+    "65+",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 167,
+    "any_disability_pct": 75.3236,
+    "multiple_pct": 44.395,
+    "hearing_pct": 25.6043,
+    "vision_pct": 13.9717,
+    "cognitive_pct": 16.1835,
+    "mobility_pct": 54.5138,
+    "self_care_pct": 15.4639,
+    "independent_living_pct": 22.2915,
+    "cost_barrier_pct": 17.5398
+   }
+  },
+  {
+   "args": [
+    2023,
+    "AK",
+    "65+",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 347,
+    "any_disability_pct": 26.0701,
+    "multiple_pct": 9.1452,
+    "hearing_pct": 12.0178,
+    "vision_pct": 1.3359,
+    "cognitive_pct": 5.2354,
+    "mobility_pct": 12.4819,
+    "self_care_pct": 2.6439,
+    "independent_living_pct": 5.4819,
+    "cost_barrier_pct": 0.3698
+   }
+  },
+  {
+   "args": [
+    2023,
+    "PR",
+    "All",
+    "All"
+   ],
+   "out": {
+    "respondents": 4594,
+    "any_disability_pct": 43.1926,
+    "multiple_pct": 21.5944,
+    "hearing_pct": 7.8189,
+    "vision_pct": 19.8294,
+    "cognitive_pct": 15.3603,
+    "mobility_pct": 22.6994,
+    "self_care_pct": 6.8927,
+    "independent_living_pct": 11.7516,
+    "cost_barrier_pct": 7.8678
+   }
+  },
+  {
+   "args": [
+    2023,
+    "PR",
+    "All",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 1934,
+    "any_disability_pct": 50.0934,
+    "multiple_pct": 26.8931,
+    "hearing_pct": 8.0245,
+    "vision_pct": 24.5158,
+    "cognitive_pct": 16.5036,
+    "mobility_pct": 30.0686,
+    "self_care_pct": 9.3361,
+    "independent_living_pct": 15.899,
+    "cost_barrier_pct": 8.8626
+   }
+  },
+  {
+   "args": [
+    2023,
+    "PR",
+    "All",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 160,
+    "any_disability_pct": 17.0373,
+    "multiple_pct": 2.5623,
+    "hearing_pct": 2.5769,
+    "vision_pct": 5.1142,
+    "cognitive_pct": 4.8807,
+    "mobility_pct": 5.3224,
+    "self_care_pct": 1.6996,
+    "independent_living_pct": 1.6996,
+    "cost_barrier_pct": 1.6273
+   }
+  },
+  {
+   "args": [
+    2023,
+    "PR",
+    "18\u201334",
+    "All"
+   ],
+   "out": {
+    "respondents": 918,
+    "any_disability_pct": 27.316,
+    "multiple_pct": 7.9893,
+    "hearing_pct": 1.9494,
+    "vision_pct": 12.2518,
+    "cognitive_pct": 16.4117,
+    "mobility_pct": 4.3074,
+    "self_care_pct": 0.9411,
+    "independent_living_pct": 1.7329,
+    "cost_barrier_pct": 10.0389
+   }
+  },
+  {
+   "args": [
+    2023,
+    "PR",
+    "18\u201334",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 304,
+    "any_disability_pct": 29.8965,
+    "multiple_pct": 10.4104,
+    "hearing_pct": 1.5434,
+    "vision_pct": 14.4581,
+    "cognitive_pct": 17.5917,
+    "mobility_pct": 6.5308,
+    "self_care_pct": 1.7296,
+    "independent_living_pct": 3.9419,
+    "cost_barrier_pct": 13.9036
+   }
+  },
+  {
+   "args": [
+    2023,
+    "PR",
+    "18\u201334",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 19,
+    "any_disability_pct": 26.8861,
+    "multiple_pct": 0.0,
+    "hearing_pct": 11.399,
+    "vision_pct": 0.0,
+    "cognitive_pct": 4.7325,
+    "mobility_pct": 10.7546,
+    "self_care_pct": 0.0,
+    "independent_living_pct": 0.0,
+    "cost_barrier_pct": 0.0
+   }
+  },
+  {
+   "args": [
+    2023,
+    "PR",
+    "65+",
+    "All"
+   ],
+   "out": {
+    "respondents": 1237,
+    "any_disability_pct": 59.9755,
+    "multiple_pct": 34.2729,
+    "hearing_pct": 13.4475,
+    "vision_pct": 25.6901,
+    "cognitive_pct": 13.1389,
+    "mobility_pct": 42.2042,
+    "self_care_pct": 11.2869,
+    "independent_living_pct": 24.372,
+    "cost_barrier_pct": 2.8356
+   }
+  },
+  {
+   "args": [
+    2023,
+    "PR",
+    "65+",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 628,
+    "any_disability_pct": 58.7622,
+    "multiple_pct": 33.4569,
+    "hearing_pct": 11.7317,
+    "vision_pct": 26.61,
+    "cognitive_pct": 12.1295,
+    "mobility_pct": 43.0799,
+    "self_care_pct": 11.3464,
+    "independent_living_pct": 23.9178,
+    "cost_barrier_pct": 3.6446
+   }
+  },
+  {
+   "args": [
+    2023,
+    "PR",
+    "65+",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 14,
+    "any_disability_pct": 25.4402,
+    "multiple_pct": 0.0,
+    "hearing_pct": 0.0,
+    "vision_pct": 19.2084,
+    "cognitive_pct": 0.0,
+    "mobility_pct": 6.2318,
+    "self_care_pct": 0.0,
+    "independent_living_pct": 0.0,
+    "cost_barrier_pct": 0.0
+   }
+  },
+  {
+   "args": [
+    2023,
+    "GU",
+    "All",
+    "All"
+   ],
+   "out": {
+    "respondents": 1559,
+    "any_disability_pct": 32.1289,
+    "multiple_pct": 15.7381,
+    "hearing_pct": 8.5286,
+    "vision_pct": 6.8125,
+    "cognitive_pct": 14.4902,
+    "mobility_pct": 15.13,
+    "self_care_pct": 4.2122,
+    "independent_living_pct": 10.2321,
+    "cost_barrier_pct": 18.4705
+   }
+  },
+  {
+   "args": [
+    2023,
+    "GU",
+    "All",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 239,
+    "any_disability_pct": 52.4775,
+    "multiple_pct": 32.2629,
+    "hearing_pct": 17.0692,
+    "vision_pct": 15.7852,
+    "cognitive_pct": 21.8848,
+    "mobility_pct": 22.5918,
+    "self_care_pct": 3.7755,
+    "independent_living_pct": 21.9724,
+    "cost_barrier_pct": 28.652
+   }
+  },
+  {
+   "args": [
+    2023,
+    "GU",
+    "All",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 277,
+    "any_disability_pct": 22.0632,
+    "multiple_pct": 8.6929,
+    "hearing_pct": 5.7292,
+    "vision_pct": 2.9232,
+    "cognitive_pct": 7.3978,
+    "mobility_pct": 9.1731,
+    "self_care_pct": 1.491,
+    "independent_living_pct": 5.9114,
+    "cost_barrier_pct": 8.642
+   }
+  },
+  {
+   "args": [
+    2023,
+    "GU",
+    "18\u201334",
+    "All"
+   ],
+   "out": {
+    "respondents": 347,
+    "any_disability_pct": 17.4969,
+    "multiple_pct": 7.0576,
+    "hearing_pct": 3.3695,
+    "vision_pct": 1.7454,
+    "cognitive_pct": 11.7654,
+    "mobility_pct": 0.7332,
+    "self_care_pct": 1.4251,
+    "independent_living_pct": 6.987,
+    "cost_barrier_pct": 17.5721
+   }
+  },
+  {
+   "args": [
+    2023,
+    "GU",
+    "18\u201334",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 44,
+    "any_disability_pct": 50.8039,
+    "multiple_pct": 30.1099,
+    "hearing_pct": 8.3856,
+    "vision_pct": 5.5201,
+    "cognitive_pct": 38.9022,
+    "mobility_pct": 0.9503,
+    "self_care_pct": 0.0,
+    "independent_living_pct": 33.6517,
+    "cost_barrier_pct": 24.7662
+   }
+  },
+  {
+   "args": [
+    2023,
+    "GU",
+    "18\u201334",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 35,
+    "any_disability_pct": 10.2356,
+    "multiple_pct": 9.5051,
+    "hearing_pct": 0.8786,
+    "vision_pct": 0.0,
+    "cognitive_pct": 10.2356,
+    "mobility_pct": 0.0,
+    "self_care_pct": 0.0,
+    "independent_living_pct": 8.6265,
+    "cost_barrier_pct": 4.3649
+   }
+  },
+  {
+   "args": [
+    2023,
+    "GU",
+    "65+",
+    "All"
+   ],
+   "out": {
+    "respondents": 396,
+    "any_disability_pct": 55.0487,
+    "multiple_pct": 30.393,
+    "hearing_pct": 19.5683,
+    "vision_pct": 9.5294,
+    "cognitive_pct": 15.1348,
+    "mobility_pct": 38.4405,
+    "self_care_pct": 7.0395,
+    "independent_living_pct": 16.796,
+    "cost_barrier_pct": 13.3916
+   }
+  },
+  {
+   "args": [
+    2023,
+    "GU",
+    "65+",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 75,
+    "any_disability_pct": 63.7315,
+    "multiple_pct": 43.6324,
+    "hearing_pct": 32.5978,
+    "vision_pct": 13.5982,
+    "cognitive_pct": 13.8258,
+    "mobility_pct": 47.4281,
+    "self_care_pct": 11.5772,
+    "independent_living_pct": 23.6581,
+    "cost_barrier_pct": 12.6756
+   }
+  },
+  {
+   "args": [
+    2023,
+    "GU",
+    "65+",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 57,
+    "any_disability_pct": 35.8415,
+    "multiple_pct": 12.0444,
+    "hearing_pct": 15.3551,
+    "vision_pct": 5.6042,
+    "cognitive_pct": 1.4126,
+    "mobility_pct": 21.3831,
+    "self_care_pct": 2.177,
+    "independent_living_pct": 6.308,
+    "cost_barrier_pct": 3.5979
+   }
+  },
+  {
+   "args": [
+    2023,
+    "WV",
+    "All",
+    "All"
+   ],
+   "out": {
+    "respondents": 4339,
+    "any_disability_pct": 39.785,
+    "multiple_pct": 19.8408,
+    "hearing_pct": 8.9969,
+    "vision_pct": 6.4992,
+    "cognitive_pct": 19.7253,
+    "mobility_pct": 20.0827,
+    "self_care_pct": 5.4812,
+    "independent_living_pct": 13.3386,
+    "cost_barrier_pct": 12.4724
+   }
+  },
+  {
+   "args": [
+    2023,
+    "WV",
+    "All",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 647,
+    "any_disability_pct": 67.4061,
+    "multiple_pct": 43.0171,
+    "hearing_pct": 12.3151,
+    "vision_pct": 15.3835,
+    "cognitive_pct": 38.4869,
+    "mobility_pct": 41.0763,
+    "self_care_pct": 15.6821,
+    "independent_living_pct": 29.0906,
+    "cost_barrier_pct": 17.2495
+   }
+  },
+  {
+   "args": [
+    2023,
+    "WV",
+    "All",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 763,
+    "any_disability_pct": 16.3136,
+    "multiple_pct": 5.5697,
+    "hearing_pct": 3.5013,
+    "vision_pct": 1.4655,
+    "cognitive_pct": 6.3495,
+    "mobility_pct": 6.3402,
+    "self_care_pct": 2.0523,
+    "independent_living_pct": 4.335,
+    "cost_barrier_pct": 5.6157
+   }
+  },
+  {
+   "args": [
+    2023,
+    "WV",
+    "18\u201334",
+    "All"
+   ],
+   "out": {
+    "respondents": 593,
+    "any_disability_pct": 30.9938,
+    "multiple_pct": 11.4036,
+    "hearing_pct": 3.4027,
+    "vision_pct": 4.3562,
+    "cognitive_pct": 23.221,
+    "mobility_pct": 3.1345,
+    "self_care_pct": 1.9419,
+    "independent_living_pct": 11.7136,
+    "cost_barrier_pct": 17.8144
+   }
+  },
+  {
+   "args": [
+    2023,
+    "WV",
+    "18\u201334",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 53,
+    "any_disability_pct": 52.9803,
+    "multiple_pct": 22.1594,
+    "hearing_pct": 6.6313,
+    "vision_pct": 7.8229,
+    "cognitive_pct": 43.1237,
+    "mobility_pct": 7.3237,
+    "self_care_pct": 5.8232,
+    "independent_living_pct": 21.1021,
+    "cost_barrier_pct": 17.6142
+   }
+  },
+  {
+   "args": [
+    2023,
+    "WV",
+    "18\u201334",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 95,
+    "any_disability_pct": 13.3912,
+    "multiple_pct": 3.8225,
+    "hearing_pct": 0.0,
+    "vision_pct": 1.7105,
+    "cognitive_pct": 7.9061,
+    "mobility_pct": 0.0,
+    "self_care_pct": 0.5137,
+    "independent_living_pct": 6.9039,
+    "cost_barrier_pct": 6.7326
+   }
+  },
+  {
+   "args": [
+    2023,
+    "WV",
+    "65+",
+    "All"
+   ],
+   "out": {
+    "respondents": 1804,
+    "any_disability_pct": 50.7689,
+    "multiple_pct": 26.1374,
+    "hearing_pct": 17.1636,
+    "vision_pct": 7.6324,
+    "cognitive_pct": 14.0551,
+    "mobility_pct": 32.9307,
+    "self_care_pct": 7.6124,
+    "independent_living_pct": 16.137,
+    "cost_barrier_pct": 4.325
+   }
+  },
+  {
+   "args": [
+    2023,
+    "WV",
+    "65+",
+    "Under $25k"
+   ],
+   "out": {
+    "respondents": 301,
+    "any_disability_pct": 63.1259,
+    "multiple_pct": 37.8171,
+    "hearing_pct": 19.068,
+    "vision_pct": 11.747,
+    "cognitive_pct": 26.4708,
+    "mobility_pct": 44.0869,
+    "self_care_pct": 13.4026,
+    "independent_living_pct": 22.4183,
+    "cost_barrier_pct": 8.9852
+   }
+  },
+  {
+   "args": [
+    2023,
+    "WV",
+    "65+",
+    "$100k+"
+   ],
+   "out": {
+    "respondents": 151,
+    "any_disability_pct": 31.2771,
+    "multiple_pct": 13.4177,
+    "hearing_pct": 13.4997,
+    "vision_pct": 3.9355,
+    "cognitive_pct": 5.2973,
+    "mobility_pct": 19.8251,
+    "self_care_pct": 6.3254,
+    "independent_living_pct": 5.9627,
+    "cost_barrier_pct": 1.1316
+   }
+  }
+ ],
+ "power": [
+  {
+   "args": [
+    2022,
+    1,
+    "All"
+   ],
+   "out": {
+    "dependent": 2781224,
+    "reporting": 56,
+    "rate": 4.408733077657978,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2022,
+    1,
+    "CA"
+   ],
+   "out": {
+    "dependent": 217202,
+    "reporting": 1,
+    "rate": 3.345330926729764,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2022,
+    1,
+    "FL"
+   ],
+   "out": {
+    "dependent": 176993,
+    "reporting": 1,
+    "rate": 3.711016535853402,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2022,
+    1,
+    "AS"
+   ],
+   "out": {
+    "dependent": 27,
+    "reporting": 1,
+    "rate": 0.6312836100070143,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2022,
+    1,
+    "GU"
+   ],
+   "out": {
+    "dependent": 156,
+    "reporting": 1,
+    "rate": 0.8601676224084693,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2022,
+    6,
+    "All"
+   ],
+   "out": {
+    "dependent": 2867815,
+    "reporting": 56,
+    "rate": 4.519651840800533,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2022,
+    6,
+    "CA"
+   ],
+   "out": {
+    "dependent": 221964,
+    "reporting": 1,
+    "rate": 3.403247163040752,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2022,
+    6,
+    "FL"
+   ],
+   "out": {
+    "dependent": 180100,
+    "reporting": 1,
+    "rate": 3.729295010012774,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2022,
+    6,
+    "AS"
+   ],
+   "out": {
+    "dependent": 29,
+    "reporting": 1,
+    "rate": 0.6736353077816493,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2022,
+    6,
+    "GU"
+   ],
+   "out": {
+    "dependent": 179,
+    "reporting": 1,
+    "rate": 0.9773409773409774,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2022,
+    12,
+    "All"
+   ],
+   "out": {
+    "dependent": 2948866,
+    "reporting": 56,
+    "rate": 4.5914079378696515,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2022,
+    12,
+    "CA"
+   ],
+   "out": {
+    "dependent": 230427,
+    "reporting": 1,
+    "rate": 3.4909172552606837,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2022,
+    12,
+    "FL"
+   ],
+   "out": {
+    "dependent": 184549,
+    "reporting": 1,
+    "rate": 3.7750542328191146,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2022,
+    12,
+    "AS"
+   ],
+   "out": {
+    "dependent": 32,
+    "reporting": 1,
+    "rate": 0.741942963134709,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2022,
+    12,
+    "GU"
+   ],
+   "out": {
+    "dependent": 166,
+    "reporting": 1,
+    "rate": 0.894300183169917,
+    "growth": null
+   }
+  },
+  {
+   "args": [
+    2023,
+    1,
+    "All"
+   ],
+   "out": {
+    "dependent": 2945095,
+    "reporting": 56,
+    "rate": 4.578073343374613,
+    "growth": 3.796442429055779
+   }
+  },
+  {
+   "args": [
+    2023,
+    1,
+    "CA"
+   ],
+   "out": {
+    "dependent": 229063,
+    "reporting": 1,
+    "rate": 3.4660768189137032,
+    "growth": 5.943747911486067
+   }
+  },
+  {
+   "args": [
+    2023,
+    1,
+    "FL"
+   ],
+   "out": {
+    "dependent": 184192,
+    "reporting": 1,
+    "rate": 3.7561274234905606,
+    "growth": 2.597142222390801
+   }
+  },
+  {
+   "args": [
+    2023,
+    1,
+    "AS"
+   ],
+   "out": {
+    "dependent": 31,
+    "reporting": 1,
+    "rate": 0.7180912670836229,
+    "growth": 3.125
+   }
+  },
+  {
+   "args": [
+    2023,
+    1,
+    "GU"
+   ],
+   "out": {
+    "dependent": 160,
+    "reporting": 1,
+    "rate": 0.8598452278589854,
+    "growth": 32.53012048192771
+   }
+  },
+  {
+   "args": [
+    2023,
+    6,
+    "All"
+   ],
+   "out": {
+    "dependent": 3023042,
+    "reporting": 56,
+    "rate": 4.662967389466958,
+    "growth": 3.796442429055779
+   }
+  },
+  {
+   "args": [
+    2023,
+    6,
+    "CA"
+   ],
+   "out": {
+    "dependent": 237692,
+    "reporting": 1,
+    "rate": 3.5679685611911442,
+    "growth": 5.943747911486067
+   }
+  },
+  {
+   "args": [
+    2023,
+    6,
+    "FL"
+   ],
+   "out": {
+    "dependent": 188189,
+    "reporting": 1,
+    "rate": 3.802653768949214,
+    "growth": 2.597142222390801
+   }
+  },
+  {
+   "args": [
+    2023,
+    6,
+    "AS"
+   ],
+   "out": {
+    "dependent": 32,
+    "reporting": 1,
+    "rate": 0.7395424081349665,
+    "growth": 3.125
+   }
+  },
+  {
+   "args": [
+    2023,
+    6,
+    "GU"
+   ],
+   "out": {
+    "dependent": 227,
+    "reporting": 1,
+    "rate": 1.2033502968617473,
+    "growth": 32.53012048192771
+   }
+  },
+  {
+   "args": [
+    2023,
+    12,
+    "All"
+   ],
+   "out": {
+    "dependent": 3060818,
+    "reporting": 56,
+    "rate": 4.666795889151503,
+    "growth": 3.796442429055779
+   }
+  },
+  {
+   "args": [
+    2023,
+    12,
+    "CA"
+   ],
+   "out": {
+    "dependent": 244123,
+    "reporting": 1,
+    "rate": 3.6192868912320693,
+    "growth": 5.943747911486067
+   }
+  },
+  {
+   "args": [
+    2023,
+    12,
+    "FL"
+   ],
+   "out": {
+    "dependent": 189342,
+    "reporting": 1,
+    "rate": 3.786534048048918,
+    "growth": 2.597142222390801
+   }
+  },
+  {
+   "args": [
+    2023,
+    12,
+    "AS"
+   ],
+   "out": {
+    "dependent": 33,
+    "reporting": 1,
+    "rate": 0.743578188373141,
+    "growth": 3.125
+   }
+  },
+  {
+   "args": [
+    2023,
+    12,
+    "GU"
+   ],
+   "out": {
+    "dependent": 220,
+    "reporting": 1,
+    "rate": 1.1490650788676486,
+    "growth": 32.53012048192771
+   }
+  }
+ ],
+ "scenario": [
+  {
+   "args": [
+    120000,
+    24,
+    0.5,
+    0.3,
+    8,
+    12,
+    10
+   ],
+   "out": [
+    {
+     "Case": "Low",
+     "area": 0.25,
+     "exposed": 30000.0,
+     "calls": 60000.0,
+     "staff_hours": 10000.0
+    },
+    {
+     "Case": "Central",
+     "area": 0.5,
+     "exposed": 60000.0,
+     "calls": 120000.0,
+     "staff_hours": 20000.0
+    },
+    {
+     "Case": "High",
+     "area": 0.75,
+     "exposed": 90000.0,
+     "calls": 180000.0,
+     "staff_hours": 30000.0
+    }
+   ]
+  },
+  {
+   "args": [
+    5000,
+    6,
+    0.25,
+    0,
+    8,
+    4,
+    5
+   ],
+   "out": [
+    {
+     "Case": "Low",
+     "area": 0.125,
+     "exposed": 0.0,
+     "calls": 0.0,
+     "staff_hours": 0.0
+    },
+    {
+     "Case": "Central",
+     "area": 0.25,
+     "exposed": 0.0,
+     "calls": 0.0,
+     "staff_hours": 0.0
+    },
+    {
+     "Case": "High",
+     "area": 0.375,
+     "exposed": 0.0,
+     "calls": 0.0,
+     "staff_hours": 0.0
+    }
+   ]
+  },
+  {
+   "args": [
+    987654,
+    168,
+    1,
+    1,
+    72,
+    1,
+    30
+   ],
+   "out": [
+    {
+     "Case": "Low",
+     "area": 0.5,
+     "exposed": 493827.0,
+     "calls": 82962936.0,
+     "staff_hours": 41481468.0
+    },
+    {
+     "Case": "Central",
+     "area": 1.0,
+     "exposed": 987654.0,
+     "calls": 165925872.0,
+     "staff_hours": 82962936.0
+    },
+    {
+     "Case": "High",
+     "area": 1.0,
+     "exposed": 987654.0,
+     "calls": 165925872.0,
+     "staff_hours": 82962936.0
+    }
+   ]
+  },
+  {
+   "args": [
+    2500,
+    72,
+    0.05,
+    0.6,
+    1,
+    24,
+    2
+   ],
+   "out": [
+    {
+     "Case": "Low",
+     "area": 0.025,
+     "exposed": 62.0,
+     "calls": 188.0,
+     "staff_hours": 6.2
+    },
+    {
+     "Case": "Central",
+     "area": 0.05,
+     "exposed": 125.0,
+     "calls": 375.0,
+     "staff_hours": 12.5
+    },
+    {
+     "Case": "High",
+     "area": 0.07500000000000001,
+     "exposed": 188.0,
+     "calls": 563.0,
+     "staff_hours": 18.8
+    }
+   ]
+  }
+ ],
+ "rank": [
+  {
+   "args": [
+    2022,
+    "All",
+    "Most beneficiaries"
+   ],
+   "summary": {
+    "total": 2990817.0,
+    "counties": 3228,
+    "ranked": 3228,
+    "excluded": 0,
+    "suppressed": 0
+   },
+   "top": [
+    {
+     "rank": 1,
+     "county_fips": "06037",
+     "dependent": 50953,
+     "cumulative_share_pct": 1.703648,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 2,
+     "county_fips": "04013",
+     "dependent": 30671,
+     "cumulative_share_pct": 2.729154,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 3,
+     "county_fips": "17031",
+     "dependent": 28726,
+     "cumulative_share_pct": 3.689627,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 4,
+     "county_fips": "48201",
+     "dependent": 22313,
+     "cumulative_share_pct": 4.435678,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 5,
+     "county_fips": "32003",
+     "dependent": 20728,
+     "cumulative_share_pct": 5.128732,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 6,
+     "county_fips": "12086",
+     "dependent": 19062,
+     "cumulative_share_pct": 5.766083,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 7,
+     "county_fips": "06065",
+     "dependent": 18599,
+     "cumulative_share_pct": 6.387954,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 8,
+     "county_fips": "06071",
+     "dependent": 16357,
+     "cumulative_share_pct": 6.934861,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 9,
+     "county_fips": "06059",
+     "dependent": 15915,
+     "cumulative_share_pct": 7.46699,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 10,
+     "county_fips": "26163",
+     "dependent": 15708,
+     "cumulative_share_pct": 7.992197,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 11,
+     "county_fips": "06073",
+     "dependent": 15649,
+     "cumulative_share_pct": 8.515432,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 12,
+     "county_fips": "08041",
+     "dependent": 14393,
+     "cumulative_share_pct": 8.996672,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    }
+   ]
+  },
+  {
+   "args": [
+    2022,
+    "All",
+    "Highest rate"
+   ],
+   "summary": {
+    "total": 2990817.0,
+    "counties": 3228,
+    "ranked": 2954,
+    "excluded": 274,
+    "suppressed": 0
+   },
+   "top": [
+    {
+     "rank": 1,
+     "county_fips": "08065",
+     "dependent": 268,
+     "cumulative_share_pct": 0.008961,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 2,
+     "county_fips": "32033",
+     "dependent": 380,
+     "cumulative_share_pct": 0.021666,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 3,
+     "county_fips": "16007",
+     "dependent": 299,
+     "cumulative_share_pct": 0.031664,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 4,
+     "county_fips": "08103",
+     "dependent": 260,
+     "cumulative_share_pct": 0.040357,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 5,
+     "county_fips": "08105",
+     "dependent": 713,
+     "cumulative_share_pct": 0.064197,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 6,
+     "county_fips": "49013",
+     "dependent": 690,
+     "cumulative_share_pct": 0.087267,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 7,
+     "county_fips": "49047",
+     "dependent": 908,
+     "cumulative_share_pct": 0.117627,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 8,
+     "county_fips": "08003",
+     "dependent": 572,
+     "cumulative_share_pct": 0.136752,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 9,
+     "county_fips": "08021",
+     "dependent": 365,
+     "cumulative_share_pct": 0.148956,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 10,
+     "county_fips": "56041",
+     "dependent": 728,
+     "cumulative_share_pct": 0.173297,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 11,
+     "county_fips": "08023",
+     "dependent": 219,
+     "cumulative_share_pct": 0.18062,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 12,
+     "county_fips": "49015",
+     "dependent": 369,
+     "cumulative_share_pct": 0.192957,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    }
+   ]
+  },
+  {
+   "args": [
+    2022,
+    "TX",
+    "Most beneficiaries"
+   ],
+   "summary": {
+    "total": 203985.0,
+    "counties": 254,
+    "ranked": 254,
+    "excluded": 0,
+    "suppressed": 0
+   },
+   "top": [
+    {
+     "rank": 1,
+     "county_fips": "48201",
+     "dependent": 22313,
+     "cumulative_share_pct": 10.938549,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 2,
+     "county_fips": "48439",
+     "dependent": 13202,
+     "cumulative_share_pct": 17.410594,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 3,
+     "county_fips": "48113",
+     "dependent": 12837,
+     "cumulative_share_pct": 23.703704,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 4,
+     "county_fips": "48029",
+     "dependent": 12014,
+     "cumulative_share_pct": 29.593352,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 5,
+     "county_fips": "48141",
+     "dependent": 8355,
+     "cumulative_share_pct": 33.689242,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 6,
+     "county_fips": "48339",
+     "dependent": 4607,
+     "cumulative_share_pct": 35.947741,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 7,
+     "county_fips": "48453",
+     "dependent": 4433,
+     "cumulative_share_pct": 38.12094,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 8,
+     "county_fips": "48085",
+     "dependent": 4276,
+     "cumulative_share_pct": 40.217173,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 9,
+     "county_fips": "48121",
+     "dependent": 4175,
+     "cumulative_share_pct": 42.263892,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 10,
+     "county_fips": "48215",
+     "dependent": 3808,
+     "cumulative_share_pct": 44.130696,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 11,
+     "county_fips": "48303",
+     "dependent": 3681,
+     "cumulative_share_pct": 45.93524,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 12,
+     "county_fips": "48157",
+     "dependent": 3522,
+     "cumulative_share_pct": 47.661838,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    }
+   ]
+  },
+  {
+   "args": [
+    2022,
+    "TX",
+    "Highest rate"
+   ],
+   "summary": {
+    "total": 203985.0,
+    "counties": 254,
+    "ranked": 204,
+    "excluded": 50,
+    "suppressed": 0
+   },
+   "top": [
+    {
+     "rank": 1,
+     "county_fips": "48475",
+     "dependent": 177,
+     "cumulative_share_pct": 0.086771,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 2,
+     "county_fips": "48179",
+     "dependent": 387,
+     "cumulative_share_pct": 0.276491,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 3,
+     "county_fips": "48111",
+     "dependent": 129,
+     "cumulative_share_pct": 0.339731,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 4,
+     "county_fips": "48107",
+     "dependent": 107,
+     "cumulative_share_pct": 0.392186,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 5,
+     "county_fips": "48279",
+     "dependent": 233,
+     "cumulative_share_pct": 0.50641,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 6,
+     "county_fips": "48483",
+     "dependent": 101,
+     "cumulative_share_pct": 0.555923,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 7,
+     "county_fips": "48065",
+     "dependent": 102,
+     "cumulative_share_pct": 0.605927,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 8,
+     "county_fips": "48119",
+     "dependent": 113,
+     "cumulative_share_pct": 0.661323,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 9,
+     "county_fips": "48387",
+     "dependent": 298,
+     "cumulative_share_pct": 0.807412,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 10,
+     "county_fips": "48501",
+     "dependent": 107,
+     "cumulative_share_pct": 0.859867,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 11,
+     "county_fips": "48277",
+     "dependent": 954,
+     "cumulative_share_pct": 1.327549,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 12,
+     "county_fips": "48067",
+     "dependent": 694,
+     "cumulative_share_pct": 1.66777,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    }
+   ]
+  },
+  {
+   "args": [
+    2022,
+    "VT",
+    "Most beneficiaries"
+   ],
+   "summary": {
+    "total": 5313.0,
+    "counties": 14,
+    "ranked": 14,
+    "excluded": 0,
+    "suppressed": 0
+   },
+   "top": [
+    {
+     "rank": 1,
+     "county_fips": "50007",
+     "dependent": 785,
+     "cumulative_share_pct": 14.77508,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 2,
+     "county_fips": "50021",
+     "dependent": 730,
+     "cumulative_share_pct": 28.514963,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 3,
+     "county_fips": "50027",
+     "dependent": 573,
+     "cumulative_share_pct": 39.299831,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 4,
+     "county_fips": "50025",
+     "dependent": 419,
+     "cumulative_share_pct": 47.186147,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 5,
+     "county_fips": "50023",
+     "dependent": 409,
+     "cumulative_share_pct": 54.884246,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 6,
+     "county_fips": "50011",
+     "dependent": 399,
+     "cumulative_share_pct": 62.394128,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 7,
+     "county_fips": "50003",
+     "dependent": 380,
+     "cumulative_share_pct": 69.546396,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 8,
+     "county_fips": "50019",
+     "dependent": 348,
+     "cumulative_share_pct": 76.096367,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 9,
+     "county_fips": "50005",
+     "dependent": 307,
+     "cumulative_share_pct": 81.874647,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 10,
+     "county_fips": "50017",
+     "dependent": 300,
+     "cumulative_share_pct": 87.521174,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 11,
+     "county_fips": "50001",
+     "dependent": 299,
+     "cumulative_share_pct": 93.14888,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 12,
+     "county_fips": "50015",
+     "dependent": 181,
+     "cumulative_share_pct": 96.555618,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    }
+   ]
+  },
+  {
+   "args": [
+    2022,
+    "VT",
+    "Highest rate"
+   ],
+   "summary": {
+    "total": 5313.0,
+    "counties": 14,
+    "ranked": 14,
+    "excluded": 0,
+    "suppressed": 0
+   },
+   "top": [
+    {
+     "rank": 1,
+     "county_fips": "50009",
+     "dependent": 118,
+     "cumulative_share_pct": 2.220967,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 2,
+     "county_fips": "50019",
+     "dependent": 348,
+     "cumulative_share_pct": 8.770939,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 3,
+     "county_fips": "50011",
+     "dependent": 399,
+     "cumulative_share_pct": 16.280821,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 4,
+     "county_fips": "50021",
+     "dependent": 730,
+     "cumulative_share_pct": 30.020704,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 5,
+     "county_fips": "50017",
+     "dependent": 300,
+     "cumulative_share_pct": 35.667231,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 6,
+     "county_fips": "50005",
+     "dependent": 307,
+     "cumulative_share_pct": 41.445511,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 7,
+     "county_fips": "50003",
+     "dependent": 380,
+     "cumulative_share_pct": 48.597779,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 8,
+     "county_fips": "50027",
+     "dependent": 573,
+     "cumulative_share_pct": 59.382646,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 9,
+     "county_fips": "50025",
+     "dependent": 419,
+     "cumulative_share_pct": 67.268963,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 10,
+     "county_fips": "50001",
+     "dependent": 299,
+     "cumulative_share_pct": 72.896669,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 11,
+     "county_fips": "50015",
+     "dependent": 181,
+     "cumulative_share_pct": 76.303407,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 12,
+     "county_fips": "50013",
+     "dependent": 65,
+     "cumulative_share_pct": 77.526821,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    }
+   ]
+  },
+  {
+   "args": [
+    2023,
+    "All",
+    "Most beneficiaries"
+   ],
+   "summary": {
+    "total": 3101703.0,
+    "counties": 3228,
+    "ranked": 3228,
+    "excluded": 0,
+    "suppressed": 0
+   },
+   "top": [
+    {
+     "rank": 1,
+     "county_fips": "06037",
+     "dependent": 53614,
+     "cumulative_share_pct": 1.728534,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 2,
+     "county_fips": "04013",
+     "dependent": 31750,
+     "cumulative_share_pct": 2.752166,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 3,
+     "county_fips": "17031",
+     "dependent": 28786,
+     "cumulative_share_pct": 3.680236,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 4,
+     "county_fips": "48201",
+     "dependent": 23499,
+     "cumulative_share_pct": 4.437852,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 5,
+     "county_fips": "32003",
+     "dependent": 21487,
+     "cumulative_share_pct": 5.130601,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 6,
+     "county_fips": "06065",
+     "dependent": 20398,
+     "cumulative_share_pct": 5.78824,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 7,
+     "county_fips": "12086",
+     "dependent": 18487,
+     "cumulative_share_pct": 6.384267,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 8,
+     "county_fips": "06071",
+     "dependent": 17214,
+     "cumulative_share_pct": 6.939252,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 9,
+     "county_fips": "06059",
+     "dependent": 17059,
+     "cumulative_share_pct": 7.489241,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 10,
+     "county_fips": "06073",
+     "dependent": 16651,
+     "cumulative_share_pct": 8.026075,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 11,
+     "county_fips": "26163",
+     "dependent": 16207,
+     "cumulative_share_pct": 8.548594,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 12,
+     "county_fips": "08041",
+     "dependent": 15672,
+     "cumulative_share_pct": 9.053865,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    }
+   ]
+  },
+  {
+   "args": [
+    2023,
+    "All",
+    "Highest rate"
+   ],
+   "summary": {
+    "total": 3101703.0,
+    "counties": 3228,
+    "ranked": 2954,
+    "excluded": 274,
+    "suppressed": 0
+   },
+   "top": [
+    {
+     "rank": 1,
+     "county_fips": "08065",
+     "dependent": 273,
+     "cumulative_share_pct": 0.008802,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 2,
+     "county_fips": "08105",
+     "dependent": 818,
+     "cumulative_share_pct": 0.035174,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 3,
+     "county_fips": "32033",
+     "dependent": 413,
+     "cumulative_share_pct": 0.048489,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 4,
+     "county_fips": "08103",
+     "dependent": 277,
+     "cumulative_share_pct": 0.05742,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 5,
+     "county_fips": "08021",
+     "dependent": 401,
+     "cumulative_share_pct": 0.070348,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 6,
+     "county_fips": "49013",
+     "dependent": 722,
+     "cumulative_share_pct": 0.093626,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 7,
+     "county_fips": "08003",
+     "dependent": 624,
+     "cumulative_share_pct": 0.113744,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 8,
+     "county_fips": "16007",
+     "dependent": 292,
+     "cumulative_share_pct": 0.123158,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 9,
+     "county_fips": "49047",
+     "dependent": 951,
+     "cumulative_share_pct": 0.153819,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 10,
+     "county_fips": "56041",
+     "dependent": 787,
+     "cumulative_share_pct": 0.179192,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 11,
+     "county_fips": "49007",
+     "dependent": 866,
+     "cumulative_share_pct": 0.207112,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 12,
+     "county_fips": "08081",
+     "dependent": 473,
+     "cumulative_share_pct": 0.222362,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    }
+   ]
+  },
+  {
+   "args": [
+    2023,
+    "TX",
+    "Most beneficiaries"
+   ],
+   "summary": {
+    "total": 213170.0,
+    "counties": 254,
+    "ranked": 254,
+    "excluded": 0,
+    "suppressed": 0
+   },
+   "top": [
+    {
+     "rank": 1,
+     "county_fips": "48201",
+     "dependent": 23499,
+     "cumulative_share_pct": 11.023596,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 2,
+     "county_fips": "48439",
+     "dependent": 13810,
+     "cumulative_share_pct": 17.501994,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 3,
+     "county_fips": "48113",
+     "dependent": 13509,
+     "cumulative_share_pct": 23.839189,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 4,
+     "county_fips": "48029",
+     "dependent": 12202,
+     "cumulative_share_pct": 29.563259,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 5,
+     "county_fips": "48141",
+     "dependent": 8872,
+     "cumulative_share_pct": 33.725196,
+     "profile": "Highest-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 6,
+     "county_fips": "48339",
+     "dependent": 4900,
+     "cumulative_share_pct": 36.023831,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 7,
+     "county_fips": "48453",
+     "dependent": 4674,
+     "cumulative_share_pct": 38.216447,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 8,
+     "county_fips": "48121",
+     "dependent": 4518,
+     "cumulative_share_pct": 40.335882,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 9,
+     "county_fips": "48085",
+     "dependent": 4434,
+     "cumulative_share_pct": 42.415912,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 10,
+     "county_fips": "48215",
+     "dependent": 3961,
+     "cumulative_share_pct": 44.274054,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 11,
+     "county_fips": "48303",
+     "dependent": 3814,
+     "cumulative_share_pct": 46.063236,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 12,
+     "county_fips": "48157",
+     "dependent": 3755,
+     "cumulative_share_pct": 47.824741,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    }
+   ]
+  },
+  {
+   "args": [
+    2023,
+    "TX",
+    "Highest rate"
+   ],
+   "summary": {
+    "total": 213170.0,
+    "counties": 254,
+    "ranked": 203,
+    "excluded": 51,
+    "suppressed": 0
+   },
+   "top": [
+    {
+     "rank": 1,
+     "county_fips": "48475",
+     "dependent": 189,
+     "cumulative_share_pct": 0.088662,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 2,
+     "county_fips": "48179",
+     "dependent": 409,
+     "cumulative_share_pct": 0.280527,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 3,
+     "county_fips": "48107",
+     "dependent": 119,
+     "cumulative_share_pct": 0.336351,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 4,
+     "county_fips": "48495",
+     "dependent": 103,
+     "cumulative_share_pct": 0.38467,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 5,
+     "county_fips": "48279",
+     "dependent": 248,
+     "cumulative_share_pct": 0.501009,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 6,
+     "county_fips": "48065",
+     "dependent": 110,
+     "cumulative_share_pct": 0.552611,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 7,
+     "county_fips": "48501",
+     "dependent": 114,
+     "cumulative_share_pct": 0.606089,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 8,
+     "county_fips": "48111",
+     "dependent": 121,
+     "cumulative_share_pct": 0.662851,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 9,
+     "county_fips": "48483",
+     "dependent": 103,
+     "cumulative_share_pct": 0.711169,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 10,
+     "county_fips": "48067",
+     "dependent": 723,
+     "cumulative_share_pct": 1.050335,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 11,
+     "county_fips": "48387",
+     "dependent": 306,
+     "cumulative_share_pct": 1.193883,
+     "profile": "High-rate, smaller-volume counties",
+     "planning_prompt": "Ask utilities and hospitals which of the largest provider and pharmacy sites need priority restoration, and whether a county-level registry of equipment users exists."
+    },
+    {
+     "rank": 12,
+     "county_fips": "48357",
+     "dependent": 113,
+     "cumulative_share_pct": 1.246892,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    }
+   ]
+  },
+  {
+   "args": [
+    2023,
+    "VT",
+    "Most beneficiaries"
+   ],
+   "summary": {
+    "total": 5480.0,
+    "counties": 14,
+    "ranked": 14,
+    "excluded": 0,
+    "suppressed": 0
+   },
+   "top": [
+    {
+     "rank": 1,
+     "county_fips": "50007",
+     "dependent": 858,
+     "cumulative_share_pct": 15.656934,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 2,
+     "county_fips": "50021",
+     "dependent": 755,
+     "cumulative_share_pct": 29.434307,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 3,
+     "county_fips": "50027",
+     "dependent": 535,
+     "cumulative_share_pct": 39.19708,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 4,
+     "county_fips": "50023",
+     "dependent": 445,
+     "cumulative_share_pct": 47.317518,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 5,
+     "county_fips": "50025",
+     "dependent": 429,
+     "cumulative_share_pct": 55.145985,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 6,
+     "county_fips": "50011",
+     "dependent": 402,
+     "cumulative_share_pct": 62.481752,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 7,
+     "county_fips": "50003",
+     "dependent": 377,
+     "cumulative_share_pct": 69.361314,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 8,
+     "county_fips": "50019",
+     "dependent": 359,
+     "cumulative_share_pct": 75.912409,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 9,
+     "county_fips": "50001",
+     "dependent": 317,
+     "cumulative_share_pct": 81.69708,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 10,
+     "county_fips": "50005",
+     "dependent": 312,
+     "cumulative_share_pct": 87.390511,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 11,
+     "county_fips": "50017",
+     "dependent": 307,
+     "cumulative_share_pct": 92.992701,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 12,
+     "county_fips": "50015",
+     "dependent": 197,
+     "cumulative_share_pct": 96.587591,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    }
+   ]
+  },
+  {
+   "args": [
+    2023,
+    "VT",
+    "Highest rate"
+   ],
+   "summary": {
+    "total": 5480.0,
+    "counties": 14,
+    "ranked": 14,
+    "excluded": 0,
+    "suppressed": 0
+   },
+   "top": [
+    {
+     "rank": 1,
+     "county_fips": "50009",
+     "dependent": 124,
+     "cumulative_share_pct": 2.262774,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 2,
+     "county_fips": "50019",
+     "dependent": 359,
+     "cumulative_share_pct": 8.813869,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 3,
+     "county_fips": "50011",
+     "dependent": 402,
+     "cumulative_share_pct": 16.149635,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 4,
+     "county_fips": "50021",
+     "dependent": 755,
+     "cumulative_share_pct": 29.927007,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 5,
+     "county_fips": "50017",
+     "dependent": 307,
+     "cumulative_share_pct": 35.529197,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 6,
+     "county_fips": "50005",
+     "dependent": 312,
+     "cumulative_share_pct": 41.222628,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 7,
+     "county_fips": "50003",
+     "dependent": 377,
+     "cumulative_share_pct": 48.10219,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 8,
+     "county_fips": "50015",
+     "dependent": 197,
+     "cumulative_share_pct": 51.69708,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 9,
+     "county_fips": "50025",
+     "dependent": 429,
+     "cumulative_share_pct": 59.525547,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 10,
+     "county_fips": "50001",
+     "dependent": 317,
+     "cumulative_share_pct": 65.310219,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 11,
+     "county_fips": "50027",
+     "dependent": 535,
+     "cumulative_share_pct": 75.072993,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    },
+    {
+     "rank": 12,
+     "county_fips": "50023",
+     "dependent": 445,
+     "cumulative_share_pct": 83.193431,
+     "profile": "Typical counties",
+     "planning_prompt": "Ask the county emergency manager which providers and community groups already reach equipment users."
+    }
+   ]
+  }
+ ]
+}

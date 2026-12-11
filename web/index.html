@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="AccessRescue: disability-inclusive emergency preparedness. Historical BRFSS and HHS emPOWER research data with an educational city simulation." />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="theme-color" content="#080f20" />
+    <title>AccessRescue · Disability-inclusive emergency preparedness</title>
+    <script>
+      // Apply saved display preferences before first paint, so a high-contrast or light-theme user never sees a flash.
+      try {
+        var p = JSON.parse(localStorage.getItem('accessrescue-prefs') || '{}');
+        var d = document.documentElement;
+        if (p.theme) d.dataset.theme = p.theme;
+        if (p.contrast) d.dataset.contrast = 'high';
+        if (p.textScale) d.style.fontSize = (100 * p.textScale) + '%';
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>AccessRescue needs JavaScript for the interactive simulation. The research tables are also available in the classic Streamlit dashboard (streamlit run dashboard.py).</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
